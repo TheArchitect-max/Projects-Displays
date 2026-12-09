@@ -1,4 +1,4 @@
-name: Validate 123-asset public publication
+name: Validate 141-asset public publication
 
 on:
   push:
@@ -31,9 +31,9 @@ jobs:
         shell: bash
         run: |
           git clone --filter=blob:none https://github.com/TheArchitect-max/MyProjects.git /tmp/myprojects-source
-          git -C /tmp/myprojects-source checkout --detach 32af5dbb4bb7c9c261bd1d7e022341aaaa7bc916
-          test "$(git -C /tmp/myprojects-source rev-parse HEAD)" = "32af5dbb4bb7c9c261bd1d7e022341aaaa7bc916"
-      - name: Validate 123-asset snapshot without writing
+          git -C /tmp/myprojects-source checkout --detach cd0b5109e835c6e9473906e4c0a8fdce57a4db39
+          test "$(git -C /tmp/myprojects-source rev-parse HEAD)" = "cd0b5109e835c6e9473906e4c0a8fdce57a4db39"
+      - name: Validate 141-asset snapshot without writing
         run: |
           python3 tools/sync_snapshot.py /tmp/myprojects-source
           python3 tools/build_showroom.py /tmp/myprojects-source
@@ -41,7 +41,7 @@ jobs:
           python3 tools/sync_to_hub.py /tmp/myprojects-source
       - name: Validate pricing arithmetic and tamper resistance
         run: node tools/build_calculation_check.cjs
-      - name: Validate 123 HTML displays, 123 briefs, 492 PDF pages and links
+      - name: Validate 141 HTML displays, 141 briefs, 564 PDF pages and links
         run: python3 tools/validate.py /tmp/myprojects-source
       - name: Assert every validation operation was read-only
         shell: bash

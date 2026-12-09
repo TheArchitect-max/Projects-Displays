@@ -2,7 +2,7 @@
 
 TA-IP-005 | Reference name: Sophie
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -25,6 +25,7 @@ A multi-source intelligence prototype for monitoring changes and keeping review 
 - Define watch rules
 - Route material alerts
 - Manage subject dossiers and review queues
+- Written development: Authorized document connectors and verified collection proofs
 
 ## Output types
 
@@ -42,16 +43,16 @@ A multi-source intelligence prototype for monitoring changes and keeping review 
 - Technical scope: P — Main v6.3 does governed materiality, routing and HMAC authenticated bundles/receipts; candidate connectors not released. HMAC is not public-key non-repudiation. The offered edition and material boundaries govern review.
 - Evidence and validation: E2 — Tests plus validation/qualification evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Main: 6.3.0. Dated asking-price limitation: EUR 900,000 reproduction model includes EUR 100,000 scoped local-document collection work now in unmerged v6.4 PR. Dated EUR 169,000 composite ask is not a verified main-only quote; historical v6.3 source dossier gave EUR 150,000 (16 Oct).
+Offered first-party scope: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.
 
-Development: Open, unmerged development: feat: EIOP 6.4 authorized document connectors and verified collection proofs. Not a released product or an automatic expansion of priced scope.
+Development: Authorized document connectors and verified collection proofs. Written first-party work; release acceptance remains unresolved.
 
 ## Conditions before handover
 
-- S02 exact-source price check: HOLD_UNMERGED_CONNECTOR_SCOPE. Scope and rights require written confirmation.
+- Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.
 - Dependency manifest exists without an identified lockfile; reproducibility should be reviewed.
 - A detailed component inventory and licensing report are required for the agreed delivery scope.
 - A security assessment or an explicit statement of its absence is required before acceptance.
@@ -69,28 +70,34 @@ Development: Open, unmerged development: feat: EIOP 6.4 authorized document conn
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 169,000 | 189,517 |
-| Negotiation reference - low | 135,000 | 151,389 |
-| Negotiation reference - high | 214,000 | 239,980 |
-| Recreation cost estimate | 900,000 | 1,009,260 |
-| Marketability cost scenario | 967,725 | 1,085,207 |
-| Monetisation cost scenario | 1,047,937 | 1,175,157 |
-| Risk-adjusted strategic reference | 811,390 | 909,893 |
-| Weighted economic reference | 912,119 | 1,022,850 |
+| Seller asking reference | 178,500 | 195,779 |
+| Negotiation reference - low | 142,600 | 156,404 |
+| Negotiation reference - high | 225,875 | 247,740 |
+| Recreation cost estimate | 932,000 | 1,022,218 |
+| Marketability cost scenario | 1,002,133 | 1,099,139 |
+| Monetisation cost scenario | 1,085,198 | 1,190,245 |
+| Risk-adjusted strategic reference | 840,240 | 921,575 |
+| Weighted economic reference | 944,550 | 1,035,982 |
 
-The recreation anchor combines an identified base with separately scoped implementation work. The base remains a seller assumption; the scoped component has a role/work-package reproduction budget. Each component is counted once.
+Published baseline retained once: recreation EUR 900,000, seller ask EUR 169,000. Additional identified work adds recreation EUR 32,000 and ask EUR 9,500. Written development is separately included with acceptance unresolved. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
+- Authorized document connectors and verified collection proofs — 300 assumed hours; WRITTEN_CANDIDATE_DELTA
 
 ## Individual source review
 
-v6.3 signed bundle/receipt manifest; PR #1 reports 54/54 commands and 192/192 source tests on frozen candidate
+Reviewed first-party work: Evidence ingestion, classification and workspace domain; Backend execution, routing, retention and alert lifecycle; Collection interfaces, reports and operator workflows. Written development: Authorized document connectors and verified collection proofs. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Main v6.3 does governed materiality, routing and HMAC authenticated bundles/receipts; candidate connectors not released. HMAC is not public-key non-repudiation.
 
-Price decision: EUR 900,000 reproduction model includes EUR 100,000 scoped local-document collection work now in unmerged v6.4 PR. Dated EUR 169,000 composite ask is not a verified main-only quote; historical v6.3 source dossier gave EUR 150,000 (16 Oct).
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -98,6 +105,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/evidence-intelligence-operations-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/evidence-intelligence-operations-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

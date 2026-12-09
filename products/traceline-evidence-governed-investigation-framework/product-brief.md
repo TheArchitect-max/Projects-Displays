@@ -2,7 +2,7 @@
 
 TA-IP-065 | Reference name: Clio
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -41,7 +41,7 @@ Review case evidence, controlled disclosure and recoverable local operations wit
 - Technical scope: V — An investigation workflow product for accountable case decisions and controlled evidence handling. The offered edition and material boundaries govern review.
 - Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Existing first-party investigation decision-support software plus the implemented v0.6 local evidence custody, controlled disclosure and recoverable-operation increment, its documentation and tests. Legal authority, third-party content rights, independent evidence authentication, certified security and future deployment are excluded.
@@ -66,28 +66,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 295,000 | 330,813 |
-| Negotiation reference - low | 237,000 | 265,772 |
-| Negotiation reference - high | 369,000 | 413,797 |
-| Recreation cost estimate | 1,195,000 | 1,340,073 |
-| Marketability cost scenario | 1,442,963 | 1,618,139 |
-| Monetisation cost scenario | 1,774,575 | 1,990,008 |
-| Risk-adjusted strategic reference | 1,455,857 | 1,632,598 |
-| Weighted economic reference | 1,451,808 | 1,628,057 |
+| Seller asking reference | 295,000 | 323,556 |
+| Negotiation reference - low | 237,000 | 259,942 |
+| Negotiation reference - high | 369,000 | 404,719 |
+| Recreation cost estimate | 1,195,000 | 1,310,676 |
+| Marketability cost scenario | 1,442,963 | 1,582,642 |
+| Monetisation cost scenario | 1,774,575 | 1,946,354 |
+| Risk-adjusted strategic reference | 1,455,857 | 1,596,784 |
+| Weighted economic reference | 1,451,808 | 1,592,343 |
 
-Some dated work-package assumptions are disclosed, but they do not reconstruct the complete retained recreation anchor. A complete scope-specific budget is required.
+Published baseline retained once: recreation EUR 1,195,000, seller ask EUR 295,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-README describes case governance, append-only audit, recoverable transaction journals, integrity hashing and disclosure/disposition controls. No new runtime tests were rerun in this portfolio review.
+Reviewed first-party work: Investigation cases, claims and evidence relationships; Custody, legal-handling records and recovery controls; Evidence-vault intake, disclosure and review interfaces. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: A source hash is neither authorship nor truth; 2026-09-22 sector-code baseline expired, current legal reference and lawful evidence intake not externally verified. No admissibility or investigation-outcome proof.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -95,6 +100,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/traceline-evidence-governed-investigation-framework/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/traceline-evidence-governed-investigation-framework/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

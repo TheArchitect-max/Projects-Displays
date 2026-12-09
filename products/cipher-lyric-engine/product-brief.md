@@ -2,15 +2,15 @@
 
 TA-IP-021 | Reference name: Livia
 
-Assessment date: 2026-11-10
+Assessment date: 2026-12-09
 
 ## Product overview
 
-Deterministic author-controlled editorial ZIP handoff and a detached, hash-anchored ledger of human song-review decisions.
+Controlled songwriting and revision software with version-bound one-time offer handling and an offline economic scenario evaluator. Version-bound offer catalogues and immutable checkout reservations; Replay-safe offer settlement and browser session controls; Offline offer cost, capacity and break-even scenario evaluation.
 
-Identified edition: 3.34.0
+Identified edition: v3.37.0 / separate v3.38 written candidate
 
-Deterministic author-controlled editorial ZIP handoff and a detached, hash-anchored ledger of human song-review decisions. Plaintext lyrics and notes require private handling. Hashes do not prove reviewer identity, legal rights or publication approval. Recurring subscriptions and live deployment remain unqualified.
+Controlled songwriting and revision software with version-bound one-time offer handling and an offline economic scenario evaluator. Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.
 
 ## Potential acquirers
 
@@ -23,6 +23,10 @@ Deterministic author-controlled editorial ZIP handoff and a detached, hash-ancho
 - Deterministic editorial ZIP export and read-only verification
 - Detached editorial decision ledger and external digest anchor
 - CLI privacy, tampering and isolated runtime qualification
+- Version-bound offer catalogues and immutable checkout reservations
+- Replay-safe offer settlement and browser session controls
+- Offline offer cost, capacity and break-even scenario evaluation
+- Offline monthly usage and cohort reporting, reconciliation, command integration and native CPU qualification.
 
 ## Output types
 
@@ -33,32 +37,33 @@ Deterministic author-controlled editorial ZIP handoff and a detached, hash-ancho
 
 ## Material scope boundaries
 
-- Plaintext lyrics and notes require private handling. Hashes do not prove reviewer identity, legal rights or publication approval. Recurring subscriptions and live deployment remain unqualified.
+- Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.
 - First-party rights, exact delivery and recipient acceptance require project-specific agreement.
+- Synthetic test inputs and local report; no observed customer demand, real income or commercial deployment.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — Deterministic author-controlled editorial ZIP handoff and a detached, hash-anchored ledger of human song-review decisions. The offered edition and material boundaries govern review.
-- Evidence and validation: E2 — The retained 3.32 acceptance covers its recorded source and runtime matrix. Current 3.33 local replay reports a failed regression: a prior test still expects the previous CLI target. Full new-release acceptance remains open. Independent recipient and intended-use acceptance remain separate.
+- Technical scope: V — Controlled songwriting and revision software with version-bound one-time offer handling and an offline economic scenario evaluator. Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.
+- Evidence and validation: E2 — Source-reported v3.35 28/28 and v3.36 29/29 offline CPU acceptance; not rerun by this catalogue review. No fresh source execution in this website review.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Specifically agreed first-party 3.34.0 source, documentation and retained evidence: Deterministic author-controlled editorial ZIP handoff and a detached, hash-anchored ledger of human song-review decisions. Plaintext lyrics and notes require private handling. Hashes do not prove reviewer identity, legal rights or publication approval. Recurring subscriptions and live deployment remain unqualified.
+Offered first-party scope: Previously offered first-party baseline plus distinct additional work: Offline monthly usage and cohort reporting, reconciliation, command integration and native CPU qualification. Synthetic test inputs and local report; no observed customer demand, real income or commercial deployment.
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: Separately scoped written development, acceptance unresolved.
 
 ## Conditions before handover
 
-- Freeze the 3.34.0 first-party delivery and reconcile source-specific acceptance records.
-- Agree the exact qualified baseline and development-candidate delivery scope.
-- Complete compatibility, integration, operator/security and recipient acceptance for the intended environment.
-- Review component obligations, transferable rights and the final delivery manifest.
+- Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.
+- Verify intended-use technical and recipient acceptance; Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.
+- Review component obligations, transferable rights and independent security requirements.
+- Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions.
 
 ## Qualification objectives
 
-- Agree a source-specific delivery edition and evaluate the documented functions against your intended use.
-- Close the listed technical, rights and handover conditions before recipient acceptance.
+- Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.
+- Agree an edition-specific evidence and recipient acceptance review.
 - Independent legal ownership/title opinion not performed by this internal audit.
 - Freedom-to-operate legal opinion not performed unless separately evidenced.
 - Independent penetration test not assumed unless separately evidenced.
@@ -67,28 +72,36 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 328,500 | 368,380 |
-| Negotiation reference - low | 262,800 | 294,704 |
-| Negotiation reference - high | 410,625 | 460,475 |
-| Recreation cost estimate | 1,094,000 | 1,226,812 |
-| Marketability cost scenario | 1,258,100 | 1,410,833 |
-| Monetisation cost scenario | 1,550,745 | 1,739,005 |
-| Risk-adjusted strategic reference | 1,269,343 | 1,423,441 |
-| Weighted economic reference | 1,279,539 | 1,434,875 |
+| Seller asking reference | 340,000 | 372,912 |
+| Negotiation reference - low | 272,000 | 298,330 |
+| Negotiation reference - high | 425,000 | 466,140 |
+| Recreation cost estimate | 1,136,000 | 1,245,965 |
+| Marketability cost scenario | 1,306,400 | 1,432,860 |
+| Monetisation cost scenario | 1,610,280 | 1,766,155 |
+| Risk-adjusted strategic reference | 1,318,074 | 1,445,664 |
+| Weighted economic reference | 1,328,662 | 1,457,276 |
 
-Earlier recreation anchor retained once; its prior coverage and uncertainty remain. Added only the individually described implementation work. 96 assumed hours at EUR 94/hour, 15% coordination allowance; EUR 10,000 adopted recreation increment and EUR 3,000 asking-reference increment. No premium for version labels, test counts, scientific claims, future work or unrelated assets.
+Preserved seller baseline EUR 338,500 and recreation EUR 1,128,500. Distinct new work adds EUR 7,500 recreation and EUR 1,500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Preserved seller baseline EUR 338,500 and recreation EUR 1,128,500. Distinct new work adds EUR 7,500 recreation and EUR 1,500 asking reference under the existing incremental rule. Historical budget confidence retained.
+
+- Versioned offer catalogue and immutable offer binding; Transactional reservation, replay and settlement changes; Session and adapter compatibility; Offer integrity regression and release qualification; Offline offer economics model; Bounded inputs and CLI integration; Economic scenario and negative-path qualification — 320 assumed hours; NEW_MAIN_DELTA_20261129
+- Cohort and usage reconciliation; Command and compatibility integration; Adversarial and native qualification — 56 assumed hours; NEW_MAIN_DELTA_20261209
+- Additional written metering-integrity and regression candidate — 16 assumed hours; WRITTEN_CANDIDATE_DELTA_20261209
 
 ## Individual source review
 
-Retained source acceptance: 24/24 disposable Colab CPU gates, 403 regressions and 418 pytest cases on each real Python 3.10–3.13 environment. Documentation-only launch planning is not a new software acceptance.
+Source-reported v3.35 28/28 and v3.36 29/29 offline CPU acceptance; not rerun by this catalogue review. Additional work: Offline monthly usage and cohort reporting, reconciliation, command integration and native CPU qualification.
 
-Remaining limits: Plaintext lyrics and notes require private handling. Hashes do not prove reviewer identity, legal rights or publication approval. Recurring subscriptions and live deployment remain unqualified.
+Remaining limits: Synthetic test inputs and local report; no observed customer demand, real income or commercial deployment.
 
-Price decision: Earlier recreation anchor retained once; its prior coverage and uncertainty remain. Added only the individually described implementation work. 96 assumed hours at EUR 94/hour, 15% coordination allowance; EUR 10,000 adopted recreation increment and EUR 3,000 asking-reference increment. No premium for version labels, test counts, scientific claims, future work or unrelated assets.
+Price decision: Preserved seller baseline EUR 338,500 and recreation EUR 1,128,500. Distinct new work adds EUR 7,500 recreation and EUR 1,500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -96,6 +109,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/cipher-lyric-engine/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/cipher-lyric-engine/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

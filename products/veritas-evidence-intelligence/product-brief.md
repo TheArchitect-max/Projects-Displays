@@ -2,7 +2,7 @@
 
 TA-IP-029 | Reference name: Verity
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -41,7 +41,7 @@ Available software for evaluation against your intended use. Deployment suitabil
 - Technical scope: V — An evidence-intelligence product for attributable source work and controlled publication decisions. The offered edition and material boundaries govern review.
 - Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.
@@ -67,28 +67,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 650,000 | 728,910 |
-| Negotiation reference - low | 520,000 | 583,128 |
-| Negotiation reference - high | 815,000 | 913,941 |
-| Recreation cost estimate | 2,000,000 | 2,242,800 |
-| Marketability cost scenario | 3,150,000 | 3,532,410 |
-| Monetisation cost scenario | 4,600,000 | 5,158,440 |
-| Risk-adjusted strategic reference | 5,074,532 | 5,690,580 |
-| Weighted economic reference | 3,826,086 | 4,290,573 |
+| Seller asking reference | 650,000 | 712,920 |
+| Negotiation reference - low | 520,000 | 570,336 |
+| Negotiation reference - high | 815,000 | 893,892 |
+| Recreation cost estimate | 2,000,000 | 2,193,600 |
+| Marketability cost scenario | 3,150,000 | 3,454,920 |
+| Monetisation cost scenario | 4,600,000 | 5,045,280 |
+| Risk-adjusted strategic reference | 5,074,532 | 5,565,747 |
+| Weighted economic reference | 3,826,086 | 4,196,451 |
 
-The retained recreation anchor has no explicit per-role work-package budget in the current methodology register. It remains a low-confidence seller estimate requiring reconstruction before reliance.
+Published baseline retained once: recreation EUR 2,000,000, seller ask EUR 650,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-Source describes attested lineage, namespace trust, signed receipt/guard and content-addressed publication assurance.
+Reviewed first-party work: Claims, sources and evidence-independence domain; Assessments, publication audit, revocation and trust lifecycle; Evidence registry HTTP interfaces and review exports. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Signature verification authenticates a key and bytes, not factual truth, legal title or trusted global timestamp; external anchor trust and operational suitability separate.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -96,6 +101,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/veritas-evidence-intelligence/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/veritas-evidence-intelligence/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

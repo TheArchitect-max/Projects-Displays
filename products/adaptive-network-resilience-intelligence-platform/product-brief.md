@@ -2,15 +2,15 @@
 
 TA-IP-002 | Reference name: Elara
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
-A research platform for evaluating network disruption and recovery choices with traceable comparative outputs.
+Adds read-only leave-one-scenario-out analysis of recovery-choice stability to the existing synthetic network-resilience workbench.
 
-Identified edition: 3.7.0
+Identified edition: 3.7.0 package / merged research extensions through 3.10
 
-Network-resilience research software for comparing disruptions, recovery options and resource-constrained repair plans.
+Adds read-only leave-one-scenario-out analysis of recovery-choice stability to the existing synthetic network-resilience workbench.
 
 ## Potential acquirers
 
@@ -20,11 +20,12 @@ Network-resilience research software for comparing disruptions, recovery options
 
 ## Documented functions
 
-- Model network disruption and recovery scenarios
-- Compare bounded repair and resource options
-- Review recovery-option trade-offs
 - Assess scenario robustness
 - Export traceable evaluation summaries
+- Scenario influence and decision-stability analysis
+- Deterministic replay and edge-case verification
+- Separate release and research-extension documentation
+- Written development: S03A rights-aware dataset screening and admission records
 
 ## Output types
 
@@ -34,33 +35,29 @@ Network-resilience research software for comparing disruptions, recovery options
 
 ## Material scope boundaries
 
-- Research simulations and software checks do not establish physical network resilience or universal optimisation.
-- Development extensions are offered separately from the published release and require delivery-specific acceptance.
-- The EUR 99,000 asking reference was calculated for v3.7.0 and separately scoped development increments (EUR 21,000 assumed work on EUR 520,000 legacy base). Main has v3.7.0 but later decision-frontier/leave-one-out candidate work has not been merged. Do not present EUR 99,000 as an independently assessed v3.7-only value; no additional uplift is supported.
+- The packaged execution baseline remains 3.7.0. Real-network data admission and domain-specific operational qualification remain open; scenario stability is not real-world generalization.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — A research platform for evaluating network disruption and recovery choices with traceable comparative outputs. The offered edition and material boundaries govern review.
+- Technical scope: V — Adds read-only leave-one-scenario-out analysis of recovery-choice stability to the existing synthetic network-resilience workbench. The packaged execution baseline remains 3.7.0. Real-network data admission and domain-specific operational qualification remain open; scenario stability is not real-world generalization.
 - Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T1 — Implementation exists but core transfer evidence is incomplete. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Current first-party main software only as independently defined from unmerged development. The EUR 99,000 asking reference was calculated for v3.7.0 and separately scoped development increments (EUR 21,000 assumed work on EUR 520,000 legacy base). Main has v3.7.0 but later decision-frontier/leave-one-out candidate work has not been merged. Do not present EUR 99,000 as an independently assessed v3.7-only value; no additional uplift is supported.
+Offered first-party scope: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.
 
-Development: Open, unmerged development: v3.10 candidate: fail-closed leave-one-scenario-out decision stability. Not a released product or an automatic expansion of priced scope.
+Development: S03A rights-aware dataset screening and admission records. Written first-party work; release acceptance remains unresolved.
 
 ## Conditions before handover
 
+- Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.
 - Reconcile exact main/candidate SHA, evidenced first-party scope, and seller asking-price basis before any binding AS-IS transfer.
 - Agree and freeze the exact first-party delivery edition, rights, third-party obligations and excluded content.
-- Review source-specific reproducibility, component and security documentation under agreed confidentiality.
-- Complete the relevant application qualification and recipient handover acceptance.
 
 ## Qualification objectives
 
-- Evaluate representative intended-use cases against the offered functions and material boundaries.
-- Agree measurable acceptance criteria and the delivery package before transfer.
+- The packaged execution baseline remains 3.7.0. Real-network data admission and domain-specific operational qualification remain open; scenario stability is not real-world generalization.
 - Independent legal ownership/title opinion not performed by this internal audit.
 - Freedom-to-operate legal opinion not performed unless separately evidenced.
 - Independent penetration test not assumed unless separately evidenced.
@@ -69,28 +66,34 @@ Development: Open, unmerged development: v3.10 candidate: fail-closed leave-one-
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 99,000 | 111,019 |
-| Negotiation reference - low | 78,000 | 87,469 |
-| Negotiation reference - high | 125,000 | 140,175 |
-| Recreation cost estimate | 541,000 | 606,677 |
-| Marketability cost scenario | 397,635 | 445,908 |
-| Monetisation cost scenario | 275,910 | 309,405 |
-| Risk-adjusted strategic reference | 136,177 | 152,709 |
-| Weighted economic reference | 317,621 | 356,180 |
+| Seller asking reference | 106,500 | 116,809 |
+| Negotiation reference - low | 85,200 | 93,447 |
+| Negotiation reference - high | 133,125 | 146,012 |
+| Recreation cost estimate | 566,000 | 620,789 |
+| Marketability cost scenario | 416,010 | 456,280 |
+| Monetisation cost scenario | 288,660 | 316,602 |
+| Risk-adjusted strategic reference | 142,469 | 156,260 |
+| Weighted economic reference | 332,298 | 364,464 |
 
-The recreation estimate comprises the retained expressly priced scope and the separately disclosed non-overlapping implementation budgets. Historical anchors and each successive scoped increment reconcile in the calculation below. Equivalent effort is a seller estimate; market value, actual expenditure and independent quotations are not established. Reuses the priced release foundation. Only implemented development software is included; independent network/field qualification and future release work are excluded.
+Published baseline retained once: recreation EUR 551,000, seller ask EUR 102,000. Additional identified work adds recreation EUR 15,000 and ask EUR 4,500. Written development is separately included with acceptance unresolved. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
+- S03A rights-aware dataset screening and admission records — 140 assumed hours; WRITTEN_CANDIDATE_DELTA
 
 ## Individual source review
 
-Source README and v3.7.0 release/evidence records report 74/74 software acceptance and historical Colab validation. Draft PR #17 describes 25 authored tests but has unclosed exact-head full-gate checks.
+Reviewed first-party work: Network recovery planners and resilience graph models; Scenario robustness, failure injection and recovery comparison; Dataset contracts, reports and experiment interfaces. Written development: S03A rights-aware dataset screening and admission records. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
-Remaining limits: No validated real-world network interventions, universally optimal repairs, full v3.10 acceptance, commercial security qualification or buyer-ready rights transfer.
+Remaining limits: The packaged execution baseline remains 3.7.0. Real-network data admission and domain-specific operational qualification remain open; scenario stability is not real-world generalization.
 
-Price decision: The EUR 99,000 asking reference was calculated for v3.7.0 and separately scoped development increments (EUR 21,000 assumed work on EUR 520,000 legacy base). Main has v3.7.0 but later decision-frontier/leave-one-out candidate work has not been merged. Do not present EUR 99,000 as an independently assessed v3.7-only value; no additional uplift is supported.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -98,6 +101,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/adaptive-network-resilience-intelligence-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-network-resilience-intelligence-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

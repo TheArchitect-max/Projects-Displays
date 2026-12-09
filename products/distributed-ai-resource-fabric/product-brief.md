@@ -2,7 +2,7 @@
 
 TA-IP-022 | Reference name: Freya
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -25,6 +25,7 @@ An AI-resource coordination asset for reviewing capacity, workload placement and
 - Reserve compatible resources
 - Observe execution and recovery
 - Retain measured qualification evidence
+- Written development: Written distributed execution, model manifests, cgroup and GPU qualification tooling
 
 ## Output types
 
@@ -41,16 +42,16 @@ An AI-resource coordination asset for reviewing capacity, workload placement and
 - Technical scope: V — An AI-resource coordination asset for reviewing capacity, workload placement and recoverability. The offered edition and material boundaries govern review.
 - Evidence and validation: E4 — E3 plus repository-retained independent/external validation evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.
+Offered first-party scope: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.
 
-Development: Open, unmerged development: validation: Kaggle T4x2 GPU sharding, Colab pairing and live cgroup2 host campaign; docs: mandatory distributed GPU model execution gates (v0.24 375/375 baseline confirmed); v0.24: 375/375 exact-source + Tesla T4 PASS; live kernel pending; v0.23: 367/367 exact-source + Tesla T4 PASS; live cgroup kernel pending; v0.22: 351/351 exact-source + Tesla T4 PASS; live kernel containment pending; v0.21: exact-source 335/335 + Tesla T4 PASS; live cgroup kernel gate pending; v0.20: trusted cgroup pre-exec launch — exact-source software/T4 PASS; live kernel gate pending. Not a released product or an automatic expansion of priced scope.
+Development: Written distributed execution, model manifests, cgroup and GPU qualification tooling. Written first-party work; release acceptance remains unresolved.
 
 ## Conditions before handover
 
-- Dependency manifest exists without an identified lockfile; reproducibility should be reviewed.
+- Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.
 - A detailed component inventory and licensing report are required for the agreed delivery scope.
 - Third-party licensing and obligations documentation remains incomplete.
 - A security assessment or an explicit statement of its absence is required before acceptance.
@@ -69,28 +70,34 @@ Development: Open, unmerged development: validation: Kaggle T4x2 GPU sharding, C
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 500,000 | 560,700 |
-| Negotiation reference - low | 390,000 | 437,346 |
-| Negotiation reference - high | 630,000 | 706,482 |
-| Recreation cost estimate | 1,400,000 | 1,569,960 |
-| Marketability cost scenario | 2,310,000 | 2,590,434 |
-| Monetisation cost scenario | 3,080,000 | 3,453,912 |
-| Risk-adjusted strategic reference | 3,721,323 | 4,173,092 |
-| Weighted economic reference | 2,730,463 | 3,061,941 |
+| Seller asking reference | 522,500 | 573,078 |
+| Negotiation reference - low | 408,000 | 447,494 |
+| Negotiation reference - high | 658,125 | 721,832 |
+| Recreation cost estimate | 1,475,500 | 1,618,328 |
+| Marketability cost scenario | 2,434,575 | 2,670,242 |
+| Monetisation cost scenario | 3,246,100 | 3,560,322 |
+| Risk-adjusted strategic reference | 3,922,009 | 4,301,659 |
+| Weighted economic reference | 2,877,713 | 3,156,276 |
 
-Some dated work-package assumptions are disclosed, but they do not reconstruct the complete retained recreation anchor. A complete scope-specific budget is required.
+Published baseline retained once: recreation EUR 1,400,000, seller ask EUR 500,000. Additional identified work adds recreation EUR 75,500 and ask EUR 22,500. Written development is separately included with acceptance unresolved. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
+- Written distributed execution, model manifests, cgroup and GPU qualification tooling — 700 assumed hours; WRITTEN_CANDIDATE_DELTA
 
 ## Individual source review
 
-v0.19 source report: exact-source Colab Tesla T4 GPU admission and 298/298 repository tests; report flags no vLLM/llama.cpp model inference, multi-host failover, RDMA or pooled VRAM.
+Reviewed first-party work: Distributed workload and resource-control domain; Execution isolation, resource admission and durable state; Scheduler interfaces, engine adapters and operator evidence. Written development: Written distributed execution, model manifests, cgroup and GPU qualification tooling. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Single T4 admission is not two-host distributed inference/VRAM pooling; pending multi-host tests and real worker failover remain unqualified.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -98,6 +105,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/distributed-ai-resource-fabric/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/distributed-ai-resource-fabric/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

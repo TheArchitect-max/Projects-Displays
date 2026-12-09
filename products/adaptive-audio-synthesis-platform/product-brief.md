@@ -2,7 +2,7 @@
 
 TA-IP-069 | Reference name: Cadence
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -41,7 +41,7 @@ Available software for evaluation against your intended use. Deployment suitabil
 - Technical scope: V — An audio-synthesis product with repeatable rendering and governed production work. The offered edition and material boundaries govern review.
 - Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.
@@ -64,28 +64,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 425,000 | 476,595 |
-| Negotiation reference - low | 340,000 | 381,276 |
-| Negotiation reference - high | 535,000 | 599,949 |
-| Recreation cost estimate | 1,800,000 | 2,018,520 |
-| Marketability cost scenario | 2,070,000 | 2,321,298 |
-| Monetisation cost scenario | 2,551,500 | 2,861,252 |
-| Risk-adjusted strategic reference | 2,088,498 | 2,342,042 |
-| Weighted economic reference | 2,105,274 | 2,360,854 |
+| Seller asking reference | 425,000 | 466,140 |
+| Negotiation reference - low | 340,000 | 372,912 |
+| Negotiation reference - high | 535,000 | 586,788 |
+| Recreation cost estimate | 1,800,000 | 1,974,240 |
+| Marketability cost scenario | 2,070,000 | 2,270,376 |
+| Monetisation cost scenario | 2,551,500 | 2,798,485 |
+| Risk-adjusted strategic reference | 2,088,498 | 2,290,665 |
+| Weighted economic reference | 2,105,274 | 2,309,065 |
 
-The retained recreation anchor has no explicit per-role work-package budget in the current methodology register. It remains a low-confidence seller estimate requiring reconstruction before reliance.
+Published baseline retained once: recreation EUR 1,800,000, seller ask EUR 425,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-Source describes a procedural renderer, owned small learned-control checkpoint, authenticated job runtime and CUDA/Colab training definition; no trained neural-waveform checkpoint has qualified for product integration.
+Reviewed first-party work: Audio synthesis, reference and learned-model native engine; Training, promotion and service runtime; Desktop controls, audio interfaces and model adapters. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: V0.14.2 has no promoted neural waveform generator, third-party model rights clearance or commercial music-quality evidence. Model-training scripts alone do not establish Suno-equivalent synthesis.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -93,6 +98,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/adaptive-audio-synthesis-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-audio-synthesis-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

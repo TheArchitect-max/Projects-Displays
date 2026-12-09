@@ -2,15 +2,15 @@
 
 TA-IP-050 | Reference name: Ines
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
-Tattoo-studio operations software with tenant-scoped transactional persistence adapters and an isolated PostgreSQL qualification harness.
+Adds qualified localhost Go-to-Python geometry transport, topology admission, benchmark tooling and low-distortion mesh parameterization research.
 
-Identified edition: Phase 2B.2A / PostgreSQL qualification harness
+Identified edition: Phase 3B / LSCM parameterization research
 
-Tattoo-studio operations software with tenant-scoped transactional persistence adapters and an isolated PostgreSQL qualification harness.
+Adds qualified localhost Go-to-Python geometry transport, topology admission, benchmark tooling and low-distortion mesh parameterization research.
 
 ## Potential acquirers
 
@@ -20,11 +20,12 @@ Tattoo-studio operations software with tenant-scoped transactional persistence a
 
 ## Documented functions
 
-- Record material and consent traceability
-- Review inventory and deposit-state transitions
-- Apply tenant-scoped transactional persistence rules
 - Detect migration drift and ordering errors
 - Prepare isolated database qualification runs
+- Authenticated geometry transport and generated contract integration
+- Topology screening and low-distortion parameterization
+- Reproducible geometry comparisons and regression qualification
+- Written development: Pre-Phase 3C hardening and module reconciliation tooling
 
 ## Output types
 
@@ -34,33 +35,29 @@ Tattoo-studio operations software with tenant-scoped transactional persistence a
 
 ## Material scope boundaries
 
-- The engineering baseline and local software checks do not establish real PostgreSQL runtime acceptance; that remains an open delivery gate.
-- Recipient deployment, tenant migration, security review, studio compliance, payment-provider integration and real-world stencil suitability require separate qualification.
-- The pinned database driver and other third-party components retain their own terms; the offered proprietary value covers first-party work.
+- Nonlinear refinement remains the next phase. Production persistence wiring, full tenant authorization, transport identity and anatomical stencil validation remain open.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — Tattoo-studio operations software with tenant-scoped transactional persistence adapters and an isolated PostgreSQL qualification harness. The offered edition and material boundaries govern review.
+- Technical scope: V — Adds qualified localhost Go-to-Python geometry transport, topology admission, benchmark tooling and low-distortion mesh parameterization research. Nonlinear refinement remains the next phase. Production persistence wiring, full tenant authorization, transport identity and anatomical stencil validation remain open.
 - Evidence and validation: E2 — Tests plus validation/qualification evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Specifically agreed first-party implementation and documentation for Phase 2B.2A / PostgreSQL qualification harness. The previously priced studio, geometry, workflow, authentication and migration foundations are reused once. Added first-party persistence adapters and qualification tooling are included. Real PostgreSQL operation, production tenant migration, payment services, clinical or regulatory acceptance, hosting and third-party ownership rights are excluded.
+Offered first-party scope: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: Pre-Phase 3C hardening and module reconciliation tooling. Written first-party work; release acceptance remains unresolved.
 
 ## Conditions before handover
 
+- Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.
 - Freeze the exact source edition, agreed first-party work, rights and exclusions.
 - Execute and accept the isolated real PostgreSQL runtime qualification before claiming database-specific delivery readiness.
-- Review source-specific reproducibility, component and security evidence under agreed confidentiality.
-- Complete intended-use and recipient-environment acceptance before relying on the identified outputs.
 
 ## Qualification objectives
 
-- Agree a source-specific delivery edition and evaluate the documented functions against your intended use.
-- Close the listed technical, rights and handover conditions before recipient acceptance.
+- Nonlinear refinement remains the next phase. Production persistence wiring, full tenant authorization, transport identity and anatomical stencil validation remain open.
 - Independent legal ownership/title opinion not performed by this internal audit.
 - Freedom-to-operate legal opinion not performed unless separately evidenced.
 - Independent penetration test not assumed unless separately evidenced.
@@ -69,28 +66,34 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 165,500 | 185,592 |
-| Negotiation reference - low | 134,500 | 150,828 |
-| Negotiation reference - high | 207,000 | 232,130 |
-| Recreation cost estimate | 672,000 | 753,581 |
-| Marketability cost scenario | 772,800 | 866,618 |
-| Monetisation cost scenario | 997,920 | 1,119,067 |
-| Risk-adjusted strategic reference | 779,706 | 874,362 |
-| Weighted economic reference | 795,041 | 891,559 |
+| Seller asking reference | 182,500 | 200,166 |
+| Negotiation reference - low | 146,000 | 160,133 |
+| Negotiation reference - high | 228,125 | 250,208 |
+| Recreation cost estimate | 730,000 | 800,664 |
+| Marketability cost scenario | 839,500 | 920,764 |
+| Monetisation cost scenario | 1,084,050 | 1,188,986 |
+| Risk-adjusted strategic reference | 847,002 | 928,992 |
+| Weighted economic reference | 863,661 | 947,263 |
 
-The retained expressly priced scope and successive non-overlapping budgets reconcile below. Equivalent effort and historical anchors are seller assumptions, not actual expenditure, independent quotations or market value. The previously priced studio, geometry, workflow, authentication and migration foundations are reused once. Added first-party persistence adapters and qualification tooling are included. Real PostgreSQL operation, production tenant migration, payment services, clinical or regulatory acceptance, hosting and third-party ownership rights are excluded.
+Published baseline retained once: recreation EUR 702,000, seller ask EUR 174,500. Additional identified work adds recreation EUR 28,000 and ask EUR 8,000. Written development is separately included with acceptance unresolved. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
+- Pre-Phase 3C hardening and module reconciliation tooling — 260 assumed hours; WRITTEN_CANDIDATE_DELTA
 
 ## Individual source review
 
-README documents studio record/consent workflows and local validation conventions; source inspection did not independently execute full PostgreSQL/toolchain or customer workflows.
+Reviewed first-party work: Mesh flattening, topology and LSCM stencil pipeline; Studio domain, PostgreSQL persistence and service contracts; Go-Python bridge, local authentication and operator interfaces. Written development: Pre-Phase 3C hardening and module reconciliation tooling. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
-Remaining limits: No live customer-data security audit, Dutch/EU privacy compliance certification, payment-network authority, medical device qualification or target PostgreSQL compatibility.
+Remaining limits: Nonlinear refinement remains the next phase. Production persistence wiring, full tenant authorization, transport identity and anatomical stencil validation remain open.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -98,6 +101,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/truelane-inkcore/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/truelane-inkcore/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

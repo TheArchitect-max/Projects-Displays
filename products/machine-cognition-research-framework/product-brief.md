@@ -2,7 +2,7 @@
 
 TA-IP-020 | Reference name: Noa
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -41,7 +41,7 @@ The 0.8.0 prototype provides a trained predictive-state layer alongside separate
 - Technical scope: P — A bounded cognition research framework for repeatable memory and adaptation experiments. The offered edition and material boundaries govern review.
 - Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Existing first-party 0.8.0 source (default-branch snapshot), including the described implemented increment. General intelligence, human equivalence, open-world performance, autonomous operation and separate commercial demand are not established or priced.
@@ -67,28 +67,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 85,000 | 95,319 |
-| Negotiation reference - low | 69,000 | 77,377 |
-| Negotiation reference - high | 106,500 | 119,429 |
-| Recreation cost estimate | 690,000 | 773,766 |
-| Marketability cost scenario | 580,635 | 651,124 |
-| Monetisation cost scenario | 395,888 | 443,949 |
-| Risk-adjusted strategic reference | 287,898 | 322,849 |
-| Weighted economic reference | 468,569 | 525,453 |
+| Seller asking reference | 85,000 | 93,228 |
+| Negotiation reference - low | 69,000 | 75,679 |
+| Negotiation reference - high | 106,500 | 116,809 |
+| Recreation cost estimate | 690,000 | 756,792 |
+| Marketability cost scenario | 580,635 | 636,840 |
+| Monetisation cost scenario | 395,888 | 434,210 |
+| Risk-adjusted strategic reference | 287,898 | 315,767 |
+| Weighted economic reference | 468,569 | 513,926 |
 
-The recreation anchor combines an identified base with separately scoped implementation work. The base remains a seller assumption; the scoped component has a role/work-package reproduction budget. Each component is counted once.
+Published baseline retained once: recreation EUR 690,000, seller ask EUR 85,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-Source describes explicit count adaptation, TF-IDF predictive-state linear model, source compilation and testing gate; no new independent checkout run.
+Reviewed first-party work: Typed cognition workspace and modular runtime; Explicit adaptation, task state and safety controls; Workspace interfaces, configuration and inspection tools. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: No consciousness, AGI, broad autonomous cognition, large neural world model, or externally calibrated forecasting.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -96,6 +101,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/machine-cognition-research-framework/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/machine-cognition-research-framework/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

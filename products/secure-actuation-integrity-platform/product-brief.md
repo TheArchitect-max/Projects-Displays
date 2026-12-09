@@ -2,15 +2,15 @@
 
 TA-IP-079 | Reference name: Valeria
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
-Versioned evidence-receipt and handover lifecycle with counterparty-policy acknowledgement, withdrawal and supersession controls.
+Adds assertion-time and current-time trust approval, fail-closed expiry/revocation, append-only provenance receipts and deterministic release replay.
 
-Identified edition: 2.16.0
+Identified edition: 2.18.0 / merged R3 audit hardening
 
-Versioned evidence-receipt and handover lifecycle with counterparty-policy acknowledgement, withdrawal and supersession controls. Transfer readiness remains false: required external counterparty evidence is absent. No verified real counterparty receipt, actuation authority or operational certification.
+Adds assertion-time and current-time trust approval, fail-closed expiry/revocation, append-only provenance receipts and deterministic release replay.
 
 ## Potential acquirers
 
@@ -20,11 +20,12 @@ Versioned evidence-receipt and handover lifecycle with counterparty-policy ackno
 
 ## Documented functions
 
-- Evaluate action permissions
-- Simulate secure-resource scenarios
-- Review qualification decisions
 - Prepare portable handovers
 - Record buyer acceptance evidence
+- Temporal trust approval and revocation enforcement
+- Receipt lineage and deterministic release replay
+- Repository audit and negative-control qualification
+- Written development: Audit-chain enforcement and virtual-action evidence controls
 
 ## Output types
 
@@ -34,33 +35,29 @@ Versioned evidence-receipt and handover lifecycle with counterparty-policy ackno
 
 ## Material scope boundaries
 
-- Transfer readiness remains false: required external counterparty evidence is absent. No verified real counterparty receipt, actuation authority or operational certification.
-- First-party rights, exact delivery and recipient acceptance require project-specific agreement.
+- This is software-only authorization and evidence control. Physical actuation safety, production identities and independent verifier qualification remain open; the next audit-chain candidate is not included.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — Versioned evidence-receipt and handover lifecycle with counterparty-policy acknowledgement, withdrawal and supersession controls. The offered edition and material boundaries govern review.
+- Technical scope: V — Adds assertion-time and current-time trust approval, fail-closed expiry/revocation, append-only provenance receipts and deterministic release replay. This is software-only authorization and evidence control. Physical actuation safety, production identities and independent verifier qualification remain open; the next audit-chain candidate is not included.
 - Evidence and validation: E4 — E3 plus repository-retained independent/external validation evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R3 — R2 plus SBOM/lockfile and provenance/rights-supporting evidence identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Specifically agreed first-party 2.16.0 source, documentation and retained evidence: Versioned evidence-receipt and handover lifecycle with counterparty-policy acknowledgement, withdrawal and supersession controls. Transfer readiness remains false: required external counterparty evidence is absent. No verified real counterparty receipt, actuation authority or operational certification.
+Offered first-party scope: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: Audit-chain enforcement and virtual-action evidence controls. Written first-party work; release acceptance remains unresolved.
 
 ## Conditions before handover
 
+- Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.
 - Freeze the 2.16.0 first-party delivery and reconcile source-specific acceptance records.
 - Dependency manifest exists without an identified lockfile; reproducibility should be reviewed.
-- Complete the legitimate transfer-package acceptance and closure prerequisites; the retained reports currently state that the package is not ready.
-- Produce the agreed delivery manifest and handoff bundle, with the required trust, verification and receipt evidence.
-- Reconcile the existing component inventory with the agreed current release and its development/build dependencies.
 
 ## Qualification objectives
 
-- Agree a source-specific delivery edition and evaluate the documented functions against your intended use.
-- Close the listed technical, rights and handover conditions before recipient acceptance.
+- This is software-only authorization and evidence control. Physical actuation safety, production identities and independent verifier qualification remain open; the next audit-chain candidate is not included.
 - Independent legal ownership/title opinion not performed by this internal audit.
 - Freedom-to-operate legal opinion not performed unless separately evidenced.
 - Independent penetration test not assumed unless separately evidenced.
@@ -69,28 +66,34 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 428,500 | 480,520 |
-| Negotiation reference - low | 342,800 | 384,416 |
-| Negotiation reference - high | 535,625 | 600,650 |
-| Recreation cost estimate | 1,762,000 | 1,975,907 |
-| Marketability cost scenario | 2,127,615 | 2,385,907 |
-| Monetisation cost scenario | 2,616,570 | 2,934,222 |
-| Risk-adjusted strategic reference | 2,146,628 | 2,407,229 |
-| Weighted economic reference | 2,140,657 | 2,400,533 |
+| Seller asking reference | 441,500 | 484,237 |
+| Negotiation reference - low | 353,200 | 387,390 |
+| Negotiation reference - high | 551,875 | 605,297 |
+| Recreation cost estimate | 1,806,000 | 1,980,821 |
+| Marketability cost scenario | 2,180,745 | 2,391,841 |
+| Monetisation cost scenario | 2,681,910 | 2,941,519 |
+| Risk-adjusted strategic reference | 2,200,232 | 2,413,214 |
+| Weighted economic reference | 2,194,112 | 2,406,502 |
 
-Earlier recreation anchor retained once; its prior coverage and uncertainty remain. Added only the individually described implementation work. 112 assumed hours at EUR 94/hour, 15% coordination allowance; EUR 12,000 adopted recreation increment and EUR 3,500 asking-reference increment. No premium for version labels, test counts, scientific claims, future work or unrelated assets.
+Published baseline retained once: recreation EUR 1,779,000, seller ask EUR 433,500. Additional identified work adds recreation EUR 27,000 and ask EUR 8,000. Written development is separately included with acceptance unresolved. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
+- Audit-chain enforcement and virtual-action evidence controls — 250 assumed hours; WRITTEN_CANDIDATE_DELTA
 
 ## Individual source review
 
-Source validation reports 483/483 tests on Python 3.10 and 3.13 at the identified code checkpoint. Later documentation is not independently reaccepted.
+Reviewed first-party work: Safety and access-state policy and authorisation domain; Trust, provider admission, replay and key governance; Evidence interfaces, action receipts and release workflow. Written development: Audit-chain enforcement and virtual-action evidence controls. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
-Remaining limits: Transfer readiness remains false: required external counterparty evidence is absent. No verified real counterparty receipt, actuation authority or operational certification.
+Remaining limits: This is software-only authorization and evidence control. Physical actuation safety, production identities and independent verifier qualification remain open; the next audit-chain candidate is not included.
 
-Price decision: Earlier recreation anchor retained once; its prior coverage and uncertainty remain. Added only the individually described implementation work. 112 assumed hours at EUR 94/hour, 15% coordination allowance; EUR 12,000 adopted recreation increment and EUR 3,500 asking-reference increment. No premium for version labels, test counts, scientific claims, future work or unrelated assets.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -98,6 +101,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/secure-actuation-integrity-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/secure-actuation-integrity-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

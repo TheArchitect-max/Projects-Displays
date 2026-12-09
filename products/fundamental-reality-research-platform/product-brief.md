@@ -2,7 +2,7 @@
 
 TA-IP-112 | Reference name: Astraea
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -43,7 +43,7 @@ Research software combining numerical physics-reference experiments with local d
 - Technical scope: R — Research software combining numerical physics-reference experiments with local dataset-governance checks, versioned evidence records and a bounded astronomical table parser. The offered edition and material boundaries govern review.
 - Evidence and validation: E2 — Tests plus validation/qualification evidence identified. Source-specific diligence and recipient acceptance remain separate.
 - Rights and component obligations: R1 — Repository licence file identified. Source-specific diligence and recipient acceptance remain separate.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Source-specific diligence and recipient acceptance remain separate.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T2 — Source, documentation, tests and licence evidence support bounded handover. Source-specific diligence and recipient acceptance remain separate.
 
 Offered first-party scope: Specifically agreed first-party implementation and documentation. Previously priced numerical-reference, synthetic geometry and record-assurance foundations are retained once. The increment covers only implemented dataset-governance and table-format software. Other portfolio projects, original observational data rights, authenticated scientific ingestion, novel physics, future modules and production operations are excluded.
@@ -65,28 +65,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 16,500 | 18,503 |
-| Negotiation reference - low | 13,000 | 14,578 |
-| Negotiation reference - high | 20,000 | 22,428 |
-| Recreation cost estimate | 53,500 | 59,995 |
-| Marketability cost scenario | 20,691 | 23,203 |
-| Monetisation cost scenario | 13,643 | 15,299 |
-| Risk-adjusted strategic reference | 4,228 | 4,741 |
-| Weighted economic reference | 21,722 | 24,359 |
+| Seller asking reference | 16,500 | 18,097 |
+| Negotiation reference - low | 13,000 | 14,258 |
+| Negotiation reference - high | 20,000 | 21,936 |
+| Recreation cost estimate | 53,500 | 58,679 |
+| Marketability cost scenario | 20,691 | 22,694 |
+| Monetisation cost scenario | 13,643 | 14,964 |
+| Risk-adjusted strategic reference | 4,228 | 4,637 |
+| Weighted economic reference | 21,722 | 23,825 |
 
-The retained priced scope and successive non-overlapping budgets reconcile below. Equivalent effort and historical anchors are seller assumptions, not actual expenditure, independent quotations or market value. Previously priced numerical-reference, synthetic geometry and record-assurance foundations are retained once. The increment covers only implemented dataset-governance and table-format software. Other portfolio projects, original observational data rights, authenticated scientific ingestion, novel physics, future modules and production operations are excluded.
+Published baseline retained once: recreation EUR 53,500, seller ask EUR 16,500. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. All recreation amounts have an explicit scoped budget; effort remains an assumption.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-Source evidence audit describes 123/123 tests and clean-directory replay, 28/28 Git source blobs, and 5 matching JSON outputs.
+Reviewed first-party work: Formal research records and cosmological numerical models; Quadrature, sensitivities, symmetry and data admission; Publisher metadata intake, research CLI and analysis reports. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: NASA original raw bytes, licensing, covariance/Fisher controls and scientific dataset admission not established. R3 blocked; no novel physics result.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -94,6 +99,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/fundamental-reality-research-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-reality-research-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

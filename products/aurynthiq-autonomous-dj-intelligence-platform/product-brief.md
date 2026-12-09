@@ -2,7 +2,7 @@
 
 TA-IP-092 | Reference name: Isadora
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -41,7 +41,7 @@ Evaluate the v0.12 local music-library and audition prototype using your own aut
 - Technical scope: P — A bring-your-own-music prototype for candidate DJ and mashup discovery. The offered edition and material boundaries govern review.
 - Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T2 — Source, documentation, tests and licence evidence support bounded handover. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Existing first-party local DJ and music-library prototype plus the implemented v0.11/v0.12 user-library, declared-use, audition and local-export controls, source, tests and documentation. External music, model weights and runtime ownership, independently cleared music rights, professional listening quality, large-library/hardware qualification and a hosted service are excluded.
@@ -67,28 +67,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 46,000 | 51,584 |
-| Negotiation reference - low | 34,500 | 38,688 |
-| Negotiation reference - high | 57,500 | 64,481 |
-| Recreation cost estimate | 290,000 | 325,206 |
-| Marketability cost scenario | 283,475 | 317,889 |
-| Monetisation cost scenario | 308,306 | 345,734 |
-| Risk-adjusted strategic reference | 237,680 | 266,534 |
-| Weighted economic reference | 274,044 | 307,313 |
+| Seller asking reference | 46,000 | 50,453 |
+| Negotiation reference - low | 34,500 | 37,840 |
+| Negotiation reference - high | 57,500 | 63,066 |
+| Recreation cost estimate | 290,000 | 318,072 |
+| Marketability cost scenario | 283,475 | 310,915 |
+| Monetisation cost scenario | 308,306 | 338,150 |
+| Risk-adjusted strategic reference | 237,680 | 260,687 |
+| Weighted economic reference | 274,044 | 300,571 |
 
-Some dated work-package assumptions are disclosed, but they do not reconstruct the complete retained recreation anchor. A complete scope-specific budget is required.
+Published baseline retained once: recreation EUR 290,000, seller ask EUR 46,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-Source documents FFprobe input gates, WAV preview creation, BPM/harmonic pairing, local rights-declaration checks and hash-bound export receipts.
+Reviewed first-party work: Audio analysis, beat, key and mixing-plan engine; BYOM routing and bounded automated-DJ workflow; Audio interfaces, playlist controls and reports. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: No proven DJ/mashup quality, externally verified music/composition rights, hostile-actor-resistant DRM, SaaS multi-tenancy, GPU production, paid subscription or public publication.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -96,6 +101,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/aurynthiq-autonomous-dj-intelligence-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/aurynthiq-autonomous-dj-intelligence-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
