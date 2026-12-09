@@ -7407,9 +7407,9 @@
     {
       "ref": "TA-IP-094",
       "version": "Separate written V17 development candidate",
-      "developmentEdition": "Separately scoped written development, acceptance unresolved.",
+      "developmentEdition": "R22 runtime unchanged; separately scoped V17 R81A diagnostic and documented next-stage plan. No newly accepted transcription model.",
       "productPosition": "Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.",
-      "offeredEdition": "Previously offered first-party baseline plus distinct additional work: Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Main has not advanced. Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope.",
+      "offeredEdition": "Previously offered first-party baseline plus distinct additional work: Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Runtime was unchanged at the dated offered scope. Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope.",
       "transferPosition": "Conditional handover",
       "assessmentCriteria": [
         {
@@ -7485,6 +7485,14 @@
           "text": "Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Main has not advanced.",
           "items": [
             "Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope."
+          ]
+        },
+        {
+          "title": "Latest source review — 10 December 2026",
+          "text": "Documentation advanced; R22 product runtime unchanged. Separate V17 R81A research diagnostic is source-reported as accepted within scope; source, training and promotion remain on hold.",
+          "items": [
+            "V13 remains active; V16 terminal failure is retained. V17 training and promotion, microphone practice, independent learner and device outcomes and commercial service remain unaccepted.",
+            "Dated offered scope and seller price remain unchanged; any expanded transfer scope requires separate agreement."
           ]
         }
       ]
@@ -8718,7 +8726,7 @@
     {
       "ref": "TA-IP-110",
       "version": "W2C7-Q / bounded research baseline",
-      "developmentEdition": "",
+      "developmentEdition": "W2C7-R bounded offline engineering acceptance reported; the next controlled live acquisition requires separate authorization.",
       "productPosition": "Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software.",
       "offeredEdition": "Previously offered first-party baseline plus distinct additional work: New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification; source records report CPU acceptance. No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD.",
       "transferPosition": "Conditional handover",
@@ -8789,6 +8797,14 @@
           "text": "New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification; source records report CPU acceptance.",
           "items": [
             "No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD."
+          ]
+        },
+        {
+          "title": "Latest source review — 10 December 2026",
+          "text": "W2C7-R offline metadata transport and recovery-integrity scope accepted in source records. No live publisher acquisition or independent scientific qualification.",
+          "items": [
+            "Official comparison, exposure, full semantic review and scientific qualification remain on hold. Exact legacy file hashes and licences remain unresolved; no physical hypothesis is independently established.",
+            "Dated offered scope and seller price remain unchanged; any expanded transfer scope requires separate agreement."
           ]
         }
       ]
@@ -10516,7 +10532,7 @@
     {
       "ref": "TA-IP-135",
       "version": "v1.0.0rc4 / P10 WP3 private engineering acceptance",
-      "developmentEdition": "",
+      "developmentEdition": "RC5 P10 private engineering and handoff accepted in source records; broader release and independent acceptance remain open.",
       "productPosition": "Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.",
       "offeredEdition": "Unique present work only: Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification",
       "transferPosition": "Scope closure required",
@@ -10579,6 +10595,14 @@
           "text": "Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.",
           "items": [
             "Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service."
+          ]
+        },
+        {
+          "title": "Latest source review — 10 December 2026",
+          "text": "RC5 P10 WP1–WP5 private engineering acceptance and reproducible offline handoff reported. No external release, production deployment or security certification.",
+          "items": [
+            "Private offline engineering only; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.",
+            "Dated offered scope and seller price remain unchanged; any expanded transfer scope requires separate agreement."
           ]
         }
       ]

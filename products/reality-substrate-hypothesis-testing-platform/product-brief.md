@@ -49,7 +49,7 @@ Adds a bounded public-source record collector and reconciles source-bound CPU ev
 
 Offered first-party scope: Previously offered first-party baseline plus distinct additional work: New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification; source records report CPU acceptance. No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD.
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: W2C7-R bounded offline engineering acceptance reported; the next controlled live acquisition requires separate authorization.
 
 ## Conditions before handover
 
@@ -89,9 +89,9 @@ Preserved seller baseline EUR 17,500 and recreation EUR 59,500. Distinct new wor
 
 ## Individual source review
 
-Reviewed first-party work: Hypothesis taxonomy, unit checks and bounded physical models; Cross-domain likelihood comparisons and source collection; Research interfaces, model portfolios and evidence output. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed. Additional work: New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification; source records report CPU acceptance.
+Source records report W2C7-R offline transport acceptance and recovery integrity, with repeated CPU regression and matching synthetic replays. No actual publisher requests were made in this transport stage.
 
-Remaining limits: No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD.
+Remaining limits: Official comparison, exposure, full semantic review and scientific qualification remain on hold. Exact legacy file hashes and licences remain unresolved; no physical hypothesis is independently established.
 
 Price decision: Preserved seller baseline EUR 17,500 and recreation EUR 59,500. Distinct new work adds EUR 55,000 recreation and EUR 16,500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
