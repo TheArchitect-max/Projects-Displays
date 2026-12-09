@@ -50,9 +50,9 @@ Proprietary piano-learning software with V13 transcription, strengthened private
 - Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Previously offered first-party baseline plus distinct additional work: Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Main has not advanced. Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope.
+Offered first-party scope: Previously offered first-party baseline plus distinct additional work: Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Runtime was unchanged at the dated offered scope. Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope.
 
-Development: Separately scoped written development, acceptance unresolved.
+Development: R22 runtime unchanged; separately scoped V17 R81A diagnostic and documented next-stage plan. No newly accepted transcription model.
 
 ## Conditions before handover
 
@@ -99,9 +99,9 @@ Preserved seller baseline EUR 244,000 and recreation EUR 1,016,000. Distinct new
 
 ## Individual source review
 
-Source-reported R21/R22 targeted validation and S1I original format qualification; V17 S1J R66 reports 33/33 targeted local checks, with integrated waveform execution pending. Additional work: Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Main has not advanced.
+R22 remains the accepted learner-facing baseline. The new documentation records the separate V17 R81A diagnostic as scoped acceptance, without a new runtime or transcription release.
 
-Remaining limits: Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope.
+Remaining limits: V13 remains active; V16 terminal failure is retained. V17 training and promotion, microphone practice, independent learner and device outcomes and commercial service remain unaccepted.
 
 Price decision: Preserved seller baseline EUR 244,000 and recreation EUR 1,016,000. Distinct new work adds EUR 17,000 recreation and EUR 5,000 asking reference under the existing incremental rule. Historical budget confidence retained.
 

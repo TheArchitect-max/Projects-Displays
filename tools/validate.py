@@ -19,7 +19,7 @@ import subprocess
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
-PIN = "cd0b5109e835c6e9473906e4c0a8fdce57a4db39"
+PIN = "169025f874c5560023bae793f57d4c53ca7dc179"
 EXPECTED_COUNT = 141
 EXPECTED_SELLER_TOTAL = 26202500
 EXPECTED_MIRROR_FILES = 485
@@ -173,6 +173,7 @@ def validate(hub):
         check(len(pdf.pages) == 4, "Factsheet must have 4 pages: " + ref)
         pdf_pages += len(pdf.pages)
         pdf_text = "\n".join(p.extract_text() or "" for p in pdf.pages)
+        check(html.count('data-main-review-20261210="'+ref+'"') == 1, "Missing current source observation: " + ref)
         check(ref in html and ref in brief and ref in pdf_text,
               "Missing asset reference: " + ref)
         check(project["referenceName"] in html and

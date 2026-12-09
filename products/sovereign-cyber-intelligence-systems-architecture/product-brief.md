@@ -45,7 +45,7 @@ Offline engineering and cyber-assurance research platform for declared architect
 
 Offered first-party scope: Unique present work only: Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: RC5 P10 private engineering and handoff accepted in source records; broader release and independent acceptance remain open.
 
 ## Conditions before handover
 
@@ -85,9 +85,9 @@ Initial seller-side work-package estimate for unique present work only. EUR 69,0
 
 ## Individual source review
 
-Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence. Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification
+Source records report RC5 private T1 engineering acceptance through P10 WP5, integrated evidence presentation and reproducible offline handoff. Native regression and CLI qualification remain source-reported.
 
-Remaining limits: Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.
+Remaining limits: Private offline engineering only; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.
 
 Price decision: Initial seller-side work-package estimate for unique present work only. EUR 69,000 reproduction; EUR 20,500 asking reference. No previously listed project IP is included.
 
