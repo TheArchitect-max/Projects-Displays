@@ -130,7 +130,9 @@
         "Compare observations from multiple locations",
         "Retain events requiring investigation",
         "Document uncertainty",
-        "Cross-reference permitted external records"
+        "Cross-reference permitted external records",
+        "Written development: STELLA observation association, calibration, archive and CPU research implementation",
+        "Previously priced written development is now recorded as merged. Only the distinct evidence replay and qualification tooling added after the already priced candidate is proposed for additional reproduction cost."
       ],
       "outputTypes": [
         "Event dossiers",
@@ -138,12 +140,12 @@
         "Review records"
       ],
       "maturity": "Prototype",
-      "maturityNote": "Main is historical v0.1.0; later STELLA development is an unmerged research candidate, not the current released product.",
-      "availability": "Price and exact-source scope requalification required",
-      "askingReferenceEUR": 61000,
+      "maturityNote": "Source-reported bounded software acceptance; no field or physical qualification. Do not reprice the earlier development.",
+      "availability": "Defined AS IS merged first-party software work; scope qualification required",
+      "askingReferenceEUR": 76500,
       "materialBoundaries": [
-        "Research observation software; calibrated field performance and combined sensor interpretation require separate qualification.",
-        "The 3 November EUR 61,000 ask and EUR 540,000 assumed recreation budget include unmerged STELLA development and cannot be presented as an asking price for the current main v0.1.0 software. The frozen 7 October source dossier quoted EUR 45,000 for its historical v0.1.0 scope; that too is not a new quote. First establish exact offered release/development scope, source acceptance and a new complete work budget."
+        "Observation and evidence-review research software; calibrated field performance remains unqualified.",
+        "Source-reported bounded software acceptance; no field or physical qualification. Do not reprice the earlier development."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -171,19 +173,20 @@
         "industrial",
         "specialist"
       ],
-      "summary": "Compare network recovery options, resource constraints and scenario robustness before deciding what to investigate or build.",
-      "overview": "A research platform for evaluating network disruption and recovery choices with traceable comparative outputs.",
+      "summary": "Adds read-only leave-one-scenario-out analysis of recovery-choice stability to the existing synthetic network-resilience workbench.",
+      "overview": "Adds read-only leave-one-scenario-out analysis of recovery-choice stability to the existing synthetic network-resilience workbench.",
       "potentialBuyers": [
         "Infrastructure engineering teams",
         "Network research groups",
         "Resilience consultancies"
       ],
       "capabilities": [
-        "Model network disruption and recovery scenarios",
-        "Compare bounded repair and resource options",
-        "Review recovery-option trade-offs",
         "Assess scenario robustness",
-        "Export traceable evaluation summaries"
+        "Export traceable evaluation summaries",
+        "Scenario influence and decision-stability analysis",
+        "Deterministic replay and edge-case verification",
+        "Separate release and research-extension documentation",
+        "Written development: S03A rights-aware dataset screening and admission records"
       ],
       "outputTypes": [
         "Scenario comparisons",
@@ -191,18 +194,17 @@
         "Evaluation reports"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Network-resilience research software with separately identified development extensions. Field qualification and release-specific recipient acceptance are separate.",
-      "availability": "Composite asking reference conditional on separately accepted source scope",
-      "askingReferenceEUR": 99000,
+      "maturityNote": "The packaged execution baseline remains 3.7.0. Real-network data admission and domain-specific operational qualification remain open; scenario stability is not real-world generalization.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 106500,
       "materialBoundaries": [
-        "Research simulations and software checks do not establish physical network resilience or universal optimisation.",
-        "Development extensions are offered separately from the published release and require delivery-specific acceptance.",
-        "The EUR 99,000 asking reference was calculated for v3.7.0 and separately scoped development increments (EUR 21,000 assumed work on EUR 520,000 legacy base). Main has v3.7.0 but later decision-frontier/leave-one-out candidate work has not been merged. Do not present EUR 99,000 as an independently assessed v3.7-only value; no additional uplift is supported."
+        "The packaged execution baseline remains 3.7.0. Real-network data admission and domain-specific operational qualification remain open; scenario stability is not real-world generalization."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -237,7 +239,8 @@
         "Observe pressure and system health",
         "Compare defensive resource choices",
         "Study degraded operating conditions",
-        "Review historical scenario results"
+        "Review historical scenario results",
+        "Written development: Partial-observation runtime and Google event-contract adapters"
       ],
       "outputTypes": [
         "Resilience dashboards",
@@ -246,8 +249,8 @@
       ],
       "maturity": "Developed software",
       "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 205000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 213000,
       "materialBoundaries": [
         "An engineering and simulation asset. Environment-specific calibration and operational acceptance are separate requirements.",
         "The dated EUR 205,000 asking figure and EUR 871,500 recreation estimate expressly cover the v1.9.1 main software and its evidence/readiness work. The unmerged v1.10 event and partial-observation contracts are excluded; no newly accepted work package or market sale supports an increase."
@@ -255,7 +258,8 @@
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -344,7 +348,8 @@
         "Review temporal changes",
         "Define watch rules",
         "Route material alerts",
-        "Manage subject dossiers and review queues"
+        "Manage subject dossiers and review queues",
+        "Written development: Authorized document connectors and verified collection proofs"
       ],
       "outputTypes": [
         "Subject dossiers",
@@ -353,8 +358,8 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "6.3.0: Main v6.3 does governed materiality, routing and HMAC authenticated bundles/receipts; candidate connectors not released. HMAC is not public-key non-repudiation.",
-      "availability": "Historical composite price on HOLD",
-      "askingReferenceEUR": 169000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 178500,
       "materialBoundaries": [
         "A prototype for authorised evidence workflows. Live source access and production operation require separate acceptance.",
         "EUR 900,000 reproduction model includes EUR 100,000 scoped local-document collection work now in unmerged v6.4 PR. Dated EUR 169,000 composite ask is not a verified main-only quote; historical v6.3 source dossier gave EUR 150,000 (16 Oct)."
@@ -362,7 +367,8 @@
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -437,19 +443,19 @@
         "assurance",
         "education"
       ],
-      "summary": "Explore classical ciphers, test candidate interpretations and review your cryptanalysis results.",
-      "overview": "Cipher-family evaluation contracts, calibrated abstention and explicit refusal when development-derived scores are insufficient.",
+      "summary": "Adds guarded planner handoff, cooperative search budgets, deterministic analysis sessions, explicit-manual controlled adapter execution and session-level comparison with ambiguity reporting.",
+      "overview": "Adds guarded planner handoff, cooperative search budgets, deterministic analysis sessions, explicit-manual controlled adapter execution and session-level comparison with ambiguity reporting.",
       "potentialBuyers": [
         "Cryptography education providers",
         "Historical-text researchers",
         "Security research teams"
       ],
       "capabilities": [
-        "Analyse supported classical cipher families",
-        "Plan and compare analysis methods",
-        "Review candidate and exploratory family evidence",
         "Assess representative calibration examples",
-        "Export comparable research results"
+        "Export comparable research results",
+        "Bounded search and controlled analysis-session execution",
+        "Session comparison and ambiguity handling",
+        "Adversarial regression and reproducible release integration"
       ],
       "outputTypes": [
         "Candidate interpretations",
@@ -457,12 +463,11 @@
         "Calibration summaries"
       ],
       "maturity": "Developed software",
-      "maturityNote": "No qualified general cipher-family classifier, cryptanalytic breakthrough or production detection accuracy.",
+      "maturityNote": "Automatic cipher-family classification remains unqualified and fails closed. Manual bounded execution does not establish general key recovery or break correctly configured modern encryption.",
       "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 102500,
+      "askingReferenceEUR": 109500,
       "materialBoundaries": [
-        "No qualified general cipher-family classifier, cryptanalytic breakthrough or production detection accuracy.",
-        "First-party rights, exact delivery and recipient acceptance require project-specific agreement."
+        "Automatic cipher-family classification remains unqualified and fails closed. Manual bounded execution does not establish general key recovery or break correctly configured modern encryption."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -1071,19 +1076,20 @@
         "enterprise",
         "research"
       ],
-      "summary": "Keep earlier software decisions accessible so your team can review precedents when planning new changes.",
-      "overview": "A governed organisational memory and software-change review engine with precedent retrieval, acceptance decisions, durable recovery freshness, trust-store contracts and offline release evidence.",
+      "summary": "Adds packaging/native-platform assurance, strict point-in-time precedent retrieval, declared outcome-availability masking and authenticated historical-outcome observation receipts.",
+      "overview": "Adds packaging/native-platform assurance, strict point-in-time precedent retrieval, declared outcome-availability masking and authenticated historical-outcome observation receipts.",
       "potentialBuyers": [
         "Engineering organisations",
         "Developer-tool vendors",
         "Enterprise knowledge teams"
       ],
       "capabilities": [
-        "Retrieve attributable software-change precedents",
-        "Govern candidate acceptance and recovery decisions",
-        "Enforce recovery evidence freshness",
         "Review trust-store and release consistency",
-        "Run the offline release qualification gate"
+        "Run the offline release qualification gate",
+        "Historical retrieval and outcome-visibility controls",
+        "Separate-domain outcome observation authentication",
+        "Packaging resources and native-platform regression qualification",
+        "Written development: Externally pinned outcome-observation checkpoints and membership checks"
       ],
       "outputTypes": [
         "Precedent records",
@@ -1091,16 +1097,17 @@
         "Decision histories"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 703000,
+      "maturityNote": "The installed package version remains 2.34.0. Signer-declared timestamps and HMAC receipts do not independently establish when a historical event occurred; infrastructure execution and predictive superiority remain unqualified.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 717500,
       "materialBoundaries": [
-        "Governance records do not authorise production traffic or infrastructure. Provider API execution and public-key nonrepudiation are outside the demonstrated core."
+        "The installed package version remains 2.34.0. Signer-declared timestamps and HMAC receipts do not independently establish when a historical event occurred; infrastructure execution and predictive superiority remain unqualified."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -1173,8 +1180,8 @@
         "software",
         "media"
       ],
-      "summary": "Evidence-linked songwriting and controlled revision software with private workspace, recovery and deployment-assurance foundations, plus a separate offline editorial-export candidate.",
-      "overview": "Deterministic author-controlled editorial ZIP handoff and a detached, hash-anchored ledger of human song-review decisions.",
+      "summary": "Controlled songwriting and revision software with version-bound one-time offer handling and an offline economic scenario evaluator.",
+      "overview": "Controlled songwriting and revision software with version-bound one-time offer handling and an offline economic scenario evaluator. Version-bound offer catalogues and immutable checkout reservations; Replay-safe offer settlement and browser session controls; Offline offer cost, capacity and break-even scenario evaluation.",
       "potentialBuyers": [
         "Music and creator-software vendors",
         "Songwriting and publishing businesses",
@@ -1183,7 +1190,11 @@
       "capabilities": [
         "Deterministic editorial ZIP export and read-only verification",
         "Detached editorial decision ledger and external digest anchor",
-        "CLI privacy, tampering and isolated runtime qualification"
+        "CLI privacy, tampering and isolated runtime qualification",
+        "Version-bound offer catalogues and immutable checkout reservations",
+        "Replay-safe offer settlement and browser session controls",
+        "Offline offer cost, capacity and break-even scenario evaluation",
+        "Offline monthly usage and cohort reporting, reconciliation, command integration and native CPU qualification."
       ],
       "outputTypes": [
         "Lyric projects and revision comparisons",
@@ -1192,12 +1203,13 @@
         "Deployment and compatibility assessments"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Plaintext lyrics and notes require private handling. Hashes do not prove reviewer identity, legal rights or publication approval. Recurring subscriptions and live deployment remain unqualified.",
-      "availability": "Available for discussion; current development candidate has unresolved regression checks",
-      "askingReferenceEUR": 328500,
+      "maturityNote": "Synthetic test inputs and local report; no observed customer demand, real income or commercial deployment.",
+      "availability": "Defined AS IS first-party main; recipient acceptance remains separate",
+      "askingReferenceEUR": 340000,
       "materialBoundaries": [
-        "Plaintext lyrics and notes require private handling. Hashes do not prove reviewer identity, legal rights or publication approval. Recurring subscriptions and live deployment remain unqualified.",
-        "First-party rights, exact delivery and recipient acceptance require project-specific agreement."
+        "Offline acceptance does not authorize recurring billing, real payment-provider operation, hosting, production deployment or third-party rights clearance.",
+        "First-party rights, exact delivery and recipient acceptance require project-specific agreement.",
+        "Synthetic test inputs and local report; no observed customer demand, real income or commercial deployment."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -1237,7 +1249,8 @@
         "Review workload placement",
         "Reserve compatible resources",
         "Observe execution and recovery",
-        "Retain measured qualification evidence"
+        "Retain measured qualification evidence",
+        "Written development: Written distributed execution, model manifests, cgroup and GPU qualification tooling"
       ],
       "outputTypes": [
         "Capacity records",
@@ -1246,15 +1259,16 @@
       ],
       "maturity": "Developed software",
       "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 500000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 522500,
       "materialBoundaries": [
         "Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -1276,19 +1290,20 @@
         "software",
         "research"
       ],
-      "summary": "Organise phenomenology study records, compare bounded research outputs and review controlled synthetic and recovery workflows.",
-      "overview": "Phenomenology research software for organising observations, comparing bounded studies and verifying synthetic reference and recovery workflows.",
+      "summary": "Adds an offline, exact-version publisher file-metadata preflight to the existing research-source admission chain.",
+      "overview": "Adds an offline, exact-version publisher file-metadata preflight to the existing research-source admission chain.",
       "potentialBuyers": [
         "Perception research groups",
         "Scientific data teams",
         "Research software vendors"
       ],
       "capabilities": [
-        "Organise structured study records",
-        "Compare bounded study and reference outputs",
-        "Generate explicitly synthetic software-test subjects",
         "Prepare portable evidence and recovery packages",
-        "Review source-readiness and qualification conditions"
+        "Review source-readiness and qualification conditions",
+        "Version-pinned file-metadata parsing and admission rules",
+        "Malformed-metadata and provenance regression cases",
+        "Source-gate integration and bounded documentation",
+        "Written development: Exact-version publisher file-metadata crosschecks"
       ],
       "outputTypes": [
         "Study records",
@@ -1297,18 +1312,17 @@
         "Review and recovery packages"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Developed research or product software within the identified edition and material boundaries. Intended-use and recipient acceptance remain separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 226500,
+      "maturityNote": "Publisher metadata is distinct from authentic participant-file admission, lawful processing and scientific validation. The live archive crosscheck is a separate open development proposal.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 231000,
       "materialBoundaries": [
-        "Synthetic subjects and software qualification do not establish human, biological, optical, causal or clinical results.",
-        "Actual-data provenance, independent custody, scientific acceptance and production key governance require separate qualification.",
-        "The proposed umbrella product identity is a roadmap; this asset remains DMT Laser Phenomenology Engine."
+        "Publisher metadata is distinct from authentic participant-file admission, lawful processing and scientific validation. The live archive crosscheck is a separate open development proposal."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -1396,7 +1410,8 @@
         "Review estimated state and uncertainty",
         "Supervise bounded workflows",
         "Recover retained sessions",
-        "Replay evaluation histories"
+        "Replay evaluation histories",
+        "Written development: Finite-input hardening and repository-wide fusion runtime corrections"
       ],
       "outputTypes": [
         "Twin state records",
@@ -1405,15 +1420,16 @@
       ],
       "maturity": "Developed software",
       "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 240000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 247500,
       "materialBoundaries": [
         "Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -1552,7 +1568,8 @@
         "Work within declared resource limits",
         "Retain project state",
         "Review configurable quality conditions",
-        "Study optional higher-capability review"
+        "Study optional higher-capability review",
+        "Written development: Hybrid model routing, long-form workflow, RAG, checkpointing and operator-governance candidate"
       ],
       "outputTypes": [
         "Long-form work records",
@@ -1561,15 +1578,17 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 20000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 94500,
       "materialBoundaries": [
-        "A generation and revision workflow prototype. Third-party model and service entitlements are separately scoped."
+        "A generation and revision workflow prototype. Third-party model and service entitlements are separately scoped.",
+        "Main contains definition documents; the functional implementation is written development, separately included in the estimate with acceptance unresolved."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -1689,7 +1708,7 @@
     {
       "ref": "TA-IP-031",
       "slug": "mt2050-experimental-dynamics",
-      "title": "MT2050 Experimental Dynamics",
+      "title": "Advanced Systems Simulation & Evidence Qualification Platform",
       "referenceName": "Valentina",
       "categoryId": "aerospace-mobility",
       "buyerGroupIds": [
@@ -1698,19 +1717,20 @@
         "mobility",
         "specialist"
       ],
-      "summary": "Compare advanced-dynamics scenarios and review how assumptions and uncertainty affect your simulated results.",
-      "overview": "A dynamic-systems research platform for comparable, replayable engineering studies.",
+      "summary": "Adds portable study archives and strict manifest serialization to the simulation and evidence-qualification workbench; the product and repository name are now Advanced Systems Simulation & Evidence Qualification Platform.",
+      "overview": "Adds portable study archives and strict manifest serialization to the simulation and evidence-qualification workbench; the product and repository name are now Advanced Systems Simulation & Evidence Qualification Platform.",
       "potentialBuyers": [
         "Vehicle research teams",
         "Simulation software vendors",
         "Engineering consultancies"
       ],
       "capabilities": [
-        "Create configurable dynamic-system studies",
-        "Review calibration evidence",
-        "Compare model versions",
         "Assess uncertainty",
-        "Replay qualification packages"
+        "Replay qualification packages",
+        "Portable study archive construction and verification",
+        "Strict manifest serialization and malformed-input controls",
+        "Archive replay regression and compatibility documentation",
+        "Written development: Independent replay admission and portable-archive verification controls"
       ],
       "outputTypes": [
         "Engineering comparisons",
@@ -1718,16 +1738,17 @@
         "Replayable study dossiers"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 250000,
+      "maturityNote": "The package still identifies 0.14.0; portable-archive WP1 is merged development. Independent replay admission is pending. Simulation output is not physical certification or evidence for speculative dynamics.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 260500,
       "materialBoundaries": [
-        "Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately."
+        "The package still identifies 0.14.0; portable-archive WP1 is merged development. Independent replay admission is pending. Simulation output is not physical certification or evidence for speculative dynamics."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -1815,7 +1836,8 @@
         "Generate reference and checklist material",
         "Record citation evidence",
         "Track source changes",
-        "Manage human review queues"
+        "Manage human review queues",
+        "Written development: Written matter-graph workspace and integrated architecture documentation"
       ],
       "outputTypes": [
         "Knowledge workspaces",
@@ -1824,15 +1846,16 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 100000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 113500,
       "materialBoundaries": [
         "A legal-operations knowledge prototype. Its content and workflow must be reviewed for the intended jurisdiction and use."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -2028,7 +2051,8 @@
         "Compare declared study settings",
         "Retain reproducible benchmark records",
         "Review experimental outcomes",
-        "Prepare research evidence"
+        "Prepare research evidence",
+        "Written development: ANEP v18.4 spiking dynamics, sparse topology, adaptive budgets and memory-control research code"
       ],
       "outputTypes": [
         "Experiment records",
@@ -2037,15 +2061,17 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 45000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 126000,
       "materialBoundaries": [
-        "Computational neural-dynamics research. Biological equivalence and experimental outcomes require separate evidence."
+        "Computational neural-dynamics research. Biological equivalence and experimental outcomes require separate evidence.",
+        "Main contains definition documents; the functional implementation is written development, separately included in the estimate with acceptance unresolved."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -2120,19 +2146,19 @@
         "enterprise",
         "assurance"
       ],
-      "summary": "Compare software components against your requirements and review the evidence before selecting them.",
-      "overview": "A software-assurance asset for controlled component discovery and qualification.",
+      "summary": "Adds live-qualification evidence admission, export and command-line workflows to the software-assurance control plane.",
+      "overview": "Adds live-qualification evidence admission, export and command-line workflows to the software-assurance control plane.",
       "potentialBuyers": [
         "Developer-tool companies",
         "Software assurance teams",
         "Enterprise architecture groups"
       ],
       "capabilities": [
-        "Discover candidate components",
-        "Review capability and rights evidence",
-        "Compare benchmark records",
         "Control qualification decisions",
-        "Retain governance and recovery histories"
+        "Retain governance and recovery histories",
+        "Live qualification evidence contracts and validation",
+        "Evidence export and command-line integration",
+        "Negative controls and release regression"
       ],
       "outputTypes": [
         "Component dossiers",
@@ -2140,11 +2166,11 @@
         "Qualification decisions"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
+      "maturityNote": "The software can inspect bounded evidence records; independently operated deployment hosts, real external trust identities and a completed multi-role live qualification ceremony remain open.",
       "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 475000,
+      "askingReferenceEUR": 478500,
       "materialBoundaries": [
-        "Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately."
+        "The software can inspect bounded evidence records; independently operated deployment hosts, real external trust identities and a completed multi-role live qualification ceremony remain open."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -2377,19 +2403,20 @@
         "enterprise",
         "assurance"
       ],
-      "summary": "Follow asset histories, review supporting records and assess what is ready for a documented handover.",
-      "overview": "A registry and assurance product for attributable assets, evidence and handover records.",
+      "summary": "Adds archive-backed governance recovery and a read-only compaction preflight, alongside authorization and registry hardening.",
+      "overview": "Adds archive-backed governance recovery and a read-only compaction preflight, alongside authorization and registry hardening.",
       "potentialBuyers": [
         "Registry software vendors",
         "Assurance service firms",
         "Enterprise audit teams"
       ],
       "capabilities": [
-        "Register digital asset identities",
-        "Link claims to evidence",
-        "Maintain record histories",
         "Prepare assurance dossiers",
-        "Review transfer and recovery records"
+        "Review transfer and recovery records",
+        "Signed archive and restore-governance verification",
+        "Read-only compaction diagnostics and registry hardening",
+        "Adversarial regression and acceptance-boundary documentation",
+        "Written development: API boundary hardening and repository-wide consistency corrections"
       ],
       "outputTypes": [
         "Asset registries",
@@ -2397,16 +2424,17 @@
         "Transfer histories"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 650000,
+      "maturityNote": "The source documents still label 5.3 R1 not accepted. Its presence on main is not acceptance evidence. No pruning is authorized; durable offsite archives, production recovery and external trust remain separate.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 663000,
       "materialBoundaries": [
-        "Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately."
+        "The source documents still label 5.3 R1 not accepted. Its presence on main is not acceptance evidence. No pruning is authorized; durable offsite archives, production recovery and external trust remain separate."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -2492,7 +2520,8 @@
         "Manage generation requests",
         "Review external service qualification",
         "Track output and delivery records",
-        "Maintain library and commercial workflows"
+        "Maintain library and commercial workflows",
+        "Written development: Evidence-selected provider routing and admission rules"
       ],
       "outputTypes": [
         "Generation job records",
@@ -2501,15 +2530,16 @@
       ],
       "maturity": "Developed software",
       "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 650000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 656000,
       "materialBoundaries": [
         "Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -2584,19 +2614,20 @@
         "research",
         "specialist"
       ],
-      "summary": "Follow your breathing sessions and review clearly labelled feedback to support your personal practice.",
-      "overview": "A guided biofeedback product for clearly labelled breathing-session observation.",
+      "summary": "Updates physiological-signal adapters, guided-session behavior and traceable session manifests for the bounded biofeedback prototype.",
+      "overview": "Updates physiological-signal adapters, guided-session behavior and traceable session manifests for the bounded biofeedback prototype.",
       "potentialBuyers": [
         "Wellness software vendors",
         "Human-performance research teams",
         "Digital experience developers"
       ],
       "capabilities": [
-        "Guide breathing sessions",
-        "Observe supported pulse inputs",
-        "Display signal quality",
         "Review session feedback",
-        "Retain attributable session records"
+        "Retain attributable session records",
+        "Sensor-source and guided-session integration",
+        "Traceable session manifests and signal-state controls",
+        "Campaign regressions and explicit end-user scope",
+        "Written development: Strict structural admission for physical-campaign evidence packages"
       ],
       "outputTypes": [
         "Session histories",
@@ -2604,16 +2635,17 @@
         "Observation records"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 300000,
+      "maturityNote": "Camera and compatible sensor paths require device-specific evidence; a synthetic demonstration is not a real physiological measurement, medical effect or production-qualified intervention.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 308500,
       "materialBoundaries": [
-        "Breathing-session and biofeedback software for a defined wellness or research scope; clinical diagnosis is excluded."
+        "Camera and compatible sensor paths require device-specific evidence; a synthetic demonstration is not a real physiological measurement, medical effect or production-qualified intervention."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -2690,19 +2722,20 @@
         "software",
         "specialist"
       ],
-      "summary": "Trace studio materials and consent, manage inventory and deposit workflow state, and review bounded persistence and migration safeguards.",
-      "overview": "Tattoo-studio operations software with tenant-scoped transactional persistence adapters and an isolated PostgreSQL qualification harness.",
+      "summary": "Adds qualified localhost Go-to-Python geometry transport, topology admission, benchmark tooling and low-distortion mesh parameterization research.",
+      "overview": "Adds qualified localhost Go-to-Python geometry transport, topology admission, benchmark tooling and low-distortion mesh parameterization research.",
       "potentialBuyers": [
         "Tattoo-industry software vendors",
         "Studio-management platform developers",
         "Specialist operations software businesses"
       ],
       "capabilities": [
-        "Record material and consent traceability",
-        "Review inventory and deposit-state transitions",
-        "Apply tenant-scoped transactional persistence rules",
         "Detect migration drift and ordering errors",
-        "Prepare isolated database qualification runs"
+        "Prepare isolated database qualification runs",
+        "Authenticated geometry transport and generated contract integration",
+        "Topology screening and low-distortion parameterization",
+        "Reproducible geometry comparisons and regression qualification",
+        "Written development: Pre-Phase 3C hardening and module reconciliation tooling"
       ],
       "outputTypes": [
         "Traceability and workflow records",
@@ -2710,18 +2743,17 @@
         "Migration and qualification assessments"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 165500,
+      "maturityNote": "Nonlinear refinement remains the next phase. Production persistence wiring, full tenant authorization, transport identity and anatomical stencil validation remain open.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 182500,
       "materialBoundaries": [
-        "The engineering baseline and local software checks do not establish real PostgreSQL runtime acceptance; that remains an open delivery gate.",
-        "Recipient deployment, tenant migration, security review, studio compliance, payment-provider integration and real-world stencil suitability require separate qualification.",
-        "The pinned database driver and other third-party components retain their own terms; the offered proprietary value covers first-party work."
+        "Nonlinear refinement remains the next phase. Production persistence wiring, full tenant authorization, transport identity and anatomical stencil validation remain open."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -2796,8 +2828,8 @@
         "software",
         "research"
       ],
-      "summary": "Compare perception results across different types of input and review the evidence behind each interpretation.",
-      "overview": "A multimodal perception research asset for repeatable, evidence-governed studies.",
+      "summary": "Multimodal perception research and source-governed quantitative measurement qualification, including a complete measurement-consistency audit.",
+      "overview": "Multimodal perception research and source-governed quantitative measurement qualification, including a complete measurement-consistency audit. Quantitative comparison foundation and source qualification; Original-asset provenance and measurement adapters; Exhaustive measurement consistency and precision audit.",
       "potentialBuyers": [
         "Perception research groups",
         "AI software vendors",
@@ -2808,7 +2840,10 @@
         "Compare declared research conditions",
         "Review benchmark evidence",
         "Preserve source provenance",
-        "Control scientific claim promotion"
+        "Control scientific claim promotion",
+        "Quantitative comparison foundation and source qualification",
+        "Original-asset provenance and measurement adapters",
+        "Exhaustive measurement consistency and precision audit"
       ],
       "outputTypes": [
         "Experiment comparisons",
@@ -2816,11 +2851,12 @@
         "Release evidence"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 160000,
+      "maturityNote": "Source-reported v40 WP5 CPU engineering PASS: 352 core, 21 targeted and four tooling checks; wheel and six smoke checks. The recorded external measurement review is not an independent scientific acceptance. Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.",
+      "availability": "Defined AS IS first-party main; recipient acceptance remains separate",
+      "askingReferenceEUR": 180500,
       "materialBoundaries": [
-        "Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately."
+        "Stage 2 scientific acceptance remains OPEN; all seven comparison groups blocked, precision and replicate equivalence unresolved. No independent quantitative validation or production qualification established.",
+        "First-party rights, exact delivery and recipient acceptance require project-specific agreement."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -2860,7 +2896,8 @@
         "Govern capability and strong-baseline comparisons",
         "Prepare controlled-study evidence packages",
         "Bind cross-model runs to matched protocols",
-        "Verify nested evidence, lineage and report integrity"
+        "Verify nested evidence, lineage and report integrity",
+        "Written development: Real-model H1-H7 execution-preparation and admission tooling"
       ],
       "outputTypes": [
         "Controlled-study and replication packages",
@@ -2869,8 +2906,8 @@
       ],
       "maturity": "Developed software",
       "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 519000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 523500,
       "materialBoundaries": [
         "The v2.1 engineering release qualifies the study machinery; real model-backed H1–H7 scientific exit and independent scientific assessment remain separate.",
         "Fixture outcomes do not establish model superiority, human-level performance or cross-domain robustness. Later roadmap promotion remains conditional on accepted scientific evidence.",
@@ -2879,7 +2916,8 @@
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -2902,8 +2940,8 @@
         "research",
         "industrial"
       ],
-      "summary": "Review signal patterns and maintenance-model results before selecting a model for your intended use.",
-      "overview": "A signal-intelligence product for condition review and maintenance research.",
+      "summary": "Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration.",
+      "overview": "Signal intelligence and maintenance research with qualified benchmark admission, bounded observation ingestion and durable local segment orchestration. Benchmark source and admission integrity, replay and evidence review; Bounded observation ingestion, journalling and segmented persistence; Transactional local segment orchestration, idempotency and audit.",
       "potentialBuyers": [
         "Industrial AI vendors",
         "Maintenance software developers",
@@ -2914,7 +2952,11 @@
         "Identify modelled anomalies",
         "Estimate remaining service life",
         "Monitor governed inference",
-        "Retain release evidence"
+        "Retain release evidence",
+        "Benchmark source and admission integrity, replay and evidence review",
+        "Bounded observation ingestion, journalling and segmented persistence",
+        "Transactional local segment orchestration, idempotency and audit",
+        "File intake, bounded local intake service and persistent storage-governance improvements"
       ],
       "outputTypes": [
         "Condition scores",
@@ -2922,11 +2964,13 @@
         "Model qualification records"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 425000,
+      "maturityNote": "No physical storage bound, external dataset admission or field qualification.",
+      "availability": "Defined AS IS first-party main; recipient acceptance remains separate",
+      "askingReferenceEUR": 452500,
       "materialBoundaries": [
-        "Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately."
+        "Independent source and rights reviews remain HOLD; field adapters, resource management, backpressure, native matrix and production throughput are not qualified.",
+        "First-party rights, exact delivery and recipient acceptance require project-specific agreement.",
+        "No physical storage bound, external dataset admission or field qualification."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -3004,19 +3048,19 @@
         "software",
         "research"
       ],
-      "summary": "Bring different forms of observation together and compare their contribution to your research.",
-      "overview": "A multimodal research prototype for coordinated observation and attributable experiments.",
+      "summary": "Adds bounded external sensor/model adapter contracts, evidence-governed research sessions, comparable optimization benchmarks and preregistered spatiotemporal hypothesis-testing workflows.",
+      "overview": "Adds bounded external sensor/model adapter contracts, evidence-governed research sessions, comparable optimization benchmarks and preregistered spatiotemporal hypothesis-testing workflows.",
       "potentialBuyers": [
         "Sensor research groups",
         "Scientific software vendors",
         "Human-state research teams"
       ],
       "capabilities": [
-        "Organise multiple observation streams",
-        "Review quality and missing data",
-        "Align recorded sessions",
         "Study adaptive experiments",
-        "Retain research provenance"
+        "Retain research provenance",
+        "External adapter and governed research-session integration",
+        "Comparable optimization problem and benchmark contracts",
+        "Preregistered spatial-temporal tests and replay verification"
       ],
       "outputTypes": [
         "Observation sessions",
@@ -3024,11 +3068,11 @@
         "Replay records"
       ],
       "maturity": "Prototype",
-      "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
+      "maturityNote": "Statistical associations do not establish causality or a novel physical mechanism. Simulator contracts are not quantum-hardware results or quantum advantage; external domain qualification remains open.",
       "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 115000,
+      "askingReferenceEUR": 126500,
       "materialBoundaries": [
-        "A multimodal research prototype. Human-state conclusions and physical sensor performance require domain-specific qualification."
+        "Statistical associations do not establish causality or a novel physical mechanism. Simulator contracts are not quantum-hardware results or quantum advantage; external domain qualification remains open."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -3423,19 +3467,20 @@
         "software",
         "research"
       ],
-      "summary": "Compare reasoning approaches in repeatable experiments and assess which results your evidence supports.",
-      "overview": "A bounded reasoning research platform for repeatable experiments and evidence-led comparison.",
+      "summary": "Extends bounded reasoning experiments with dependency-gated belief revision, evidence/claim graphs, revision controls and repository-wide research validation hardening.",
+      "overview": "Extends bounded reasoning experiments with dependency-gated belief revision, evidence/claim graphs, revision controls and repository-wide research validation hardening.",
       "potentialBuyers": [
         "AI research groups",
         "Reasoning-tool developers",
         "Scientific software vendors"
       ],
       "capabilities": [
-        "Run reasoning experiments",
-        "Study planning and uncertainty",
-        "Compare research extensions",
         "Track claim-promotion conditions",
-        "Retain reproducible evidence"
+        "Retain reproducible evidence",
+        "Dependency-aware belief and claim-graph research",
+        "Revision propagation and evidence-ledger integration",
+        "Research-lineage integrity and adversarial regression",
+        "Written development: Cross-domain retrospective evaluation and source-qualified model adapter"
       ],
       "outputTypes": [
         "Reasoning study records",
@@ -3443,16 +3488,17 @@
         "Research release material"
       ],
       "maturity": "Research software",
-      "maturityNote": "Research software for bounded studies; scientific outcomes require their own evidence.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 80000,
+      "maturityNote": "Finite synthetic research tasks do not demonstrate open-world reasoning, general intelligence or broad customer performance. The next cross-domain retrospective evaluation is still an open candidate.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 95500,
       "materialBoundaries": [
-        "Bounded reasoning research software. Broad general-intelligence claims are outside the offered scope."
+        "Finite synthetic research tasks do not demonstrate open-world reasoning, general intelligence or broad customer performance. The next cross-domain retrospective evaluation is still an open candidate."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -3989,17 +4035,19 @@
         "software",
         "research"
       ],
-      "summary": "QUBO structural-analysis research software with a separately specified weighted Max-3-SAT encoding, explicit auxiliary-variable accounting and bounded exhaustive objective checks.",
-      "overview": "Structural QUBO analysis with bounded encodings, benchmark laboratory, batched solvers, resumable campaigns, QPLIB corpus ingestion and paired statistical/Pareto analysis.",
+      "summary": "Adds instance characterization, solver-portfolio selection, bounded orchestration and algorithm-discovery/counterexample research to the QUBO analysis platform.",
+      "overview": "Adds instance characterization, solver-portfolio selection, bounded orchestration and algorithm-discovery/counterexample research to the QUBO analysis platform.",
       "potentialBuyers": [
         "Optimisation research teams",
         "Planning software vendors",
         "Scientific software developers"
       ],
       "capabilities": [
-        "Batched solver and benchmark laboratory beyond 0.3",
         "Resumable campaigns and source-qualified QPLIB corpus",
-        "Paired statistics, Pareto analysis and negative-control regression"
+        "Paired statistics, Pareto analysis and negative-control regression",
+        "Structural instance features and solver-portfolio selection",
+        "Bounded orchestration and counterexample experiments",
+        "Exact-reference comparison and reproducibility regression"
       ],
       "outputTypes": [
         "Problem diagnostics",
@@ -4007,12 +4055,11 @@
         "Scaling reports"
       ],
       "maturity": "Prototype",
-      "maturityNote": "No universal solver superiority, complexity breakthrough, quantum advantage or current GPU qualification is inferred.",
+      "maturityNote": "Bounded benchmark outcomes are not universal solver superiority or a new algorithm theorem. A current report/protocol hotfix is open; external scale and independent benchmarking remain separate.",
       "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 97500,
+      "askingReferenceEUR": 104500,
       "materialBoundaries": [
-        "No universal solver superiority, complexity breakthrough, quantum advantage or current GPU qualification is inferred.",
-        "First-party rights, exact delivery and recipient acceptance require project-specific agreement."
+        "Bounded benchmark outcomes are not universal solver superiority or a new algorithm theorem. A current report/protocol hotfix is open; external scale and independent benchmarking remain separate."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -4051,7 +4098,8 @@
         "Study controlled model growth",
         "Compare validation outcomes",
         "Govern candidate acceptance",
-        "Recover and replay retained states"
+        "Recover and replay retained states",
+        "Written development: Transactional lifecycle, strict contracts and concurrency controls"
       ],
       "outputTypes": [
         "Candidate models",
@@ -4060,15 +4108,16 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 190000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 199500,
       "materialBoundaries": [
         "Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -4090,19 +4139,23 @@
         "software",
         "research"
       ],
-      "summary": "Compare synthetic measurement qualifications and check declared source, rights, split and protocol prerequisites before any external benchmark admission.",
-      "overview": "Developed neural-research software for finite synthetic qualification comparisons and bounded, data-free external benchmark entry checks.",
+      "summary": "Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment.",
+      "overview": "Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Published-asset metadata inventory and source reconciliation; Metadata-only benchmark suitability and subject-group separation checks; Bounded suitability reporting, replay and verification.",
       "potentialBuyers": [
         "Computational-neuroscience research teams",
         "Research-software and simulation vendors",
         "Neural-systems methodology and evaluation groups"
       ],
       "capabilities": [
-        "Compose source-locked synthetic neural studies",
-        "Compare bounded measurement and observation qualifications",
-        "Preserve indistinguishable model alternatives",
         "Check declared source, rights, split and protocol conditions",
-        "Verify bounded local payload integrity without dataset admission"
+        "Verify bounded local payload integrity without dataset admission",
+        "Publisher metadata schema and identity reconciliation",
+        "Failure-path and recorded-response regression",
+        "Evidence and source-acceptance reconciliation",
+        "Published-asset metadata inventory and source reconciliation",
+        "Metadata-only benchmark suitability and subject-group separation checks",
+        "Bounded suitability reporting, replay and verification",
+        "Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis"
       ],
       "outputTypes": [
         "Synthetic cross-qualification and witness reports",
@@ -4110,13 +4163,13 @@
         "Schema-checked comparison and lineage packages"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Developed research or product software within the identified edition and material boundaries. Intended-use and recipient acceptance remain separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 964000,
+      "maturityNote": "Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification.",
+      "availability": "Defined AS IS first-party main; recipient acceptance remains separate",
+      "askingReferenceEUR": 981000,
       "materialBoundaries": [
-        "Retained qualification applies to its identified source and environment. Full replay in a different local environment still has unresolved numerical discrepancies; recipient-environment acceptance remains open.",
-        "Cross-qualification results are finite synthetic comparisons. Data-free source-entry checks assess declarations and local integrity; they do not admit a real dataset or establish source authenticity or legal clearance.",
-        "External scientific benchmarking remains closed. No unique biological mechanism, EEG/BCI validity, causal or clinical finding, AGI or production readiness is established."
+        "Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.",
+        "First-party rights, exact delivery and recipient acceptance require project-specific agreement.",
+        "Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -4143,19 +4196,20 @@
         "software",
         "research"
       ],
-      "summary": "Review ECG signal quality and compare research results for your cardiac-signal studies.",
-      "overview": "A cardiac-signal research prototype for quality assessment and controlled evaluation.",
+      "summary": "Adds governed external waveform-source handling, dataset/model lifecycle controls and an opt-in sequential private PTB-XL source-feasibility path.",
+      "overview": "Adds governed external waveform-source handling, dataset/model lifecycle controls and an opt-in sequential private PTB-XL source-feasibility path.",
       "potentialBuyers": [
         "Cardiac research groups",
         "Scientific software vendors",
         "Medical research tool developers"
       ],
       "capabilities": [
-        "Inspect supplied cardiac signals",
-        "Review signal quality",
-        "Govern dataset records",
         "Compare predictions with declared references",
-        "Track model acceptance decisions"
+        "Track model acceptance decisions",
+        "Governed waveform-source and private replay integration",
+        "Dataset admission and model-lifecycle research controls",
+        "Source feasibility, negative controls and reproducible qualification",
+        "Written development: Public publisher-listing connectivity and metadata-probe tooling"
       ],
       "outputTypes": [
         "Signal quality reports",
@@ -4163,16 +4217,17 @@
         "Model review dossiers"
       ],
       "maturity": "Prototype",
-      "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 250000,
+      "maturityNote": "Operator assertions and checksum/replay controls do not establish independent rights clearance, authentic patient-cohort admission, clinical validity or production approval. The publisher connectivity probe remains a separate open candidate.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 265000,
       "materialBoundaries": [
-        "Cardiac-signal research and quality-analysis software. Clinical diagnosis and certified medical performance are excluded."
+        "Operator assertions and checksum/replay controls do not establish independent rights clearance, authentic patient-cohort admission, clinical validity or production approval. The publisher connectivity probe remains a separate open candidate."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -4195,19 +4250,20 @@
         "research",
         "assurance"
       ],
-      "summary": "Review permissions and decision records before authorising a controlled resource action.",
-      "overview": "Versioned evidence-receipt and handover lifecycle with counterparty-policy acknowledgement, withdrawal and supersession controls.",
+      "summary": "Adds assertion-time and current-time trust approval, fail-closed expiry/revocation, append-only provenance receipts and deterministic release replay.",
+      "overview": "Adds assertion-time and current-time trust approval, fail-closed expiry/revocation, append-only provenance receipts and deterministic release replay.",
       "potentialBuyers": [
         "Security software vendors",
         "Device research groups",
         "Assurance product teams"
       ],
       "capabilities": [
-        "Evaluate action permissions",
-        "Simulate secure-resource scenarios",
-        "Review qualification decisions",
         "Prepare portable handovers",
-        "Record buyer acceptance evidence"
+        "Record buyer acceptance evidence",
+        "Temporal trust approval and revocation enforcement",
+        "Receipt lineage and deterministic release replay",
+        "Repository audit and negative-control qualification",
+        "Written development: Audit-chain enforcement and virtual-action evidence controls"
       ],
       "outputTypes": [
         "Authorisation records",
@@ -4215,17 +4271,17 @@
         "Transfer packages"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Transfer readiness remains false: required external counterparty evidence is absent. No verified real counterparty receipt, actuation authority or operational certification.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 428500,
+      "maturityNote": "This is software-only authorization and evidence control. Physical actuation safety, production identities and independent verifier qualification remain open; the next audit-chain candidate is not included.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 441500,
       "materialBoundaries": [
-        "Transfer readiness remains false: required external counterparty evidence is absent. No verified real counterparty receipt, actuation authority or operational certification.",
-        "First-party rights, exact delivery and recipient acceptance require project-specific agreement."
+        "This is software-only authorization and evidence control. Physical actuation safety, production identities and independent verifier qualification remain open; the next audit-chain candidate is not included."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -4261,7 +4317,8 @@
         "Compare calibration alternatives",
         "Review learning evidence",
         "Prepare portable engineering packages",
-        "Replay regression studies"
+        "Replay regression studies",
+        "Written development: Written holdout model research and locked forward-validation workflow"
       ],
       "outputTypes": [
         "Configuration comparisons",
@@ -4270,15 +4327,16 @@
       ],
       "maturity": "Developed software",
       "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 300000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 306000,
       "materialBoundaries": [
         "Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -4936,7 +4994,8 @@
       "capabilities": [
         "Local tenant, quota and internal portal modules beyond the priced research corpus",
         "Synthetic signed billing custody and offline Stripe-format inbox",
-        "Integrated offline admission and rejection qualification"
+        "Integrated offline admission and rejection qualification",
+        "Written development: Offline payment-inbox metadata preflight and replay checks"
       ],
       "outputTypes": [
         "Vehicle reference records",
@@ -4945,8 +5004,8 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "No live payments, public SaaS, OEM commercial redistribution grant, physical fitment proof or production vehicle actuation. Offline signatures do not prove real payment.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 131000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 134000,
       "materialBoundaries": [
         "No live payments, public SaaS, OEM commercial redistribution grant, physical fitment proof or production vehicle actuation. Offline signatures do not prove real payment.",
         "First-party rights, exact delivery and recipient acceptance require project-specific agreement."
@@ -4954,7 +5013,8 @@
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -4977,19 +5037,23 @@
         "media",
         "education"
       ],
-      "summary": "Build focused piano practice around your own music, follow visual guidance and review your progress.",
-      "overview": "A distinct piano learning, performance and production application asset.",
+      "summary": "Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line.",
+      "overview": "Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. Loss-aware private library backup and conservative recovery; Context-bound saved-progress comparison and adaptive practice curriculum; V17 metadata/source qualification and separately scoped acoustic research.",
       "potentialBuyers": [
         "Music education vendors",
         "Creator-tool developers",
         "Piano product teams"
       ],
       "capabilities": [
-        "Import lawful private music",
-        "Follow visual piano guidance",
-        "Use adaptive practice loops",
         "Review timing and note feedback",
-        "Back up private practice projects"
+        "Back up private practice projects",
+        "Browser practice evidence and bounded coaching integration",
+        "Synthetic V17 reference/parity and readiness tooling",
+        "Source-hold enforcement and release-boundary regression",
+        "Loss-aware private library backup and conservative recovery",
+        "Context-bound saved-progress comparison and adaptive practice curriculum",
+        "V17 metadata/source qualification and separately scoped acoustic research",
+        "Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Main has not advanced."
       ],
       "outputTypes": [
         "Practice projects",
@@ -4997,16 +5061,19 @@
         "Private library backups"
       ],
       "maturity": "Developed software",
-      "maturityNote": "Existing software offered for evaluation against an agreed use and delivery scope.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 180000,
+      "maturityNote": "Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope.",
+      "availability": "Defined AS IS main and separately scoped written candidate, subject to acceptance",
+      "askingReferenceEUR": 249000,
       "materialBoundaries": [
-        "Piano learning and production software. The delivery edition, supported devices and acceptance conditions are agreed before transfer."
+        "V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.",
+        "First-party rights, exact delivery and recipient acceptance require project-specific agreement.",
+        "Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -5029,8 +5096,8 @@
         "enterprise",
         "research"
       ],
-      "summary": "An in-memory evidence-governed reference implementation combining provenance, policy and authority checks with current risk controls and a separately authorized experiment lifecycle.",
-      "overview": "Evidence-governed digital-twin layer added to the existing risk and experimentation contracts.",
+      "summary": "Evidence-governed reference software with risk controls and a separately scoped bounded, human-governed agent-dispatch candidate.",
+      "overview": "Evidence-governed reference software with risk controls and a separately scoped bounded, human-governed agent-dispatch candidate. Immutable agent profiles, narrowable scope and explicit budgets; Governed proposal and dispatch against live policy, evidence and risk; Named trusted tool binding and attributable dispatch reservations.",
       "potentialBuyers": [
         "Evidence-workflow software vendors",
         "Enterprise governance and compliance teams",
@@ -5041,7 +5108,10 @@
         "Recheck policy and scoped authority at governed actions",
         "Track explicit risks, controls, monitoring and stop state",
         "Register assumptions, alternatives and experiment criteria before execution",
-        "Require independent declared human review before candidate promotion"
+        "Require independent declared human review before candidate promotion",
+        "Immutable agent profiles, narrowable scope and explicit budgets",
+        "Governed proposal and dispatch against live policy, evidence and risk",
+        "Named trusted tool binding and attributable dispatch reservations"
       ],
       "outputTypes": [
         "Evidence and policy-decision records",
@@ -5049,17 +5119,18 @@
         "Auditable governance workflow packages"
       ],
       "maturity": "Prototype",
-      "maturityNote": "Reference software contracts do not establish a calibrated physical twin, real experiments, production integration or independent rights clearance.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 24000,
+      "maturityNote": "Source-reported R8 internal CPU qualification: internal CPU regression and command qualification; external CI prepared, not executed or accepted here. R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 30000,
       "materialBoundaries": [
-        "Reference software contracts do not establish a calibrated physical twin, real experiments, production integration or independent rights clearance.",
+        "R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.",
         "First-party rights, exact delivery and recipient acceptance require project-specific agreement."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -5095,7 +5166,8 @@
         "Compare bounded forecast and decision studies",
         "Organise governed research inputs",
         "Review separated evaluation evidence",
-        "Export portable offline study packages"
+        "Export portable offline study packages",
+        "Written development: Evaluator handoff, absent-evidence handling and admission contracts"
       ],
       "outputTypes": [
         "Scenario comparisons",
@@ -5104,8 +5176,8 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "An offline systems and forecasting research implementation. Independent predictive superiority, scientific validity and production acceptance remain open.",
-      "availability": "Scope and transfer review required",
-      "askingReferenceEUR": 64000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 69500,
       "materialBoundaries": [
         "Independent predictive superiority and scientific or physical-system validity are not established.",
         "The implementation is research software; live integration, safe operational fallback and production acceptance require separate qualification."
@@ -5113,7 +5185,8 @@
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -5149,7 +5222,8 @@
         "Retain review snapshots",
         "Record supported findings",
         "Prepare repair-note proposals",
-        "Create review and handover dossiers"
+        "Create review and handover dossiers",
+        "Written development: Written tenant registry and durable static-job control plane"
       ],
       "outputTypes": [
         "Inspection reports",
@@ -5158,15 +5232,16 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 75000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 88500,
       "materialBoundaries": [
         "Target-environment suitability, deployment acceptance and any required independent qualification are agreed separately."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -5201,7 +5276,8 @@
         "Compare transport routes",
         "Screen architecture choices",
         "Review reliability and logistics assumptions",
-        "Retain decision evidence"
+        "Retain decision evidence",
+        "Written development: Stateful refuelling, depot inventory and multi-launch departure gates"
       ],
       "outputTypes": [
         "Transport comparisons",
@@ -5210,15 +5286,16 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 15000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 26500,
       "materialBoundaries": [
         "Transport-architecture research software. Launch hardware, mission delivery and physical performance are excluded."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -5305,7 +5382,7 @@
         "Recover private research drafts",
         "Prepare source-aware project research",
         "Export controlled review material",
-        "Search private bookmarks and notes locally (v0.9.9 development candidate)"
+        "Written development: Fail-closed mutations, idempotent replay and read-back reconciliation"
       ],
       "outputTypes": [
         "Bookmarks",
@@ -5314,15 +5391,16 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 36000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 42000,
       "materialBoundaries": [
         "Local video and research workflows. External-platform access, content permissions and production acceptance are separately scoped."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -5356,7 +5434,8 @@
         "Review supplied observations",
         "Compare declared reconstruction hypotheses",
         "Record blinded study conditions",
-        "Retain attributable research results"
+        "Retain attributable research results",
+        "Written development: Canonical evidence hardening, custody recovery and offline audit"
       ],
       "outputTypes": [
         "Study protocols",
@@ -5365,15 +5444,16 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Scope and transfer review required",
-      "askingReferenceEUR": 33000,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 40000,
       "materialBoundaries": [
         "A research prototype for preliminary review. Rights and transfer permissions must be clarified before an acquisition can close."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -5447,19 +5527,20 @@
         "research",
         "media"
       ],
-      "summary": "Explore shared fictional worlds, review the consequences of participant decisions and preserve a consistent history of each scenario.",
-      "overview": "Local shared-world simulation with scoped fact packets, revocable knowledge grants, SQLite character-belief memory and a governed gateway that rechecks action authorization inside the write transaction.",
+      "summary": "Adds issuer-key lifecycle, authenticated local audit and operator-managed rollback-checkpoint controls to the local shared-world reference implementation.",
+      "overview": "Adds issuer-key lifecycle, authenticated local audit and operator-managed rollback-checkpoint controls to the local shared-world reference implementation.",
       "potentialBuyers": [
         "Interactive storytelling studios",
         "Game-tool developers",
         "Simulation research groups"
       ],
       "capabilities": [
-        "Maintain local world histories and offline seals",
-        "Issue and revoke scoped fact handles",
-        "Persist attributed beliefs in SQLite",
         "Admit mock-agent actions through a local governed gateway",
-        "Recheck authorization atomically before an action commits"
+        "Recheck authorization atomically before an action commits",
+        "Issuer lifecycle and scoped world-claim enforcement",
+        "Authenticated audit and file-checkpoint integration",
+        "Rollback regressions and implementation/vision reconciliation",
+        "Written development: Persona-scoped narrative claims and bounded authority checks"
       ],
       "outputTypes": [
         "Scenario worlds",
@@ -5467,17 +5548,17 @@
         "Replayable narrative records"
       ],
       "maturity": "Prototype",
-      "maturityNote": "Two authored scenarios, mock agents and fixed narrative templates. External identity, untrusted plugin isolation, freeform model grounding, distributed multiplayer and production deployment remain open. The R4 candidate is outside this price.",
-      "availability": "Scope and transfer review required",
-      "askingReferenceEUR": 28500,
+      "maturityNote": "A separate checkpoint pathname is not independent durable custody. Live identity, untrusted-code isolation, a cinematic frontend and hosted production operation remain unqualified; the persona narrative candidate is open.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 39000,
       "materialBoundaries": [
-        "Two authored scenarios, mock agents and fixed narrative templates. External identity, untrusted plugin isolation, freeform model grounding, distributed multiplayer and production deployment remain open. The R4 candidate is outside this price.",
-        "First-party rights, exact delivery and recipient acceptance require project-specific agreement."
+        "A separate checkpoint pathname is not independent durable custody. Live identity, untrusted-code isolation, a cinematic frontend and hosted production operation remain unqualified; the persona narrative candidate is open."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -5513,7 +5594,8 @@
         "Organise capability and work packages",
         "Review dependencies and blockers",
         "Prepare priority-aware plans",
-        "Generate auditable project reports"
+        "Generate auditable project reports",
+        "Written development: Written feasibility, architecture, traceability and VolumeForge review candidate"
       ],
       "outputTypes": [
         "Mission charters",
@@ -5522,8 +5604,8 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "A prototype offered for evaluation and continued development; production acceptance is separate.",
-      "availability": "Scope and transfer review required",
-      "askingReferenceEUR": 16500,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 48500,
       "materialBoundaries": [
         "A planning and requirements prototype. Review records do not certify engineering or operational feasibility.",
         "The delivery perimeter and transfer requirements need further review before terms can be finalised."
@@ -5531,7 +5613,8 @@
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -5763,19 +5846,20 @@
         "media",
         "software"
       ],
-      "summary": "Prepare entertainment-satire publishing workflows and review bounded release, cost, encryption and recovery conditions before any separately approved launch.",
-      "overview": "A standalone prelaunch publishing-software asset with controlled editorial workflows, operating-cost review, joint synthetic recovery, optional encryption qualification and temporary nonce/commit rehearsal.",
+      "summary": "Adds separate synthetic rollback witnesses, a simulated third trust domain, an offline remote-authority contract and a main-source outage/acknowledgement fence.",
+      "overview": "Adds separate synthetic rollback witnesses, a simulated third trust domain, an offline remote-authority contract and a main-source outage/acknowledgement fence.",
       "potentialBuyers": [
         "Digital media publishers",
         "Entertainment editorial teams",
         "Publishing-workflow software vendors"
       ],
       "capabilities": [
-        "Organise editorial, timing and controlled release workflows",
-        "Review bounded usage-cost and incident records",
-        "Rehearse joint static-site and synthetic database recovery",
         "Review retention, key-custody and optional encryption conditions",
-        "Exercise encrypted synthetic restoration and temporary nonce journals"
+        "Exercise encrypted synthetic restoration and temporary nonce journals",
+        "Synthetic witness and third-domain rollback comparison",
+        "Offline authority boundary and acknowledgement fencing",
+        "Outage/replay regression and acceptance reconciliation",
+        "Written development: Untrusted reconciliation admission and workflow consistency corrections"
       ],
       "outputTypes": [
         "Editorial and release-review packages",
@@ -5784,18 +5868,17 @@
         "Encryption and journal qualification reports"
       ],
       "maturity": "Prototype",
-      "maturityNote": "Available as a specifically scoped research or development software asset. Independent application, rights and handover acceptance remain separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 43000,
+      "maturityNote": "All authority domains remain simulations on one offline host. R5.45 source documents retain pending acceptance; real remote custody, live publishing rights, operator recovery and commercial launch remain blocked.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 51500,
       "materialBoundaries": [
-        "Prelaunch software with offline qualification; live publication, licensed news sources, editorial/legal acceptance and real host operation remain separately gated.",
-        "Recovery and encryption exercises use explicitly synthetic disposable material. They do not establish durable real backups, recoverable production keys, independent anti-rollback, offsite custody or recovery-time guarantees.",
-        "Optional third-party cryptography is qualified only in the stated test scope. Production integration, licensed content, real paid services and an operating publication are excluded unless separately agreed."
+        "All authority domains remain simulations on one offline host. R5.45 source documents retain pending acceptance; real remote custody, live publishing rights, operator recovery and commercial launch remain blocked."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -5818,19 +5901,20 @@
         "software",
         "education"
       ],
-      "summary": "Define bounded research hypotheses, compare source-bound synthetic models and review covariance-aware methodological evidence with explicit scientific limits.",
-      "overview": "An independent research-software framework for declared hypothesis portfolios, source-bound synthetic model comparisons, covariance-aware methodological controls and bounded astronomical-data audits.",
+      "summary": "Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software.",
+      "overview": "Adds a bounded public-source record collector and reconciles source-bound CPU evidence for the existing hypothesis-testing research software.",
       "potentialBuyers": [
         "Scientific research organisations",
         "Research-software vendors",
         "Computational-physics and methodology teams"
       ],
       "capabilities": [
-        "Run clearly labelled synthetic methodological experiments",
-        "Declare bounded hypothesis portfolios and prediction provenance",
-        "Review dimension-qualified synthetic model comparisons",
         "Compare fixed models using declared covariance assumptions",
-        "Audit supported local astronomical files and replay evidence"
+        "Audit supported local astronomical files and replay evidence",
+        "Bounded public-record collector and schema handling",
+        "Malformed-response and provenance regression",
+        "Source-bound evidence and research-gate reconciliation",
+        "New observation and reference qualification, provenance and calibration research, bounded response computation, replay and offline reference-metadata qualification"
       ],
       "outputTypes": [
         "Synthetic experiment and model-comparison reports",
@@ -5839,13 +5923,12 @@
         "Reproducibility packages"
       ],
       "maturity": "Research software",
-      "maturityNote": "Available as a specifically scoped research or development software asset. Independent application, rights and handover acceptance remain separate.",
+      "maturityNote": "No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD.",
       "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 14500,
+      "askingReferenceEUR": 34000,
       "materialBoundaries": [
-        "A research-software framework, not a simulation detector or an empirically validated physical theory.",
-        "Synthetic model comparisons and covariance controls do not establish new physics, a scientifically calibrated null, instrument calibration or an external simulator.",
-        "The broader hypothesis families and cross-domain programme remain research directions; implemented bounded methodology is not a collection of validated physical model engines."
+        "Collection captured partial public records, including unrelated procurement results; it does not establish a scientific corpus, buyer demand, item-level data rights or astrophysical corroboration. Research and rights gates remain in progress.",
+        "No independent scientific validation, official comparison, exposure acceptance or rights clearance. Latest record reports repeated Colab CPU qualification and matching offline replays; live metadata gaps remain HOLD."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -6201,7 +6284,8 @@
         "Compare proper cubic rotations with continuous-isotropy claims",
         "Inspect native-source refinement and mesh-phase effects",
         "Stress directional effects across time and initial preparations",
-        "Separate diagnostic probe contributions under explicit assumptions"
+        "Separate diagnostic probe contributions under explicit assumptions",
+        "Written development: Exact proper-cubic covariance and persistent-anisotropy experiments"
       ],
       "outputTypes": [
         "Classical analogue and scalar-model research records",
@@ -6210,8 +6294,8 @@
       ],
       "maturity": "Research software",
       "maturityNote": "Available as a specifically scoped research or development software asset. Independent application, rights and handover acceptance remain separate.",
-      "availability": "Available for acquisition discussion",
-      "askingReferenceEUR": 27500,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 33500,
       "materialBoundaries": [
         "Current local replay passes its executed tests through R2l. Retained source-specific CPU acceptance records cover the separate research stages; R2m remains outside this offered source edition.",
         "Proper cubic covariance, source averaging and finite numerical agreement do not establish continuous rotational symmetry, universal free fall, Einstein dynamics or physical spacetime grains.",
@@ -6220,7 +6304,8 @@
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -6359,7 +6444,8 @@
         "Read local rights-admission manifests",
         "Confine referenced media and evidence paths",
         "Reject incomplete or uncertain admissions",
-        "Export deterministic admission and selection reports"
+        "Export deterministic admission and selection reports",
+        "Written development: Experimental image cleanup, native media export, editorial and inference-isolation implementation"
       ],
       "outputTypes": [
         "Admission reports",
@@ -6367,8 +6453,8 @@
       ],
       "maturity": "Prototype",
       "maturityNote": "Human approval assertions are checked, not legally verified. Crawling, decoding, composition and production-quality media export are not implemented on main.",
-      "availability": "Scope and transfer review required",
-      "askingReferenceEUR": 2500,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 86500,
       "materialBoundaries": [
         "Human approval assertions are checked, not legally verified. Crawling, decoding, composition and production-quality media export are not implemented on main.",
         "First-party rights, exact delivery and recipient acceptance require project-specific agreement."
@@ -6376,7 +6462,8 @@
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
         "Associated first-party product documentation and retained evaluation material",
-        "The expressly agreed transferable first-party rights"
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
       ],
       "excludedScope": [
         "Third-party software, data, media, models and service entitlements beyond their own terms",
@@ -6450,17 +6537,19 @@
         "education",
         "software"
       ],
-      "summary": "Reproducible fractal mathematics, exact-rational certificate checking and bounded engineered-potential research; no experimental new-physics claim.",
-      "overview": "Reproducible fractal mathematics, exact-rational return-interval certificates and bounded pattern catalogues with engineered photonic-potential research tools.",
+      "summary": "Adds measurement-readiness and external-evidence intake, versioned publisher metadata, raw-workbook admission and a physical-dataset comparability screen.",
+      "overview": "Adds measurement-readiness and external-evidence intake, versioned publisher metadata, raw-workbook admission and a physical-dataset comparability screen.",
       "potentialBuyers": [
         "Computational mathematics groups",
         "Photonic simulation researchers",
         "Scientific software developers"
       ],
       "capabilities": [
-        "Fractal computation and exact-rational certificate producer/verifier",
         "Pattern provenance, deduplication and bounded model experiments",
-        "CLI, independent numerical checks and acceptance packaging"
+        "CLI, independent numerical checks and acceptance packaging",
+        "Measurement and external-evidence intake contracts",
+        "Versioned metadata and raw-workbook verification",
+        "Physical-comparability screen and independent replay controls"
       ],
       "outputTypes": [
         "Mathematical certificates",
@@ -6468,12 +6557,11 @@
         "Numerical model reports"
       ],
       "maturity": "Research software",
-      "maturityNote": "G2 remains HOLD; no experimental measurements, demonstrated new physics or hardware. Duplicated catalogue entries are not independent discoveries.",
+      "maturityNote": "The admitted external optical data are not directly comparable with the current FPDP hypothesis. Scientific G2 remains HOLD; internal mathematical/software checks are not a new physical law or independent experimental corroboration.",
       "availability": "Scope and transfer review required",
-      "askingReferenceEUR": 15000,
+      "askingReferenceEUR": 20000,
       "materialBoundaries": [
-        "G2 remains HOLD; no experimental measurements, demonstrated new physics or hardware. Duplicated catalogue entries are not independent discoveries.",
-        "First-party rights, exact delivery and recipient acceptance require project-specific agreement."
+        "The admitted external optical data are not directly comparable with the current FPDP hypothesis. Scientific G2 remains HOLD; internal mathematical/software checks are not a new physical law or independent experimental corroboration."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -6511,7 +6599,8 @@
       "capabilities": [
         "Reference cosmology and authentic BAO likelihood implementation",
         "Original-source authentication and published-chain reanalysis",
-        "Restricted expression interpreter, Cobaya/CAMB bridge and regression gates"
+        "Restricted expression interpreter, Cobaya/CAMB bridge and regression gates",
+        "Written development: First-party four-chain MCMC pilot and convergence-audit tooling"
       ],
       "outputTypes": [
         "BAO likelihood reports",
@@ -6520,11 +6609,114 @@
       ],
       "maturity": "Research software",
       "maturityNote": "Independent four-chain sampling is an open candidate. R3 remains open and R4 blocked; no complete independently sampled posterior, new physics or scientific peer-review acceptance.",
-      "availability": "Scope and transfer review required",
-      "askingReferenceEUR": 12500,
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 22000,
       "materialBoundaries": [
         "Independent four-chain sampling is an open candidate. R3 remains open and R4 blocked; no complete independently sampled posterior, new physics or scientific peer-review acceptance.",
         "First-party rights, exact delivery and recipient acceptance require project-specific agreement."
+      ],
+      "offeredScope": [
+        "The specifically agreed first-party software or research work product",
+        "Associated first-party product documentation and retained evaluation material",
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/fundamental-dark-sector-research-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-dark-sector-research-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-dark-sector-research-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-dark-sector-research-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-124",
+      "slug": "universal-digital-cloning-platform",
+      "title": "Universal Digital Cloning Platform",
+      "referenceName": "Cressida",
+      "categoryId": "industrial-digital-twins",
+      "buyerGroupIds": [
+        "software",
+        "research"
+      ],
+      "summary": "Create, compare and trace recorded digital representations with explicit state and provenance boundaries.",
+      "overview": "A local research workbench for versioned digital records, variants and comparisons across several declared domains.",
+      "potentialBuyers": [
+        "Digital-twin research teams",
+        "Scientific software developers",
+        "Data-provenance tool builders"
+      ],
+      "capabilities": [
+        "Create recorded-state snapshots and variants",
+        "Compare declared digital representations",
+        "Track ancestry and content commitments",
+        "Exchange versioned records through a typed lossless envelope",
+        "Written development: IFC source-qualification research and customer-problem specifications"
+      ],
+      "outputTypes": [
+        "Versioned state records",
+        "Comparison reports",
+        "Provenance and interchange artifacts"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "Recorded representations do not reproduce physical identity, clone money or establish universal predictive fidelity. Python remains authoritative; the Rust component is an experimental structural verifier. Hosted and scientific qualification remain open.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 17000,
+      "materialBoundaries": [
+        "Recorded representations do not reproduce physical identity, clone money or establish universal predictive fidelity. Python remains authoritative; the Rust component is an experimental structural verifier. Hosted and scientific qualification remain open."
+      ],
+      "offeredScope": [
+        "The specifically agreed first-party software or research work product",
+        "Associated first-party product documentation and retained evaluation material",
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-digital-cloning-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-digital-cloning-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-digital-cloning-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-digital-cloning-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-125",
+      "slug": "universal-cognitive-intelligence-architecture",
+      "title": "Universal Cognitive Intelligence Architecture",
+      "referenceName": "Honoria",
+      "categoryId": "adaptive-intelligence",
+      "buyerGroupIds": [
+        "software",
+        "research"
+      ],
+      "summary": "Structure cognitive-workflow research around explicit evidence contracts, source provenance and bounded historical admission.",
+      "overview": "A research architecture and deterministic evidence-validation toolkit with a historical reference corpus and documented future workflow designs.",
+      "potentialBuyers": [
+        "Cognitive-architecture researchers",
+        "Evidence-workflow tool developers",
+        "Digital-humanities research teams"
+      ],
+      "capabilities": [
+        "Validate versioned epistemic records",
+        "Track historical-source and edition provenance",
+        "Record source-access limitations and admission decisions",
+        "Separate proposed cognitive workflows from implemented validators"
+      ],
+      "outputTypes": [
+        "Validated contract records",
+        "Source-access dossiers",
+        "Research and admission ledgers"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "The architecture specifications are not deployed agents or a trained model. Historical authentication, complete corpus admission and empirical intelligence superiority are not established. R2 remains HOLD; WP5B acceptance is unresolved.",
+      "availability": "Defined AS IS scope; project-specific diligence required",
+      "askingReferenceEUR": 10000,
+      "materialBoundaries": [
+        "The architecture specifications are not deployed agents or a trained model. Historical authentication, complete corpus admission and empirical intelligence superiority are not established. R2 remains HOLD; WP5B acceptance is unresolved."
       ],
       "offeredScope": [
         "The specifically agreed first-party software or research work product",
@@ -6536,10 +6728,818 @@
         "Personal, customer and author content, private accounts and credentials",
         "Future development, hosting, hardware, support and operating businesses unless expressly agreed"
       ],
-      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/fundamental-dark-sector-research-platform/",
-      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-dark-sector-research-platform/",
-      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-dark-sector-research-platform/factsheet.pdf",
-      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/fundamental-dark-sector-research-platform/product-brief.md"
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-cognitive-intelligence-architecture/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-cognitive-intelligence-architecture/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-cognitive-intelligence-architecture/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-cognitive-intelligence-architecture/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-126",
+      "slug": "autonomous-financial-value-creation-platform",
+      "title": "Autonomous Financial Value Creation Platform",
+      "referenceName": "Aveline",
+      "categoryId": "physics-math-optimization",
+      "buyerGroupIds": [
+        "research",
+        "software"
+      ],
+      "summary": "Investigate proposed useful-capability and value-creation mechanisms with reproducible counterfactual models and rejection records.",
+      "overview": "An exploratory research archive with bounded computational experiments examining whether a generated capability can produce an independently verifiable benefit.",
+      "potentialBuyers": [
+        "Mechanism-design research groups",
+        "Computational-economics researchers",
+        "Formal experimental-method teams"
+      ],
+      "capabilities": [
+        "Run bounded computational counterfactuals",
+        "Retain rejected hypotheses and replacement provenance",
+        "Compare useful-capability research mechanisms",
+        "Separate model consistency from actual financial receipts"
+      ],
+      "outputTypes": [
+        "Research reports",
+        "Model and benchmark records",
+        "Counterfactual and rejection ledgers"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "No actual net euro receipt, newly recognized monetary right, market novelty or deployable earnings mechanism is demonstrated. The offer concerns existing first-party research work only; third-party methods and legal sources retain their own rights.",
+      "availability": "Defined AS IS scope; project-specific diligence required",
+      "askingReferenceEUR": 7500,
+      "materialBoundaries": [
+        "No actual net euro receipt, newly recognized monetary right, market novelty or deployable earnings mechanism is demonstrated. The offer concerns existing first-party research work only; third-party methods and legal sources retain their own rights."
+      ],
+      "offeredScope": [
+        "The specifically agreed first-party software or research work product",
+        "Associated first-party product documentation and retained evaluation material",
+        "The expressly agreed transferable first-party rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/autonomous-financial-value-creation-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/autonomous-financial-value-creation-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/autonomous-financial-value-creation-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/autonomous-financial-value-creation-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-127",
+      "slug": "three-card-poker-decision-platform",
+      "title": "Three Card Poker Decision Platform",
+      "referenceName": "Sabina",
+      "categoryId": "specialist-verticals",
+      "buyerGroupIds": [
+        "software",
+        "education"
+      ],
+      "summary": "Train and review Three Card Poker decisions using exact rule-profile analysis, localized explanations and explicit risk reporting.",
+      "overview": "A mathematically bounded decision engine and training foundation with a provider-independent backend transport.",
+      "potentialBuyers": [
+        "Card-game training publishers",
+        "Decision-support software developers",
+        "Gaming-mathematics education teams"
+      ],
+      "capabilities": [
+        "Evaluate admitted player-hand and rule-profile decisions",
+        "Grade training decisions through a stable product contract",
+        "Present localized decision semantics",
+        "Compare decisions against exhaustive reference enumeration",
+        "Written development: Accessible same-origin decision UI and response-state handling"
+      ],
+      "outputTypes": [
+        "Decision and grading records",
+        "Rule-profile validation reports",
+        "Risk and mathematical verification artifacts"
+      ],
+      "maturity": "Developed software",
+      "maturityNote": "Internal exhaustive agreement is bounded to admitted rules and does not establish external certification or a casino-beating system. The P2B interface is an open candidate; production hosting and customer readiness are unqualified.",
+      "availability": "Defined AS IS first-party main and separately identified written development",
+      "askingReferenceEUR": 27000,
+      "materialBoundaries": [
+        "Internal exhaustive agreement is bounded to admitted rules and does not establish external certification or a casino-beating system. The P2B interface is an open candidate; production hosting and customer readiness are unqualified."
+      ],
+      "offeredScope": [
+        "The specifically agreed first-party software or research work product",
+        "Associated first-party product documentation and retained evaluation material",
+        "The expressly agreed transferable first-party rights",
+        "The expressly identified written development delta, with its pending acceptance and separate source manifest"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/three-card-poker-decision-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/three-card-poker-decision-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/three-card-poker-decision-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/three-card-poker-decision-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-129",
+      "slug": "universal-engineering-and-governance-engine",
+      "title": "Universal Engineering & Governance Engine",
+      "referenceName": "Althea",
+      "categoryId": "software-assurance-control",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "assurance"
+      ],
+      "summary": "Governance specification for evidence-led engineering, research and controlled development.",
+      "overview": "Governance specification for evidence-led engineering, research and controlled development.",
+      "potentialBuyers": [
+        "Engineering organisations",
+        "Quality-assurance teams",
+        "Research programme managers"
+      ],
+      "capabilities": [
+        "Document lifecycle and evidence requirements",
+        "Define policy and authority boundaries",
+        "Record draft formal governance rules"
+      ],
+      "outputTypes": [
+        "Governance specification",
+        "Draft policy inventory",
+        "Acceptance framework"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "P0 HOLD; no accepted executable engine or service.",
+      "availability": "Defined AS IS work including separately identified written candidate; acceptance unresolved",
+      "askingReferenceEUR": 5000,
+      "materialBoundaries": [
+        "P0 HOLD; no accepted executable engine or service."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: Governance architecture and lifecycle specification; Original policy and evidence-rule formalisation; Structural review and documentation controls",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-engineering-and-governance-engine/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-engineering-and-governance-engine/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-engineering-and-governance-engine/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-engineering-and-governance-engine/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-130",
+      "slug": "universal-computational-discovery-platform",
+      "title": "Universal Computational Discovery Platform",
+      "referenceName": "Cassia",
+      "categoryId": "physics-math-optimization",
+      "buyerGroupIds": [
+        "software",
+        "research",
+        "enterprise"
+      ],
+      "summary": "Research platform for bounded specification-driven discovery, candidate search and verification.",
+      "overview": "Research platform for bounded specification-driven discovery, candidate search and verification.",
+      "potentialBuyers": [
+        "Formal-methods teams",
+        "Research software companies",
+        "Computational research groups"
+      ],
+      "capabilities": [
+        "Represent bounded candidate expressions",
+        "Search admissible candidates",
+        "Replay restricted solver results",
+        "Record bounded verification evidence"
+      ],
+      "outputTypes": [
+        "Candidate programs",
+        "Verification reports",
+        "Benchmark records"
+      ],
+      "maturity": "Developed software",
+      "maturityNote": "Bounded local acceptance only; held-out synthesis evaluation and broader P3 remain open. No universal-discovery or production claim.",
+      "availability": "Defined AS IS first-party work; scope and rights review required",
+      "askingReferenceEUR": 38500,
+      "materialBoundaries": [
+        "Bounded local acceptance only; held-out synthesis evaluation and broader P3 remain open. No universal-discovery or production claim."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: Representation, contracts and bounded expression evaluation; Search, indexing and native acceleration; Restricted solver integration and independent replay; Benchmark and resource comparison infrastructure; Bounded certificate, strategy and interface work; Qualification, regression and documentation",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-computational-discovery-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-computational-discovery-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-computational-discovery-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-computational-discovery-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-131",
+      "slug": "universal-api-aggregation-integration-platform",
+      "title": "Universal API Aggregation & Integration Platform",
+      "referenceName": "Dahlia",
+      "categoryId": "enterprise-web-commerce",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "assurance"
+      ],
+      "summary": "Provider-neutral integration architecture with an initial offline execution core and policy contracts.",
+      "overview": "Provider-neutral integration architecture with an initial offline execution core and policy contracts.",
+      "potentialBuyers": [
+        "API product developers",
+        "Enterprise integration teams",
+        "Workflow software companies"
+      ],
+      "capabilities": [
+        "Define integration and adapter contracts",
+        "Written candidate: execute bounded offline requests",
+        "Written candidate: enforce core policy and validate results"
+      ],
+      "outputTypes": [
+        "Integration specification",
+        "Offline core candidate",
+        "Qualification records"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "R1 external CPU acceptance pending; no live API connectivity, deployed runtime or authentication.",
+      "availability": "Defined AS IS work including separately identified written candidate; acceptance unresolved",
+      "askingReferenceEUR": 5000,
+      "materialBoundaries": [
+        "R1 external CPU acceptance pending; no live API connectivity, deployed runtime or authentication."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: R0 architecture, governance and integration specifications; R1 offline contracts, execution core and qualification",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-api-aggregation-integration-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-api-aggregation-integration-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-api-aggregation-integration-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-api-aggregation-integration-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-132",
+      "slug": "vesper-the-gilded-archive",
+      "title": "VESPER — The Gilded Archive",
+      "referenceName": "Isolde",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "software",
+        "media",
+        "specialist"
+      ],
+      "summary": "Original tactical 2D game with an extensive authored campaign-design and mechanical qualification foundation.",
+      "overview": "Original tactical 2D game with an extensive authored campaign-design and mechanical qualification foundation.",
+      "potentialBuyers": [
+        "Independent game studios",
+        "Premium game publishers",
+        "Interactive entertainment developers"
+      ],
+      "capabilities": [
+        "Develop an original game-world and rules foundation",
+        "Author tactical campaign designs and variants",
+        "Qualify bounded routes and game-state scenarios",
+        "Retain design and original-art production records"
+      ],
+      "outputTypes": [
+        "Game development work product",
+        "Campaign designs",
+        "Qualification records"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "Overall design and production remain HOLD. No finished commercial game or independent 3D product included.",
+      "availability": "Defined AS IS first-party work; scope and rights review required",
+      "askingReferenceEUR": 42500,
+      "materialBoundaries": [
+        "Overall design and production remain HOLD. No finished commercial game or independent 3D product included."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: Original core game and mechanics foundation; Campaign systems and tactical rules; Authored environments and campaign layout; Original visual production and design tooling; Distinct design simulation and qualification work; Current design documentation and bounded delivery preparation",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/vesper-the-gilded-archive/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/vesper-the-gilded-archive/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/vesper-the-gilded-archive/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/vesper-the-gilded-archive/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-133",
+      "slug": "the-dark-is-spoken-for",
+      "title": "The Dark Is Spoken For",
+      "referenceName": "Melisande",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "software",
+        "media",
+        "specialist"
+      ],
+      "summary": "Original single-player investigative game centred on visibility, civic choices, testimony and consequential decisions.",
+      "overview": "Original single-player investigative game centred on visibility, civic choices, testimony and consequential decisions.",
+      "potentialBuyers": [
+        "Narrative game studios",
+        "Independent game publishers",
+        "Interactive storytelling developers"
+      ],
+      "capabilities": [
+        "Explore the graphical investigation slice",
+        "Develop original procedural visual environments",
+        "Retain evidence and testimony within the game",
+        "Save and resume the bounded player state"
+      ],
+      "outputTypes": [
+        "Playable development slice",
+        "Original art and game systems",
+        "Research and qualification material"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "Full campaign, end-to-end human play evaluation and release gates remain open. Historical prototypes are not counted twice.",
+      "availability": "Defined AS IS first-party work; scope and rights review required",
+      "askingReferenceEUR": 32000,
+      "materialBoundaries": [
+        "Full campaign, end-to-end human play evaluation and release gates remain open. Historical prototypes are not counted twice."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: Narrative world, simulation and game-state foundations; Independent 2D engine, navigation and interaction; Original artwork generation and visual consistency tooling; Lighting, civic interaction and investigative systems; Vertical slice, tutorial and persistence; Bounded verification and delivery engineering",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/the-dark-is-spoken-for/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-dark-is-spoken-for/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-dark-is-spoken-for/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-dark-is-spoken-for/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-134",
+      "slug": "universal-product-realization-commercialization-platform",
+      "title": "Universal Product Realization & Commercialization Platform",
+      "referenceName": "Lavinia",
+      "categoryId": "enterprise-web-commerce",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "research"
+      ],
+      "summary": "Product-development and commercial-realization research architecture with an initial offline dossier validator.",
+      "overview": "Product-development and commercial-realization research architecture with an initial offline dossier validator.",
+      "potentialBuyers": [
+        "Product-development teams",
+        "Engineering consultancies",
+        "Technology commercialization teams"
+      ],
+      "capabilities": [
+        "Define product-development evidence requirements",
+        "Written candidate: validate product dossiers",
+        "Written candidate: report coverage and unresolved blockers"
+      ],
+      "outputTypes": [
+        "Product-development specification",
+        "Dossier validator candidate",
+        "Coverage reports"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "Candidate execution not independently accepted. No manufacturing, design automation, certification, market validation or autonomous invention established.",
+      "availability": "Defined AS IS work including separately identified written candidate; acceptance unresolved",
+      "askingReferenceEUR": 3000,
+      "materialBoundaries": [
+        "Candidate execution not independently accepted. No manufacturing, design automation, certification, market validation or autonomous invention established."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: Product charter, research and data contracts; Offline dossier and coverage implementation; Regression and qualification preparation",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-product-realization-commercialization-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-product-realization-commercialization-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-product-realization-commercialization-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-product-realization-commercialization-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-135",
+      "slug": "sovereign-cyber-intelligence-systems-architecture",
+      "title": "Sovereign Cyber Intelligence & Systems Architecture",
+      "referenceName": "Anthea",
+      "categoryId": "security-traceability",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "assurance"
+      ],
+      "summary": "Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.",
+      "overview": "Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.",
+      "potentialBuyers": [
+        "Cyber-assurance teams",
+        "Architecture governance groups",
+        "Engineering software companies"
+      ],
+      "capabilities": [
+        "Review declared architectures and trust boundaries",
+        "Inventory approved local metadata and evidence",
+        "Produce bounded risk and assurance observations",
+        "Generate offline operator and domain reports"
+      ],
+      "outputTypes": [
+        "Architecture reports",
+        "Evidence and policy records",
+        "Bounded risk assessments"
+      ],
+      "maturity": "Developed software",
+      "maturityNote": "Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.",
+      "availability": "Defined AS IS first-party work; scope and rights review required",
+      "askingReferenceEUR": 20500,
+      "materialBoundaries": [
+        "Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/sovereign-cyber-intelligence-systems-architecture/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/sovereign-cyber-intelligence-systems-architecture/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/sovereign-cyber-intelligence-systems-architecture/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/sovereign-cyber-intelligence-systems-architecture/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-136",
+      "slug": "architectural-furniture-spatial-design-framework",
+      "title": "Architectural Furniture & Spatial Design Framework",
+      "referenceName": "Cordelia",
+      "categoryId": "visual-multimodal",
+      "buyerGroupIds": [
+        "research",
+        "property",
+        "specialist"
+      ],
+      "summary": "Original architectural furniture and interior design research framework with documented concepts and preliminary constraints.",
+      "overview": "Original architectural furniture and interior design research framework with documented concepts and preliminary constraints.",
+      "potentialBuyers": [
+        "Furniture designers",
+        "Interior architecture firms",
+        "Design research teams"
+      ],
+      "capabilities": [
+        "Define the spatial design concept",
+        "Document artistic and human-use requirements",
+        "Review preliminary engineering risks and research boundaries"
+      ],
+      "outputTypes": [
+        "Concept designs",
+        "Design requirements",
+        "Research and risk records"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "No physical prototype, validated dimensions, safety certification, manufacturing readiness or patent/title opinion. Historical software archive excluded.",
+      "availability": "Defined AS IS first-party work; scope and rights review required",
+      "askingReferenceEUR": 5000,
+      "materialBoundaries": [
+        "No physical prototype, validated dimensions, safety certification, manufacturing readiness or patent/title opinion. Historical software archive excluded."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: Original spatial concept and design canon; Human-use and preliminary engineering specifications; Design research, risks and documentation",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/architectural-furniture-spatial-design-framework/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/architectural-furniture-spatial-design-framework/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/architectural-furniture-spatial-design-framework/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/architectural-furniture-spatial-design-framework/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-137",
+      "slug": "strategic-software-ip-acquisition-portfolio",
+      "title": "Strategic Software IP Acquisition Portfolio",
+      "referenceName": "Cassandra",
+      "categoryId": "enterprise-web-commerce",
+      "buyerGroupIds": [
+        "enterprise",
+        "software",
+        "specialist"
+      ],
+      "summary": "Separately scoped acquisition-documentation and portfolio-record management work product.",
+      "overview": "Separately scoped acquisition-documentation and portfolio-record management work product.",
+      "potentialBuyers": [
+        "Technology acquisition teams",
+        "IP portfolio managers",
+        "Commercial diligence organisations"
+      ],
+      "capabilities": [
+        "Maintain portfolio identity and reference records",
+        "Reconcile historical and current acquisition documentation",
+        "Validate bounded portfolio-record consistency"
+      ],
+      "outputTypes": [
+        "Record-management tooling",
+        "Acquisition process templates",
+        "Consistency reports"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "Only unique first-party portfolio tooling and documentation are priced. Constituent project IP, duplicated project descriptions and confidential buyer records excluded.",
+      "availability": "Defined AS IS first-party work; scope and rights review required",
+      "askingReferenceEUR": 3500,
+      "materialBoundaries": [
+        "Only unique first-party portfolio tooling and documentation are priced. Constituent project IP, duplicated project descriptions and confidential buyer records excluded."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: Unique portfolio record and reference tooling; Independent validation and reconciliation utilities; Distinct acquisition workflow documentation",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/strategic-software-ip-acquisition-portfolio/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/strategic-software-ip-acquisition-portfolio/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/strategic-software-ip-acquisition-portfolio/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/strategic-software-ip-acquisition-portfolio/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-138",
+      "slug": "commercial-intelligence-revenue-architecture-platform",
+      "title": "Commercial Intelligence & Revenue Architecture Platform",
+      "referenceName": "Seraphina",
+      "categoryId": "enterprise-web-commerce",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "specialist"
+      ],
+      "summary": "Commercial intelligence research architecture with a written offline asset-registry implementation.",
+      "overview": "Commercial intelligence research architecture with a written offline asset-registry implementation.",
+      "potentialBuyers": [
+        "IP commercialization teams",
+        "Business software developers",
+        "Product portfolio managers"
+      ],
+      "capabilities": [
+        "Define commercial evidence and lifecycle requirements",
+        "Written candidate: maintain structured asset registry records",
+        "Written candidate: produce bounded asset reports"
+      ],
+      "outputTypes": [
+        "Commercial research specification",
+        "Asset registry candidate",
+        "Qualification material"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "No validated market demand, financial return, live service or paid transaction. P1 external technical acceptance not run.",
+      "availability": "Defined AS IS work including separately identified written candidate; acceptance unresolved",
+      "askingReferenceEUR": 4500,
+      "materialBoundaries": [
+        "No validated market demand, financial return, live service or paid transaction. P1 external technical acceptance not run."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: P0 original commercial and governance specification; P1 registry, CLI and validation candidate",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/commercial-intelligence-revenue-architecture-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/commercial-intelligence-revenue-architecture-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/commercial-intelligence-revenue-architecture-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/commercial-intelligence-revenue-architecture-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-139",
+      "slug": "repo-orbit",
+      "title": "Repo Orbit",
+      "referenceName": "Ariadna",
+      "categoryId": "software-assurance-control",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "assurance"
+      ],
+      "summary": "Offline Git-history exploration and visual analysis tool with local interactive output.",
+      "overview": "Offline Git-history exploration and visual analysis tool with local interactive output.",
+      "potentialBuyers": [
+        "Software engineering teams",
+        "Developer-tool companies",
+        "Repository assurance organisations"
+      ],
+      "capabilities": [
+        "Explore local repository history",
+        "Compare historical snapshots and activity",
+        "Generate an offline interactive atlas",
+        "Export visual views"
+      ],
+      "outputTypes": [
+        "Interactive local atlas",
+        "Repository activity reports",
+        "Visual exports"
+      ],
+      "maturity": "Developed software",
+      "maturityNote": "Native engineering scope reported accepted. Security/privacy, accessibility, additional browser qualification, rights and release remain open; remediation candidate not accepted.",
+      "availability": "Defined AS IS work including separately identified written candidate; acceptance unresolved",
+      "askingReferenceEUR": 21000,
+      "materialBoundaries": [
+        "Native engineering scope reported accepted. Security/privacy, accessibility, additional browser qualification, rights and release remain open; remediation candidate not accepted."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: Git history traversal, analysis and data model; Interactive viewer and navigation; Export and offline packaging; Security boundary, native qualification and documentation; Separate written offline-locality remediation candidate",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/repo-orbit/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/repo-orbit/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/repo-orbit/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/repo-orbit/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-140",
+      "slug": "the-bell-that-owes",
+      "title": "The Bell That Owes",
+      "referenceName": "Bellona",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "software",
+        "media",
+        "specialist"
+      ],
+      "summary": "Original offline puzzle game focused on rhythmic scheduling, restraint and tactical debt.",
+      "overview": "Original offline puzzle game focused on rhythmic scheduling, restraint and tactical debt.",
+      "potentialBuyers": [
+        "Independent game publishers",
+        "Puzzle-game developers",
+        "Interactive entertainment studios"
+      ],
+      "capabilities": [
+        "Play bounded strategic timing puzzles",
+        "Progress through authored scores and campaign selections",
+        "Use local save and cinematic presentation foundations",
+        "Written candidate: extend lighting presentation"
+      ],
+      "outputTypes": [
+        "Offline game development edition",
+        "Original game rules and authored content",
+        "Qualification material"
+      ],
+      "maturity": "Prototype",
+      "maturityNote": "D09 engineering scope reported accepted; D10 written work not accepted. No production or public release approval; title and component rights subject to review.",
+      "availability": "Defined AS IS work including separately identified written candidate; acceptance unresolved",
+      "askingReferenceEUR": 22500,
+      "materialBoundaries": [
+        "D09 engineering scope reported accepted; D10 written work not accepted. No production or public release approval; title and component rights subject to review."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: Original mechanics, scores and game-state engine; Player experience, accessibility and replay controls; Original visual and acoustic production work; Cinematic, campaign and presentation integration; Native qualification, delivery and documentation; Separate D10 lighting candidate",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/the-bell-that-owes/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-bell-that-owes/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-bell-that-owes/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-bell-that-owes/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-141",
+      "slug": "universal-embodied-artificial-intelligence-platform",
+      "title": "Universal Embodied Artificial Intelligence Platform",
+      "referenceName": "Galatea",
+      "categoryId": "adaptive-intelligence",
+      "buyerGroupIds": [
+        "software",
+        "enterprise",
+        "research"
+      ],
+      "summary": "Proposed embodied AI architecture with written requirements, governance and a staged engineering plan.",
+      "overview": "Proposed embodied AI architecture with written requirements, governance and a staged engineering plan.",
+      "potentialBuyers": [
+        "Interactive AI research teams",
+        "Software product developers",
+        "Digital interaction research organisations"
+      ],
+      "capabilities": [
+        "Document the system architecture and interfaces",
+        "Specify privacy, identity and security requirements",
+        "Define phased verification and research gates"
+      ],
+      "outputTypes": [
+        "Architecture specification",
+        "Requirements and governance records",
+        "Structural review material"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "R0 substantive acceptance remains HOLD. No executable embodied AI, speech engine, face, memory, inference or photorealistic runtime exists.",
+      "availability": "Defined AS IS work including separately identified written candidate; acceptance unresolved",
+      "askingReferenceEUR": 3000,
+      "materialBoundaries": [
+        "R0 substantive acceptance remains HOLD. No executable embodied AI, speech engine, face, memory, inference or photorealistic runtime exists."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: Original architecture and interface definitions; Privacy, risk and governance specification; Phased research and structural verification material",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/universal-embodied-artificial-intelligence-platform/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-embodied-artificial-intelligence-platform/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-embodied-artificial-intelligence-platform/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/universal-embodied-artificial-intelligence-platform/product-brief.md"
+    },
+    {
+      "ref": "TA-IP-142",
+      "slug": "the-architect-game-department",
+      "title": "The Architect — Game Department",
+      "referenceName": "Calista",
+      "categoryId": "audio-media",
+      "buyerGroupIds": [
+        "media",
+        "software",
+        "specialist"
+      ],
+      "summary": "Game-studio development and presentation framework for original premium artistic 2D game IP.",
+      "overview": "Game-studio development and presentation framework for original premium artistic 2D game IP.",
+      "potentialBuyers": [
+        "Independent game studios",
+        "Creative production teams",
+        "Interactive entertainment organisations"
+      ],
+      "capabilities": [
+        "Document studio production and artistic standards",
+        "Maintain a curated game-development catalogue",
+        "Specify independent development and IP boundaries"
+      ],
+      "outputTypes": [
+        "Studio documentation",
+        "Independent showcase design",
+        "Production methodology"
+      ],
+      "maturity": "Research software",
+      "maturityNote": "Only distinct studio-level documentation and showcase work included. All separately listed games, their code, art, brands and duplicated source snapshots excluded.",
+      "availability": "Defined AS IS first-party work; scope and rights review required",
+      "askingReferenceEUR": 3000,
+      "materialBoundaries": [
+        "Only distinct studio-level documentation and showcase work included. All separately listed games, their code, art, brands and duplicated source snapshots excluded."
+      ],
+      "offeredScope": [
+        "Expressly agreed unique first-party work: Original studio strategy and production standards; Standalone showcase and portfolio presentation; IP boundary and catalogue governance",
+        "Associated original documentation and expressly transferable rights"
+      ],
+      "excludedScope": [
+        "Third-party software, data, media, models and service entitlements beyond their own terms",
+        "Personal, customer and author content, private accounts and credentials",
+        "Future development, hosting, hardware, support and operating businesses unless expressly agreed",
+        "Any separately priced project IP or duplicated historical editions"
+      ],
+      "profileUrl": "https://thearchitect-max.github.io/MyProjects/projects/the-architect-game-department/",
+      "displayUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-architect-game-department/",
+      "factsheetUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-architect-game-department/factsheet.pdf",
+      "briefUrl": "https://thearchitect-max.github.io/MyProjects/displays/products/the-architect-game-department/product-brief.md"
     }
   ]
 }

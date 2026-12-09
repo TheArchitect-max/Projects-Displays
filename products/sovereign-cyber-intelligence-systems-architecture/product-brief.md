@@ -1,0 +1,102 @@
+# Sovereign Cyber Intelligence & Systems Architecture
+
+TA-IP-135 | Reference name: Anthea
+
+Assessment date: 2026-12-09
+
+## Product overview
+
+Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.
+
+Identified edition: v1.0.0rc4 / P10 WP3 private engineering acceptance
+
+Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence.
+
+## Potential acquirers
+
+- Cyber-assurance teams
+- Architecture governance groups
+- Engineering software companies
+
+## Documented functions
+
+- Review declared architectures and trust boundaries
+- Inventory approved local metadata and evidence
+- Produce bounded risk and assurance observations
+- Generate offline operator and domain reports
+
+## Output types
+
+- Architecture reports
+- Evidence and policy records
+- Bounded risk assessments
+
+## Material scope boundaries
+
+- Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.
+
+## Acquisition evidence profile
+
+- Technical scope: V — Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.
+- Evidence and validation: E3 — Documentary source review and identified source-native records; no fresh independent execution.
+- Rights and component obligations: R0 — Independent rights and dependency clearance not established.
+- Commercial basis: C2 — Scoped seller asking estimate and disclosed arithmetic; no established market value.
+- Delivery and handover: T1 — Delivery edition and component obligations require recipient review.
+
+Offered first-party scope: Unique present work only: Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification
+
+Development: No separate open candidate at the reviewed snapshot.
+
+## Conditions before handover
+
+- Agree exact first-party delivery edition, transfer rights and manifest.
+- Close or explicitly retain the listed qualification boundaries.
+- Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.
+
+## Qualification objectives
+
+- Review the presently identified work and agree project-specific acceptance before deployment or transfer.
+- Independent legal title, freedom-to-operate and security qualification not established.
+
+## Prices and sources
+
+| Reference | EUR | Indicative USD |
+|---|---:|---:|
+| Seller asking reference | 20,500 | 22,484 |
+| Negotiation reference - low | 16,400 | 17,988 |
+| Negotiation reference - high | 25,625 | 28,106 |
+| Recreation cost estimate | 69,000 | 75,679 |
+| Marketability cost scenario | 83,318 | 91,383 |
+| Monetisation cost scenario | 102,465 | 112,384 |
+| Risk-adjusted strategic reference | 84,062 | 92,199 |
+| Weighted economic reference | 83,828 | 91,943 |
+
+Initial seller-side work-package estimate for unique present work only. EUR 69,000 reproduction; EUR 20,500 asking reference. No previously listed project IP is included.
+
+Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.
+
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Initial seller-side work-package estimate for unique present work only. EUR 69,000 reproduction; EUR 20,500 asking reference. No previously listed project IP is included.
+
+- Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification — 640 assumed hours; MAIN_INITIAL_SCOPE
+
+## Individual source review
+
+Offline engineering and cyber-assurance research platform for declared architecture, scope, risks and evidence. Architecture, scope, graph and policy models; Inventory, evidence and risk review; Synthetic defensive and forensic research; Performance and orchestration layers; Distribution, operator configuration and reports; Native regression, reproducibility and handover qualification
+
+Remaining limits: Private engineering candidate; no external security certification, live scanning, vulnerability exploitability assessment or deployed service.
+
+Price decision: Initial seller-side work-package estimate for unique present work only. EUR 69,000 reproduction; EUR 20,500 asking reference. No previously listed project IP is included.
+
+Documentary review only; private product tests were not re-executed in this website update.
+
+Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.
+
+[Full dossier](https://thearchitect-max.github.io/MyProjects/projects/sovereign-cyber-intelligence-systems-architecture/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/sovereign-cyber-intelligence-systems-architecture/)
+
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
+- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

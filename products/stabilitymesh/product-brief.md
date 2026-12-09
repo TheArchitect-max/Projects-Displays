@@ -2,7 +2,7 @@
 
 TA-IP-003 | Reference name: Ariadne
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -25,6 +25,7 @@ The 1.9.1 software provides evidence custody, guarded local infrastructure quali
 - Compare defensive resource choices
 - Study degraded operating conditions
 - Review historical scenario results
+- Written development: Partial-observation runtime and Google event-contract adapters
 
 ## Output types
 
@@ -42,16 +43,16 @@ The 1.9.1 software provides evidence custody, guarded local infrastructure quali
 - Technical scope: V — A simulation environment for examining service disruption and controlled defensive responses. The offered edition and material boundaries govern review.
 - Evidence and validation: E2 — Tests plus validation/qualification evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Current first-party v1.9.1 main software only. The dated EUR 205,000 asking figure and EUR 871,500 recreation estimate expressly cover the v1.9.1 main software and its evidence/readiness work. The unmerged v1.10 event and partial-observation contracts are excluded; no newly accepted work package or market sale supports an increase.
+Offered first-party scope: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.
 
-Development: Open, unmerged development: DRAFT v1.10.0: partial observations and Google v3 event contracts. Not a released product or an automatic expansion of priced scope.
+Development: Partial-observation runtime and Google event-contract adapters. Written first-party work; release acceptance remains unresolved.
 
 ## Conditions before handover
 
-- Reconcile exact main/candidate SHA, evidenced first-party scope, and seller asking-price basis before any binding AS-IS transfer.
+- Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.
 - Agree exact first-party rights, component obligations and excluded content in the definitive agreement.
 - Freeze a release-specific delivery manifest and complete recipient acceptance.
 - Complete independent security review or expressly accept its absence within the local reference scope.
@@ -66,28 +67,34 @@ Development: Open, unmerged development: DRAFT v1.10.0: partial observations and
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 205,000 | 229,887 |
-| Negotiation reference - low | 164,000 | 183,910 |
-| Negotiation reference - high | 256,500 | 287,639 |
-| Recreation cost estimate | 871,500 | 977,300 |
-| Marketability cost scenario | 1,052,336 | 1,180,090 |
-| Monetisation cost scenario | 1,000,046 | 1,121,452 |
-| Risk-adjusted strategic reference | 1,061,740 | 1,190,635 |
-| Weighted economic reference | 999,960 | 1,121,355 |
+| Seller asking reference | 213,000 | 233,618 |
+| Negotiation reference - low | 170,400 | 186,895 |
+| Negotiation reference - high | 266,500 | 292,297 |
+| Recreation cost estimate | 899,500 | 986,572 |
+| Marketability cost scenario | 1,086,146 | 1,191,285 |
+| Monetisation cost scenario | 1,032,176 | 1,132,091 |
+| Risk-adjusted strategic reference | 1,095,852 | 1,201,930 |
+| Weighted economic reference | 1,032,088 | 1,131,994 |
 
-The EUR 871,500 recreation estimate consists of a EUR 850,000 base and a EUR 21,500 scoped implementation budget. The seller asking reference is EUR 205,000. Effort is estimated, not logged time or actual expenditure. Market value is not established.
+Published baseline retained once: recreation EUR 871,500, seller ask EUR 205,000. Additional identified work adds recreation EUR 28,000 and ask EUR 8,000. Written development is separately included with acceptance unresolved. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
+- Partial-observation runtime and Google event-contract adapters — 260 assumed hours; WRITTEN_CANDIDATE_DELTA
 
 ## Individual source review
 
-README, acquisition/transfer scope and outcome-calibration contract checked. The v1.10 draft reports 47 isolated fixture tests but complete exact-head release validation remains pending.
+Reviewed first-party work: Distributed mesh state, calibration and resilience simulation; Fault scenarios, recovery controllers and bounded adaptation; Experiment configuration, observation adapters and reporting. Written development: Partial-observation runtime and Google event-contract adapters. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Measured workload traces do not themselves establish outcome truth, production reliability, causal effectiveness, independently assessed security or completed rights transfer.
 
-Price decision: The dated EUR 205,000 asking figure and EUR 871,500 recreation estimate expressly cover the v1.9.1 main software and its evidence/readiness work. The unmerged v1.10 event and partial-observation contracts are excluded; no newly accepted work package or market sale supports an increase.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -95,6 +102,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/stabilitymesh/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/stabilitymesh/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

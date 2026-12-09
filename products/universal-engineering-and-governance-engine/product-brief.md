@@ -1,0 +1,101 @@
+# Universal Engineering & Governance Engine
+
+TA-IP-129 | Reference name: Althea
+
+Assessment date: 2026-12-09
+
+## Product overview
+
+Governance specification for evidence-led engineering, research and controlled development.
+
+Identified edition: P0 specification candidate
+
+Governance specification for evidence-led engineering, research and controlled development.
+
+## Potential acquirers
+
+- Engineering organisations
+- Quality-assurance teams
+- Research programme managers
+
+## Documented functions
+
+- Document lifecycle and evidence requirements
+- Define policy and authority boundaries
+- Record draft formal governance rules
+
+## Output types
+
+- Governance specification
+- Draft policy inventory
+- Acceptance framework
+
+## Material scope boundaries
+
+- P0 HOLD; no accepted executable engine or service.
+
+## Acquisition evidence profile
+
+- Technical scope: R — P0 HOLD; no accepted executable engine or service.
+- Evidence and validation: E1 — Documentary source review and identified source-native records; no fresh independent execution.
+- Rights and component obligations: R0 — Independent rights and dependency clearance not established.
+- Commercial basis: C2 — Scoped seller asking estimate and disclosed arithmetic; no established market value.
+- Delivery and handover: T1 — Delivery edition and component obligations require recipient review.
+
+Offered first-party scope: Unique present work only: Governance architecture and lifecycle specification; Original policy and evidence-rule formalisation; Structural review and documentation controls
+
+Development: Separately identified written candidate; acceptance unresolved.
+
+## Conditions before handover
+
+- Agree exact first-party delivery edition, transfer rights and manifest.
+- Close or explicitly retain the listed qualification boundaries.
+- P0 HOLD; no accepted executable engine or service.
+
+## Qualification objectives
+
+- Review the presently identified work and agree project-specific acceptance before deployment or transfer.
+- Independent legal title, freedom-to-operate and security qualification not established.
+
+## Prices and sources
+
+| Reference | EUR | Indicative USD |
+|---|---:|---:|
+| Seller asking reference | 5,000 | 5,484 |
+| Negotiation reference - low | 4,000 | 4,387 |
+| Negotiation reference - high | 6,250 | 6,855 |
+| Recreation cost estimate | 17,000 | 18,646 |
+| Marketability cost scenario | 10,940 | 11,999 |
+| Monetisation cost scenario | 0 | 0 |
+| Risk-adjusted strategic reference | 3,894 | 4,271 |
+| Weighted economic reference | 7,801 | 8,556 |
+
+Initial seller-side work-package estimate for unique present work only. EUR 17,000 reproduction; EUR 5,000 asking reference. No previously listed project IP is included.
+
+Equivalent reproduction effort is a seller estimate, not recorded time, expenditure or external market appraisal.
+
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Initial seller-side work-package estimate for unique present work only. EUR 17,000 reproduction; EUR 5,000 asking reference. No previously listed project IP is included.
+
+- Governance architecture and lifecycle specification; Original policy and evidence-rule formalisation; Structural review and documentation controls — 160 assumed hours; WRITTEN_CANDIDATE_INITIAL_SCOPE
+
+## Individual source review
+
+Governance specification for evidence-led engineering, research and controlled development. Governance architecture and lifecycle specification; Original policy and evidence-rule formalisation; Structural review and documentation controls
+
+Remaining limits: P0 HOLD; no accepted executable engine or service.
+
+Price decision: Initial seller-side work-package estimate for unique present work only. EUR 17,000 reproduction; EUR 5,000 asking reference. No previously listed project IP is included.
+
+Documentary review only; private product tests were not re-executed in this website update.
+
+Only expressly agreed transferable first-party rights are offered. Third-party terms and independent legal title remain separate.
+
+[Full dossier](https://thearchitect-max.github.io/MyProjects/projects/universal-engineering-and-governance-engine/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/universal-engineering-and-governance-engine/)
+
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
+- [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
+- [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

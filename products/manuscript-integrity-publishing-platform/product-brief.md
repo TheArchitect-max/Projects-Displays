@@ -2,7 +2,7 @@
 
 TA-IP-105 | Reference name: Euterpe
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -41,12 +41,12 @@ The offered v0.1.0 editorial QA application supports manuscript preparation, rec
 - Technical scope: P — A manuscript-production prototype for editorial evidence and author-controlled release. The offered edition and material boundaries govern review.
 - Evidence and validation: E2 — Tests plus validation/qualification evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R1 — Repository licence file identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T2 — Source, documentation, tests and licence evidence support bounded handover. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Existing first-party v0.1.0 local manuscript authoring, DOCX assembly, evidence-linked eight-gate/40-stage quality workflow, defect and change controls, explicit author release authorization, read-only dashboard, manual Draft2Digital handoff, tests and documentation at the frozen repository baseline. The embedded author-supplied protocol must have separately agreed use/transfer rights. Author manuscripts, creative archive ownership, author identity/pen-name rights, third-party services and templates, separately staged v0.2–v0.5 application code, automated literary/factual certification, autonomous book generation, live distribution and future SaaS are outside this price.
 
-Development: 0.7.0 — documented offline staging; full application source import pending
+Development: No separate open candidate at the reviewed snapshot.
 
 ## Conditions before handover
 
@@ -65,28 +65,33 @@ Development: 0.7.0 — documented offline staging; full application source impor
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 21,000 | 23,549 |
-| Negotiation reference - low | 16,800 | 18,840 |
-| Negotiation reference - high | 26,250 | 29,437 |
-| Recreation cost estimate | 70,000 | 78,498 |
-| Marketability cost scenario | 53,550 | 60,051 |
-| Monetisation cost scenario | 49,613 | 55,636 |
-| Risk-adjusted strategic reference | 26,552 | 29,775 |
-| Weighted economic reference | 47,426 | 53,184 |
+| Seller asking reference | 21,000 | 23,033 |
+| Negotiation reference - low | 16,800 | 18,426 |
+| Negotiation reference - high | 26,250 | 28,791 |
+| Recreation cost estimate | 70,000 | 76,776 |
+| Marketability cost scenario | 53,550 | 58,734 |
+| Monetisation cost scenario | 49,613 | 54,416 |
+| Risk-adjusted strategic reference | 26,552 | 29,122 |
+| Weighted economic reference | 47,426 | 52,017 |
 
-Disclosed base/increment assumptions reconcile to the retained recreation anchor. Effort remains an analyst estimate for its original scope.
+Published baseline retained once: recreation EUR 70,000, seller ask EUR 21,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. All recreation amounts have an explicit scoped budget; effort remains an assumption.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-Source documents 8 gates/40 stages, deterministic hash-bound evidence and defect/release blocking with manual D2D packaging.
+Reviewed first-party work: Manuscript integrity and publishing-protocol workflow; Quality gates, waivers and packaging validation; CLI, manuscript adapters and publishing exports. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Automated structural checks do not prove full literary quality, legal publishing rights, publisher/platform acceptance or finished professional rendering for arbitrary manuscripts.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -94,6 +99,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/manuscript-integrity-publishing-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/manuscript-integrity-publishing-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

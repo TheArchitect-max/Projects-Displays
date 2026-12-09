@@ -2,7 +2,7 @@
 
 TA-IP-100 | Reference name: Ophelia
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -25,7 +25,7 @@ The v0.9.8 workspace supports playback controls, timestamp bookmarks, human-auth
 - Recover private research drafts
 - Prepare source-aware project research
 - Export controlled review material
-- Search private bookmarks and notes locally (v0.9.9 development candidate)
+- Written development: Fail-closed mutations, idempotent replay and read-back reconciliation
 
 ## Output types
 
@@ -42,16 +42,16 @@ The v0.9.8 workspace supports playback controls, timestamp bookmarks, human-auth
 - Technical scope: P — A local-first video and research-workspace prototype with controlled exports. The offered edition and material boundaries govern review.
 - Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T2 — Source, documentation, tests and licence evidence support bounded handover. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Present first-party v0.9.1 browser and offline research prototype, manual notes and backup recovery, source-review and human-supplied evidence review, documentation, tests and development packaging. Browser production qualification, AI transcript/multimodal analysis, media downloading, platform or target-project ownership, hosted services, automatic repairs and future engineering are excluded.
+Offered first-party scope: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.
 
-Development: Open, unmerged development: v0.9.9: fail-closed local mutations, idempotent note replay and read-back reconciliation. Not a released product or an automatic expansion of priced scope.
+Development: Fail-closed mutations, idempotent replay and read-back reconciliation. Written first-party work; release acceptance remains unresolved.
 
 ## Conditions before handover
 
-- Agree the exact first-party source version, included development candidate, documentation and delivery manifest with recipient acceptance checks; v0.9.9 remains unmerged.
+- Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.
 - Reconcile platform terms, component versions and expressly included first-party rights; external media and target-project rights are excluded.
 - Complete independent keyboard/screen-reader, privacy, security and measured performance/reliability acceptance. R28 closes only five source-pinned user-operated live YouTube scenarios per official browser; broader coverage and crash/disk durability remain separate.
 - Reproduce note recovery and the agreed local research/review workflows with authorised inputs; source-pinned supplied reports and reviewer declarations are not third-party execution proof.
@@ -68,28 +68,34 @@ Development: Open, unmerged development: v0.9.9: fail-closed local mutations, id
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 36,000 | 40,370 |
-| Negotiation reference - low | 28,800 | 32,296 |
-| Negotiation reference - high | 45,000 | 50,463 |
-| Recreation cost estimate | 120,000 | 134,568 |
-| Marketability cost scenario | 91,800 | 102,945 |
-| Monetisation cost scenario | 85,050 | 95,375 |
-| Risk-adjusted strategic reference | 45,518 | 51,044 |
-| Weighted economic reference | 81,301 | 91,171 |
+| Seller asking reference | 42,000 | 46,066 |
+| Negotiation reference - low | 33,600 | 36,852 |
+| Negotiation reference - high | 52,500 | 57,582 |
+| Recreation cost estimate | 141,500 | 155,197 |
+| Marketability cost scenario | 108,248 | 118,726 |
+| Monetisation cost scenario | 100,288 | 109,996 |
+| Risk-adjusted strategic reference | 53,673 | 58,869 |
+| Weighted economic reference | 95,868 | 105,148 |
 
-Some dated work-package assumptions are disclosed, but they do not reconstruct the complete retained recreation anchor. A complete scope-specific budget is required.
+Published baseline retained once: recreation EUR 120,000, seller ask EUR 36,000. Additional identified work adds recreation EUR 21,500 and ask EUR 6,000. Written development is separately included with acceptance unresolved. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
+- Fail-closed mutations, idempotent replay and read-back reconciliation — 200 assumed hours; WRITTEN_CANDIDATE_DELTA
 
 ## Individual source review
 
-Source report documents frozen v0.9.8 143/143 Node and 14/14 real Chromium Playwright test results on offline simulated YouTube pages; exact source SHA pinned.
+Reviewed first-party work: Video research library, notes and evidence domain; Local mutation, qualification and extension workflows; Browser extension interfaces, library inspection and exports. Written development: Fail-closed mutations, idempotent replay and read-back reconciliation. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Offline mocked YouTube pages, not real-platform production compatibility; broader accessibility, production security and independent release review remain open.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -97,6 +103,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/universal-video-intelligence-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/universal-video-intelligence-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

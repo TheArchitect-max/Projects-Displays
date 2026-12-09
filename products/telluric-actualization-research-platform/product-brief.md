@@ -2,7 +2,7 @@
 
 TA-IP-074 | Reference name: Terra
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -42,7 +42,7 @@ Experimental research software; scientific conclusions require separate evidence
 - Technical scope: R — A geophysical hypothesis research asset for structured evidence and repeatable studies. The offered edition and material boundaries govern review.
 - Evidence and validation: E4 — E3 plus repository-retained independent/external validation evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R0 — No repository licence evidence identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T1 — Implementation exists but core transfer evidence is incomplete. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.
@@ -70,28 +70,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 55,000 | 61,677 |
-| Negotiation reference - low | 45,000 | 50,463 |
-| Negotiation reference - high | 70,000 | 78,498 |
-| Recreation cost estimate | 600,000 | 672,840 |
-| Marketability cost scenario | 232,050 | 260,221 |
-| Monetisation cost scenario | 153,000 | 171,574 |
-| Risk-adjusted strategic reference | 47,414 | 53,170 |
-| Weighted economic reference | 243,605 | 273,179 |
+| Seller asking reference | 55,000 | 60,324 |
+| Negotiation reference - low | 45,000 | 49,356 |
+| Negotiation reference - high | 70,000 | 76,776 |
+| Recreation cost estimate | 600,000 | 658,080 |
+| Marketability cost scenario | 232,050 | 254,512 |
+| Monetisation cost scenario | 153,000 | 167,810 |
+| Risk-adjusted strategic reference | 47,414 | 52,004 |
+| Weighted economic reference | 243,605 | 267,186 |
 
-The retained recreation anchor has no explicit per-role work-package budget in the current methodology register. It remains a low-confidence seller estimate requiring reconstruction before reliance.
+Published baseline retained once: recreation EUR 600,000, seller ask EUR 55,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-README records 6/6 syntax checks on newest module, 181/181 older 0.17.dev source tests; real IPGP MATLAB/Octave PSV data/execution and parity were unavailable, G1/G2/G3/G4/G6 blocked.
+Reviewed first-party work: Potential, scale and operator-based mathematical models; Null models, statistical comparison and PSV qualification; Research interfaces, model configuration and analysis outputs. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: No empirical TAM validation, observed reversal-boundary data, independent replication, G1–G6 closure or new full-tree PASS; synthetic GPTS input is pipeline-only.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -99,6 +104,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/telluric-actualization-research-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/telluric-actualization-research-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

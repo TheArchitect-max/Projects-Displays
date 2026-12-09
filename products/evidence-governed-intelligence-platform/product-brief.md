@@ -2,15 +2,15 @@
 
 TA-IP-095 | Reference name: Ivy
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-29
 
 ## Product overview
 
-Evidence-governed digital-twin layer added to the existing risk and experimentation contracts.
+Evidence-governed reference software with risk controls and a separately scoped bounded, human-governed agent-dispatch candidate. Immutable agent profiles, narrowable scope and explicit budgets; Governed proposal and dispatch against live policy, evidence and risk; Named trusted tool binding and attributable dispatch reservations.
 
 Identified edition: R7 / package 0.5.0.dev1
 
-Evidence-governed digital-twin layer added to the existing risk and experimentation contracts. Reference software contracts do not establish a calibrated physical twin, real experiments, production integration or independent rights clearance.
+Evidence-governed reference software with risk controls and a separately scoped bounded, human-governed agent-dispatch candidate. R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.
 
 ## Potential acquirers
 
@@ -25,6 +25,9 @@ Evidence-governed digital-twin layer added to the existing risk and experimentat
 - Track explicit risks, controls, monitoring and stop state
 - Register assumptions, alternatives and experiment criteria before execution
 - Require independent declared human review before candidate promotion
+- Immutable agent profiles, narrowable scope and explicit budgets
+- Governed proposal and dispatch against live policy, evidence and risk
+- Named trusted tool binding and attributable dispatch reservations
 
 ## Output types
 
@@ -34,60 +37,64 @@ Evidence-governed digital-twin layer added to the existing risk and experimentat
 
 ## Material scope boundaries
 
-- Reference software contracts do not establish a calibrated physical twin, real experiments, production integration or independent rights clearance.
+- R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.
 - First-party rights, exact delivery and recipient acceptance require project-specific agreement.
 
 ## Acquisition evidence profile
 
-- Technical scope: P — Evidence-governed digital-twin layer added to the existing risk and experimentation contracts. The offered edition and material boundaries govern review.
-- Evidence and validation: E2 — Current local replay passes its executed tests. The repository qualification also checks protected earlier contracts, requirement coverage and the bounded R4-R6 example flows. Independent recipient and intended-use acceptance remain separate.
+- Technical scope: P — Evidence-governed reference software with risk controls and a separately scoped bounded, human-governed agent-dispatch candidate. R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.
+- Evidence and validation: E2 — Source-reported R8 internal CPU qualification: internal CPU regression and command qualification; external CI prepared, not executed or accepted here. No fresh source execution in this website review.
 - Rights and component obligations: R1 — Repository licence file identified. Source-specific diligence and recipient acceptance remain separate.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Source-specific diligence and recipient acceptance remain separate.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T2 — Source, documentation, tests and licence evidence support bounded handover. Source-specific diligence and recipient acceptance remain separate.
 
-Offered first-party scope: Specifically agreed first-party R7 / package 0.5.0.dev1 source, documentation and retained evidence: Evidence-governed digital-twin layer added to the existing risk and experimentation contracts. Reference software contracts do not establish a calibrated physical twin, real experiments, production integration or independent rights clearance.
+Offered first-party scope: Agreed first-party main work and separately identified written candidate, distinct source manifests and acceptance status; further work and third-party entitlements excluded.
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: R8 / 0.6.0.dev1 bounded agent runtime; written candidate, release acceptance pending.
 
 ## Conditions before handover
 
-- Freeze the R7 / package 0.5.0.dev1 first-party delivery and reconcile source-specific acceptance records.
-- Freeze the exact source edition, agreed first-party work, rights and exclusions.
-- Agree persistence and integration boundaries separately from the internally qualified in-memory reference implementation.
-- Review source-specific reproducibility, component and security evidence under agreed confidentiality.
-- Complete intended-use and recipient-environment acceptance before relying on the identified outputs.
+- Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.
+- Verify intended-use technical and recipient acceptance; R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.
+- Review component obligations, transferable rights and independent security requirements.
 
 ## Qualification objectives
 
-- Evaluate bounded evidence and provenance workflows against representative recipient cases.
-- Agree source-specific rights, delivery and acceptance conditions before transfer.
+- R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.
+- Agree an edition-specific evidence and recipient acceptance review.
 
 ## Prices and sources
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 24,000 | 26,914 |
-| Negotiation reference - low | 19,200 | 21,531 |
-| Negotiation reference - high | 30,000 | 33,642 |
-| Recreation cost estimate | 80,000 | 89,712 |
-| Marketability cost scenario | 67,320 | 75,493 |
-| Monetisation cost scenario | 62,100 | 69,639 |
-| Risk-adjusted strategic reference | 33,380 | 37,432 |
-| Weighted economic reference | 57,567 | 64,556 |
+| Seller asking reference | 30,000 | 32,904 |
+| Negotiation reference - low | 24,000 | 26,323 |
+| Negotiation reference - high | 37,500 | 41,130 |
+| Recreation cost estimate | 101,500 | 111,325 |
+| Marketability cost scenario | 85,412 | 93,680 |
+| Monetisation cost scenario | 78,789 | 86,416 |
+| Risk-adjusted strategic reference | 42,350 | 46,449 |
+| Weighted economic reference | 73,038 | 80,108 |
 
-Earlier recreation anchor retained once; its prior coverage and uncertainty remain. Added only the individually described implementation work. 96 assumed hours at EUR 94/hour, 15% coordination allowance; EUR 10,000 adopted recreation increment and EUR 3,000 asking-reference increment. No premium for version labels, test counts, scientific claims, future work or unrelated assets.
+Preserved 19 November asking EUR 24,000 and recreation EUR 80,000 once. New non-overlapping work: EUR 21,500 recreation and EUR 6,000 seller ask. Assumed equivalent hours at EUR 94/hour plus 15%, rounded down per edition to EUR 500; 30% asking increment rounded down to EUR 500. No elapsed-time, version-count or market-value uplift.
 
-Coverage describes stated seller estimates only. All recreation amounts have an explicit scoped budget; effort remains an assumption.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
+- Immutable agent profile and permission contracts; Bounded governance-aware dispatch runtime; Audit binding and adversarial safety tests; Integration qualification and release documentation — 200 assumed hours; WRITTEN_CANDIDATE_DELTA_20261129
 
 ## Individual source review
 
-Merged R7 record: 334 passing tests, 109 protected baseline files and a verified 128-file source manifest.
+Source-reported R8 internal CPU qualification: internal CPU regression and command qualification; external CI prepared, not executed or accepted here.
 
-Remaining limits: Reference software contracts do not establish a calibrated physical twin, real experiments, production integration or independent rights clearance.
+Remaining limits: R8 is an unmerged in-memory reference implementation. No LLM runtime, generated-code execution, OS sandbox, production deployment or independent rights clearance is established.
 
-Price decision: Earlier recreation anchor retained once; its prior coverage and uncertainty remain. Added only the individually described implementation work. 96 assumed hours at EUR 94/hour, 15% coordination allowance; EUR 10,000 adopted recreation increment and EUR 3,000 asking-reference increment. No premium for version labels, test counts, scientific claims, future work or unrelated assets.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -95,6 +102,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/evidence-governed-intelligence-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/evidence-governed-intelligence-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

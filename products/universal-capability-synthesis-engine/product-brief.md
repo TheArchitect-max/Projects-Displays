@@ -2,7 +2,7 @@
 
 TA-IP-091 | Reference name: Ursula
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -41,7 +41,7 @@ An implemented prototype for evaluation and further development.
 - Technical scope: P — A software-capability discovery and qualification prototype for evidence-led choices. The offered edition and material boundaries govern review.
 - Evidence and validation: E2 — Tests plus validation/qualification evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.
@@ -67,28 +67,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 150,000 | 168,210 |
-| Negotiation reference - low | 120,000 | 134,568 |
-| Negotiation reference - high | 190,000 | 213,066 |
-| Recreation cost estimate | 800,000 | 897,120 |
-| Marketability cost scenario | 860,200 | 964,628 |
-| Monetisation cost scenario | 931,500 | 1,044,584 |
-| Risk-adjusted strategic reference | 721,236 | 808,794 |
-| Weighted economic reference | 810,773 | 909,201 |
+| Seller asking reference | 150,000 | 164,520 |
+| Negotiation reference - low | 120,000 | 131,616 |
+| Negotiation reference - high | 190,000 | 208,392 |
+| Recreation cost estimate | 800,000 | 877,440 |
+| Marketability cost scenario | 860,200 | 943,467 |
+| Monetisation cost scenario | 931,500 | 1,021,669 |
+| Risk-adjusted strategic reference | 721,236 | 791,052 |
+| Weighted economic reference | 810,773 | 889,256 |
 
-The retained recreation anchor has no explicit per-role work-package budget in the current methodology register. It remains a low-confidence seller estimate requiring reconstruction before reliance.
+Published baseline retained once: recreation EUR 800,000, seller ask EUR 150,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-README documents scoped GitHub discovery, SQLite source/evidence scoring, hard qualification filters, benchmark registry and reproducible candidate rankings.
+Reviewed first-party work: Capability, objective and compatibility domain; Synthesis engine and evidence-backed catalogue processing; Specification interfaces and synthesis reports. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Popularity is not engineering proof. No completed broad synthesis, independent security audit, full licence adjudication, third-party redistribution grants or production software component superiority.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -96,6 +101,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/universal-capability-synthesis-engine/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/universal-capability-synthesis-engine/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

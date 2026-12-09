@@ -2,15 +2,15 @@
 
 TA-IP-077 | Reference name: Iona
 
-Assessment date: 2026-11-10
+Assessment date: 2026-12-09
 
 ## Product overview
 
-Developed neural-research software for finite synthetic qualification comparisons and bounded, data-free external benchmark entry checks.
+Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Published-asset metadata inventory and source reconciliation; Metadata-only benchmark suitability and subject-group separation checks; Bounded suitability reporting, replay and verification.
 
-Identified edition: 2.9.15 / qualified CPU software scope
+Identified edition: P3t R7
 
-Developed neural-research software for finite synthetic qualification comparisons and bounded, data-free external benchmark entry checks.
+Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
 
 ## Potential acquirers
 
@@ -20,11 +20,15 @@ Developed neural-research software for finite synthetic qualification comparison
 
 ## Documented functions
 
-- Compose source-locked synthetic neural studies
-- Compare bounded measurement and observation qualifications
-- Preserve indistinguishable model alternatives
 - Check declared source, rights, split and protocol conditions
 - Verify bounded local payload integrity without dataset admission
+- Publisher metadata schema and identity reconciliation
+- Failure-path and recorded-response regression
+- Evidence and source-acceptance reconciliation
+- Published-asset metadata inventory and source reconciliation
+- Metadata-only benchmark suitability and subject-group separation checks
+- Bounded suitability reporting, replay and verification
+- Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis
 
 ## Output types
 
@@ -34,33 +38,33 @@ Developed neural-research software for finite synthetic qualification comparison
 
 ## Material scope boundaries
 
-- Retained qualification applies to its identified source and environment. Full replay in a different local environment still has unresolved numerical discrepancies; recipient-environment acceptance remains open.
-- Cross-qualification results are finite synthetic comparisons. Data-free source-entry checks assess declarations and local integrity; they do not admit a real dataset or establish source authenticity or legal clearance.
-- External scientific benchmarking remains closed. No unique biological mechanism, EEG/BCI validity, causal or clinical finding, AGI or production readiness is established.
+- Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
+- First-party rights, exact delivery and recipient acceptance require project-specific agreement.
+- Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — Developed neural-research software for finite synthetic qualification comparisons and bounded, data-free external benchmark entry checks. The offered edition and material boundaries govern review.
-- Evidence and validation: E2 — Tests plus validation/qualification evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
+- Technical scope: V — Computational-neuroscience research software with source-locked metadata inventory and benchmark-suitability assessment. Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
+- Evidence and validation: E2 — Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN. No fresh source execution in this website review.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Specifically agreed first-party implementation and documentation for 2.9.15 / qualified CPU software scope. Previously priced neural runtime, synthetic studies and scenario availability, erasure and recovery foundations are reused once. Only the added cross-qualification audit and data-free benchmark-entry software are included. Real dataset admission, scientific or clinical findings, universal numerical portability, external data rights and future phases are excluded.
+Offered first-party scope: Previously offered first-party baseline plus distinct additional work: Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis; retained CPU acceptance records. Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification.
 
-Development: Open, unmerged development: BIND-AI v2.9.16 / P3q r2 — correct DANDI metadata and source identity. Not a released product or an automatic expansion of priced scope.
+Development: No separate open candidate at the reviewed snapshot.
 
 ## Conditions before handover
 
-- Freeze the exact source edition, agreed first-party work, rights and exclusions.
-- Resolve exact numerical replay and full downstream qualification in the recipient environment without weakening retained checks.
-- Review source-specific reproducibility, component and security evidence under agreed confidentiality.
-- Complete intended-use and recipient-environment acceptance before relying on the identified outputs.
+- Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.
+- Verify intended-use technical and recipient acceptance; Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
+- Review component obligations, transferable rights and independent security requirements.
+- Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions.
 
 ## Qualification objectives
 
-- Agree a source-specific delivery edition and evaluate the documented functions against your intended use.
-- Close the listed technical, rights and handover conditions before recipient acceptance.
+- Raw recording use, intended-use rights, external biological comparison and P4 entry remain unadmitted. No biological, clinical or production validation is claimed.
+- Agree an edition-specific evidence and recipient acceptance review.
 - Independent legal ownership/title opinion not performed by this internal audit.
 - Freedom-to-operate legal opinion not performed unless separately evidenced.
 - Independent penetration test not assumed unless separately evidenced.
@@ -69,28 +73,36 @@ Development: Open, unmerged development: BIND-AI v2.9.16 / P3q r2 — correct DA
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 964,000 | 1,081,030 |
-| Negotiation reference - low | 770,500 | 864,039 |
-| Negotiation reference - high | 1,207,500 | 1,354,091 |
-| Recreation cost estimate | 3,436,500 | 3,853,691 |
-| Marketability cost scenario | 3,359,179 | 3,766,983 |
-| Monetisation cost scenario | 3,943,384 | 4,422,111 |
-| Risk-adjusted strategic reference | 3,389,197 | 3,800,646 |
-| Weighted economic reference | 3,505,857 | 3,931,468 |
+| Seller asking reference | 981,000 | 1,075,961 |
+| Negotiation reference - low | 784,800 | 860,769 |
+| Negotiation reference - high | 1,226,250 | 1,344,951 |
+| Recreation cost estimate | 3,495,500 | 3,833,864 |
+| Marketability cost scenario | 3,416,851 | 3,747,602 |
+| Monetisation cost scenario | 4,011,086 | 4,399,359 |
+| Risk-adjusted strategic reference | 3,447,385 | 3,781,092 |
+| Weighted economic reference | 3,566,047 | 3,911,240 |
 
-The retained priced scope and successive non-overlapping budgets reconcile below. Equivalent effort and historical anchors are seller assumptions, not actual expenditure, independent quotations or market value. Previously priced neural runtime, synthetic studies and scenario availability, erasure and recovery foundations are reused once. Only the added cross-qualification audit and data-free benchmark-entry software are included. Real dataset admission, scientific or clinical findings, universal numerical portability, external data rights and future phases are excluded.
+Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained.
+
+- Complete published-asset inventory and metadata reconciliation — 180 assumed hours; WRITTEN_CANDIDATE_DELTA
+- Metadata suitability and subject-group diagnostic; Report schema and command interfaces; Reproducibility, negative-path and acceptance tooling — 96 assumed hours; NEW_MAIN_DELTA_20261129
+- Synthetic response and drift models; Frozen prediction and protocol qualification; Sampling-phase and mean-window analysis; Reproducible tests and evidence packaging — 224 assumed hours; NEW_MAIN_DELTA_20261209
 
 ## Individual source review
 
-Pinned v2.9.15 Colab CPU report documents 923/923 tests and 18 focused PASS with 476 source paths reconciled; v2.9.16 r2 PR has focused 38/38 local PASS but full CPU gate FAIL / upstream Torch setup issue.
+Source-reported v2.9.18 metadata suitability software acceptance, 20 CPU checks; direct measurement comparison decision REDESIGN. Additional work: Seven additional controlled synthetic research stages, including prediction, drift, sampling-phase and measurement-window uncertainty analysis; retained CPU acceptance records.
 
-Remaining limits: No real DANDI full source dataset admission, licensed biological empirical inference, clinical validation or P4 entry; v2.9.16 unmerged and full candidate tests not passing.
+Remaining limits: Synthetic scope only; no real neuronal recording validation or scientific clinical claim. R7 evidence records repeated bounded qualification.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Preserved seller baseline EUR 974,000 and recreation EUR 3,471,500. Distinct new work adds EUR 24,000 recreation and EUR 7,000 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -98,6 +110,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/bio-inspired-neural-dynamics-active-inference-simulation-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/bio-inspired-neural-dynamics-active-inference-simulation-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

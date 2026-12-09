@@ -2,15 +2,15 @@
 
 TA-IP-075 | Reference name: Emmy
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
-Structural QUBO analysis with bounded encodings, benchmark laboratory, batched solvers, resumable campaigns, QPLIB corpus ingestion and paired statistical/Pareto analysis.
+Adds instance characterization, solver-portfolio selection, bounded orchestration and algorithm-discovery/counterexample research to the QUBO analysis platform.
 
-Identified edition: 0.8.0
+Identified edition: 0.12.0
 
-Structural QUBO analysis with bounded encodings, benchmark laboratory, batched solvers, resumable campaigns, QPLIB corpus ingestion and paired statistical/Pareto analysis. No universal solver superiority, complexity breakthrough, quantum advantage or current GPU qualification is inferred.
+Adds instance characterization, solver-portfolio selection, bounded orchestration and algorithm-discovery/counterexample research to the QUBO analysis platform.
 
 ## Potential acquirers
 
@@ -20,9 +20,11 @@ Structural QUBO analysis with bounded encodings, benchmark laboratory, batched s
 
 ## Documented functions
 
-- Batched solver and benchmark laboratory beyond 0.3
 - Resumable campaigns and source-qualified QPLIB corpus
 - Paired statistics, Pareto analysis and negative-control regression
+- Structural instance features and solver-portfolio selection
+- Bounded orchestration and counterexample experiments
+- Exact-reference comparison and reproducibility regression
 
 ## Output types
 
@@ -32,35 +34,29 @@ Structural QUBO analysis with bounded encodings, benchmark laboratory, batched s
 
 ## Material scope boundaries
 
-- No universal solver superiority, complexity breakthrough, quantum advantage or current GPU qualification is inferred.
-- First-party rights, exact delivery and recipient acceptance require project-specific agreement.
+- Bounded benchmark outcomes are not universal solver superiority or a new algorithm theorem. A current report/protocol hotfix is open; external scale and independent benchmarking remain separate.
 
 ## Acquisition evidence profile
 
-- Technical scope: P — Structural QUBO analysis with bounded encodings, benchmark laboratory, batched solvers, resumable campaigns, QPLIB corpus ingestion and paired statistical/Pareto analysis. The offered edition and material boundaries govern review.
+- Technical scope: P — Adds instance characterization, solver-portfolio selection, bounded orchestration and algorithm-discovery/counterexample research to the QUBO analysis platform. Bounded benchmark outcomes are not universal solver superiority or a new algorithm theorem. A current report/protocol hotfix is open; external scale and independent benchmarking remain separate.
 - Evidence and validation: E2 — The current local suite passes its executed tests. The separate deterministic encoding campaign checks bounded formulas under the stated variable, clause and penalty assumptions. Independent recipient and intended-use acceptance remain separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Specifically agreed first-party 0.8.0 source, documentation and retained evidence: Structural QUBO analysis with bounded encodings, benchmark laboratory, batched solvers, resumable campaigns, QPLIB corpus ingestion and paired statistical/Pareto analysis. No universal solver superiority, complexity breakthrough, quantum advantage or current GPU qualification is inferred.
+Offered first-party scope: Existing first-party main-source work: Adds instance characterization, solver-portfolio selection, bounded orchestration and algorithm-discovery/counterexample research to the QUBO analysis platform. Bounded benchmark outcomes are not universal solver superiority or a new algorithm theorem. A current report/protocol hotfix is open; external scale and independent benchmarking remain separate.
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: Open documentation, identity or dependency correction reviewed; no separate implementation addition is priced.
 
 ## Conditions before handover
 
+- Bounded benchmark outcomes are not universal solver superiority or a new algorithm theorem. A current report/protocol hotfix is open; external scale and independent benchmarking remain separate.
 - Freeze the 0.8.0 first-party delivery and reconcile source-specific acceptance records.
 - Dependency manifest exists without an identified lockfile; reproducibility should be reviewed.
-- A detailed component inventory and licensing report are required for the agreed delivery scope.
-- Third-party licensing and obligations documentation remains incomplete.
-- A security assessment or an explicit statement of its absence is required before acceptance.
-- Release identity and provenance evidence remain incomplete.
-- An explicit delivery manifest and handover scope remain to be agreed.
 
 ## Qualification objectives
 
-- Agree a source-specific delivery edition and evaluate the documented functions against your intended use.
-- Close the listed technical, rights and handover conditions before recipient acceptance.
+- Bounded benchmark outcomes are not universal solver superiority or a new algorithm theorem. A current report/protocol hotfix is open; external scale and independent benchmarking remain separate.
 - Independent legal ownership/title opinion not performed by this internal audit.
 - Freedom-to-operate legal opinion not performed unless separately evidenced.
 - Independent penetration test not assumed unless separately evidenced.
@@ -69,28 +65,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 97,500 | 109,337 |
-| Negotiation reference - low | 78,000 | 87,469 |
-| Negotiation reference - high | 121,875 | 136,671 |
-| Recreation cost estimate | 675,500 | 757,506 |
-| Marketability cost scenario | 439,244 | 492,568 |
-| Monetisation cost scenario | 387,568 | 434,619 |
-| Risk-adjusted strategic reference | 217,792 | 244,232 |
-| Weighted economic reference | 410,465 | 460,295 |
+| Seller asking reference | 104,500 | 114,616 |
+| Negotiation reference - low | 83,600 | 91,692 |
+| Negotiation reference - high | 130,625 | 143,270 |
+| Recreation cost estimate | 699,000 | 766,663 |
+| Marketability cost scenario | 454,525 | 498,523 |
+| Monetisation cost scenario | 401,051 | 439,873 |
+| Risk-adjusted strategic reference | 225,369 | 247,185 |
+| Weighted economic reference | 424,744 | 465,859 |
 
-Earlier recreation anchor retained once; its prior coverage and uncertainty remain. Added only the individually described implementation work. 240 assumed hours at EUR 94/hour, 15% coordination allowance; EUR 25,500 adopted recreation increment and EUR 7,500 asking-reference increment. No premium for version labels, test counts, scientific claims, future work or unrelated assets.
+Published baseline retained once: recreation EUR 699,000, seller ask EUR 104,500. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-Source records 95 tests with 91 passing and four optional CUDA skips for the latest CPU scope; earlier GPU evidence is edition-specific. Analytics adds bootstrap and multiplicity-aware comparisons.
+Reviewed first-party work: QUBO and Ising encoding and structural analysis; Optimisation portfolio, counterexample discovery and orchestration; Sparse-dense interfaces, research protocols and reports. Written development: Documentation/protocol corrections only; no new functional capability premium. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
-Remaining limits: No universal solver superiority, complexity breakthrough, quantum advantage or current GPU qualification is inferred.
+Remaining limits: Bounded benchmark outcomes are not universal solver superiority or a new algorithm theorem. A current report/protocol hotfix is open; external scale and independent benchmarking remain separate.
 
-Price decision: Earlier recreation anchor retained once; its prior coverage and uncertainty remain. Added only the individually described implementation work. 240 assumed hours at EUR 94/hour, 15% coordination allowance; EUR 25,500 adopted recreation increment and EUR 7,500 asking-reference increment. No premium for version labels, test counts, scientific claims, future work or unrelated assets.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -98,6 +99,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/qubo-structural-analysis-and-optimization-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/qubo-structural-analysis-and-optimization-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

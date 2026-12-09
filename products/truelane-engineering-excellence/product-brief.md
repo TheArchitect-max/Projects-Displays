@@ -2,7 +2,7 @@
 
 TA-IP-036 | Reference name: Minerva
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -42,7 +42,7 @@ Engineering research graph with 300 specialist records across 30 domains, source
 - Technical scope: P — Engineering research graph with 300 specialist records across 30 domains, source-linked claims and staged research/promotion controls. The offered edition and material boundaries govern review.
 - Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Specifically agreed first-party 0.61.0 source, documentation and retained evidence: Engineering research graph with 300 specialist records across 30 domains, source-linked claims and staged research/promotion controls. Zero canon-promoted or verified specialists are established. Source citations and research records do not establish correctness, autonomous expertise or customer performance.
@@ -68,28 +68,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 85,000 | 95,319 |
-| Negotiation reference - low | 68,000 | 76,255 |
-| Negotiation reference - high | 106,250 | 119,149 |
-| Recreation cost estimate | 467,000 | 523,694 |
-| Marketability cost scenario | 502,142 | 563,102 |
-| Monetisation cost scenario | 543,763 | 609,776 |
-| Risk-adjusted strategic reference | 421,021 | 472,133 |
-| Weighted economic reference | 473,288 | 530,745 |
+| Seller asking reference | 85,000 | 93,228 |
+| Negotiation reference - low | 68,000 | 74,582 |
+| Negotiation reference - high | 106,250 | 116,535 |
+| Recreation cost estimate | 467,000 | 512,206 |
+| Marketability cost scenario | 502,142 | 550,749 |
+| Monetisation cost scenario | 543,763 | 596,399 |
+| Risk-adjusted strategic reference | 421,021 | 461,776 |
+| Weighted economic reference | 473,288 | 519,102 |
 
-Earlier recreation anchor retained once; its prior coverage and uncertainty remain. Added only the individually described implementation work. 160 assumed hours at EUR 94/hour, 15% coordination allowance; EUR 17,000 adopted recreation increment and EUR 5,000 asking-reference increment. No premium for version labels, test counts, scientific claims, future work or unrelated assets.
+Published baseline retained once: recreation EUR 467,000, seller ask EUR 85,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-Current main has successful repository-integrity CI. Source records 166 research-active and 134 seed specialists; 1,660 Stage-08 claims and 633 unique sources. Counts describe catalogue coverage, not verified engineering expertise.
+Reviewed first-party work: Implemented engineering learning and reference-browser software; Staged engineering modules and evidence-governed workflows; Corpus navigation, structured study interfaces and exports. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Zero canon-promoted or verified specialists are established. Source citations and research records do not establish correctness, autonomous expertise or customer performance.
 
-Price decision: Earlier recreation anchor retained once; its prior coverage and uncertainty remain. Added only the individually described implementation work. 160 assumed hours at EUR 94/hour, 15% coordination allowance; EUR 17,000 adopted recreation increment and EUR 5,000 asking-reference increment. No premium for version labels, test counts, scientific claims, future work or unrelated assets.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -97,6 +102,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/engineering-intelligence-mastery-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/engineering-intelligence-mastery-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

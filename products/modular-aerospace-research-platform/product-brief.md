@@ -2,13 +2,13 @@
 
 TA-IP-001 | Reference name: Stella
 
-Assessment date: 2026-11-10
+Assessment date: 2026-12-09
 
 ## Product overview
 
 A research workbench for organising aerial observations and retaining uncertain events for review.
 
-Identified edition: 0.1.0
+Identified edition: v0.6.11
 
 A research workbench for organising aerial observations and retaining uncertain events for review.
 
@@ -25,6 +25,8 @@ A research workbench for organising aerial observations and retaining uncertain 
 - Retain events requiring investigation
 - Document uncertainty
 - Cross-reference permitted external records
+- Written development: STELLA observation association, calibration, archive and CPU research implementation
+- Previously priced written development is now recorded as merged. Only the distinct evidence replay and qualification tooling added after the already priced candidate is proposed for additional reproduction cost.
 
 ## Output types
 
@@ -34,28 +36,28 @@ A research workbench for organising aerial observations and retaining uncertain 
 
 ## Material scope boundaries
 
-- Research observation software; calibrated field performance and combined sensor interpretation require separate qualification.
-- The 3 November EUR 61,000 ask and EUR 540,000 assumed recreation budget include unmerged STELLA development and cannot be presented as an asking price for the current main v0.1.0 software. The frozen 7 October source dossier quoted EUR 45,000 for its historical v0.1.0 scope; that too is not a new quote. First establish exact offered release/development scope, source acceptance and a new complete work budget.
+- Observation and evidence-review research software; calibrated field performance remains unqualified.
+- Source-reported bounded software acceptance; no field or physical qualification. Do not reprice the earlier development.
 
 ## Acquisition evidence profile
 
 - Technical scope: P — A research workbench for organising aerial observations and retaining uncertain events for review. The offered edition and material boundaries govern review.
 - Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T2 — Source, documentation, tests and licence evidence support bounded handover. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Current first-party main software only as independently defined from unmerged development. The 3 November EUR 61,000 ask and EUR 540,000 assumed recreation budget include unmerged STELLA development and cannot be presented as an asking price for the current main v0.1.0 software. The frozen 7 October source dossier quoted EUR 45,000 for its historical v0.1.0 scope; that too is not a new quote. First establish exact offered release/development scope, source acceptance and a new complete work budget.
+Offered first-party scope: Previously priced written development merged; additional evidence-replay tooling is separately budgeted. Source-reported bounded software acceptance; no field or physical qualification. Do not reprice the earlier development.
 
-Development: Open, unmerged development: STELLA v0.6.11 — complete joint association and reproducible CPU verification. Not a released product or an automatic expansion of priced scope.
+Development: No separate open candidate at the reviewed snapshot.
 
 ## Conditions before handover
 
-- Reconcile exact main/candidate SHA, evidenced first-party scope, and seller asking-price basis before any binding AS-IS transfer.
-- Agree and freeze the historical-main and separately reviewed v0.4.2 development delivery perimeter; the development candidate has not been merged.
 - Reconcile the identifier in development documentation with the authoritative portfolio identifier TA-IP-001 before freezing the delivery package.
 - Complete the agreed component inventory, obligations review and recipient acceptance of the bounded software package.
 - Keep physical calibration, independently qualified annotations, field performance and the blocked v1.0/Horizon programme outside the demonstrated scope.
+- Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions.
+- Freeze the agreed merged edition and review remaining field qualification separately.
 
 ## Qualification objectives
 
@@ -68,28 +70,35 @@ Development: Open, unmerged development: STELLA v0.6.11 — complete joint assoc
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 61,000 | 68,405 |
-| Negotiation reference - low | 47,500 | 53,267 |
-| Negotiation reference - high | 74,500 | 83,544 |
-| Recreation cost estimate | 540,000 | 605,556 |
-| Marketability cost scenario | 351,135 | 393,763 |
-| Monetisation cost scenario | 309,825 | 347,438 |
-| Risk-adjusted strategic reference | 174,104 | 195,240 |
-| Weighted economic reference | 328,128 | 367,963 |
+| Seller asking reference | 76,500 | 83,905 |
+| Negotiation reference - low | 61,200 | 67,124 |
+| Negotiation reference - high | 95,625 | 104,882 |
+| Recreation cost estimate | 256,000 | 280,781 |
+| Marketability cost scenario | 166,464 | 182,578 |
+| Monetisation cost scenario | 146,880 | 161,098 |
+| Risk-adjusted strategic reference | 82,538 | 90,528 |
+| Weighted economic reference | 155,557 | 170,615 |
 
-The recreation anchor combines an identified base with separately scoped implementation work. The base remains a seller assumption; the scoped component has a role/work-package reproduction budget. Each component is counted once.
+Preserved seller baseline EUR 76,000 and recreation EUR 253,500. Distinct new work adds EUR 2,500 recreation and EUR 500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Preserved seller baseline EUR 76,000 and recreation EUR 253,500. Distinct new work adds EUR 2,500 recreation and EUR 500 asking reference under the existing incremental rule. Historical budget confidence retained.
+
+- STELLA observation association, calibration, archive and CPU research implementation — 1900 assumed hours; WRITTEN_CANDIDATE_DELTA
+- Evidence replay and manifest/contract qualification — 24 assumed hours; NEW_MAIN_DELTA_20261209
 
 ## Individual source review
 
-Main README, acquisition dossier and main Git tree inspected; compared with the frozen original source, current main adds metadata and documentation rather than the unmerged STELLA candidate. Candidate tests are source-reported only.
+Reviewed first-party work: Observation records, geometry and local research pipeline; Packet serialization, provenance and simplified consensus prototype; Observation review, archive interfaces and export. Written development: STELLA observation association, calibration, archive and CPU research implementation. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed. Additional work: Previously priced written development is now recorded as merged. Only the distinct evidence replay and qualification tooling added after the already priced candidate is proposed for additional reproduction cost.
 
-Remaining limits: The source PR reports nine unresolved NGS velocity disagreements; independent field-calibration, source-head Colab qualification, physical UAP conclusions, legal title and buyer transfer remain unresolved.
+Remaining limits: Source-reported bounded software acceptance; no field or physical qualification. Do not reprice the earlier development.
 
-Price decision: The 3 November EUR 61,000 ask and EUR 540,000 assumed recreation budget include unmerged STELLA development and cannot be presented as an asking price for the current main v0.1.0 software. The frozen 7 October source dossier quoted EUR 45,000 for its historical v0.1.0 scope; that too is not a new quote. First establish exact offered release/development scope, source acceptance and a new complete work budget.
+Price decision: Preserved seller baseline EUR 76,000 and recreation EUR 253,500. Distinct new work adds EUR 2,500 recreation and EUR 500 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -97,6 +106,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/modular-aerospace-research-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/modular-aerospace-research-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

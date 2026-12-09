@@ -2,7 +2,7 @@
 
 TA-IP-082 | Reference name: Ingrid
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -41,7 +41,7 @@ The 0.11.0 reference worker agent uses outbound-only operation over loopback TLS
 - Technical scope: P — A distributed-compute product foundation for buyer-operated services. The offered edition and material boundaries govern review.
 - Evidence and validation: E2 — Tests plus validation/qualification evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Existing first-party 0.11.0 source (default-branch snapshot), including the described implemented increment. Production remote-provider operation, public networking, fleet installation, hostile-code containment, accelerator execution and multi-controller operation remain excluded.
@@ -65,28 +65,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 229,000 | 256,801 |
-| Negotiation reference - low | 182,000 | 204,095 |
-| Negotiation reference - high | 286,500 | 321,281 |
-| Recreation cost estimate | 1,250,000 | 1,401,750 |
-| Marketability cost scenario | 1,753,125 | 1,965,954 |
-| Monetisation cost scenario | 2,156,250 | 2,418,019 |
-| Risk-adjusted strategic reference | 2,346,996 | 2,631,921 |
-| Weighted economic reference | 1,915,824 | 2,148,405 |
+| Seller asking reference | 229,000 | 251,167 |
+| Negotiation reference - low | 182,000 | 199,618 |
+| Negotiation reference - high | 286,500 | 314,233 |
+| Recreation cost estimate | 1,250,000 | 1,371,000 |
+| Marketability cost scenario | 1,753,125 | 1,922,828 |
+| Monetisation cost scenario | 2,156,250 | 2,364,975 |
+| Risk-adjusted strategic reference | 2,346,996 | 2,574,185 |
+| Weighted economic reference | 1,915,824 | 2,101,276 |
 
-The recreation anchor combines an identified base with separately scoped implementation work. The base remains a seller assumption; the scoped component has a role/work-package reproduction budget. Each component is counted once.
+Published baseline retained once: recreation EUR 1,250,000, seller ask EUR 229,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-Retained v0.11 report describes 212/212 isolated reconstructed-source tests on Linux Python 3.13.5, not a fresh Git checkout. Outbound worker command admission and fencing are bounded.
+Reviewed first-party work: Federated workers, tenants and workload lifecycle; Leases, admission, durable results and execution controls; Mutual-TLS interfaces, logs and operator evidence. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: No non-loopback hosting, internet-grade certificate rotation, GPU remote workload pooling, hostile-code sandbox or production network/cloud qualification.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -94,6 +99,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/distributed-compute-fabric/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/distributed-compute-fabric/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

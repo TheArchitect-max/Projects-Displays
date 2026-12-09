@@ -2,15 +2,15 @@
 
 TA-IP-064 | Reference name: Athena
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
-A bounded reasoning research platform for repeatable experiments and evidence-led comparison.
+Extends bounded reasoning experiments with dependency-gated belief revision, evidence/claim graphs, revision controls and repository-wide research validation hardening.
 
-Identified edition: 1.52.0
+Identified edition: 1.57.0 research lineage
 
-Experimental research software; scientific conclusions require separate evidence.
+Extends bounded reasoning experiments with dependency-gated belief revision, evidence/claim graphs, revision controls and repository-wide research validation hardening.
 
 ## Potential acquirers
 
@@ -20,11 +20,12 @@ Experimental research software; scientific conclusions require separate evidence
 
 ## Documented functions
 
-- Run reasoning experiments
-- Study planning and uncertainty
-- Compare research extensions
 - Track claim-promotion conditions
 - Retain reproducible evidence
+- Dependency-aware belief and claim-graph research
+- Revision propagation and evidence-ledger integration
+- Research-lineage integrity and adversarial regression
+- Written development: Cross-domain retrospective evaluation and source-qualified model adapter
 
 ## Output types
 
@@ -34,31 +35,29 @@ Experimental research software; scientific conclusions require separate evidence
 
 ## Material scope boundaries
 
-- Bounded reasoning research software. Broad general-intelligence claims are outside the offered scope.
+- Finite synthetic research tasks do not demonstrate open-world reasoning, general intelligence or broad customer performance. The next cross-domain retrospective evaluation is still an open candidate.
 
 ## Acquisition evidence profile
 
-- Technical scope: R — A bounded reasoning research platform for repeatable experiments and evidence-led comparison. The offered edition and material boundaries govern review.
+- Technical scope: R — Extends bounded reasoning experiments with dependency-gated belief revision, evidence/claim graphs, revision controls and repository-wide research validation hardening. Finite synthetic research tasks do not demonstrate open-world reasoning, general intelligence or broad customer performance. The next cross-domain retrospective evaluation is still an open candidate.
 - Evidence and validation: E4 — E3 plus repository-retained independent/external validation evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.
+Offered first-party scope: The agreed first-party main work and separately identified written development delta, with their distinct source manifests and acceptance status. Future completion, operations and third-party entitlements require separate terms.
 
-Development: No separate open candidate at the reviewed snapshot.
+Development: Cross-domain retrospective evaluation and source-qualified model adapter. Written first-party work; release acceptance remains unresolved.
 
 ## Conditions before handover
 
+- Freeze the agreed main and written-development sources, first-party rights, pending acceptance and delivery manifest before transfer.
 - Dependency manifest exists without an identified lockfile; reproducibility should be reviewed.
 - A detailed component inventory and licensing report are required for the agreed delivery scope.
-- A security assessment or an explicit statement of its absence is required before acceptance.
-- An explicit delivery manifest and handover scope remain to be agreed.
 
 ## Qualification objectives
 
-- Agree a source-specific delivery edition and evaluate the documented functions against your intended use.
-- Close the listed technical, rights and handover conditions before recipient acceptance.
+- Finite synthetic research tasks do not demonstrate open-world reasoning, general intelligence or broad customer performance. The next cross-domain retrospective evaluation is still an open candidate.
 - Independent legal ownership/title opinion not performed by this internal audit.
 - Freedom-to-operate legal opinion not performed unless separately evidenced.
 - Independent penetration test not assumed unless separately evidenced.
@@ -67,28 +66,34 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 80,000 | 89,712 |
-| Negotiation reference - low | 65,000 | 72,891 |
-| Negotiation reference - high | 100,000 | 112,140 |
-| Recreation cost estimate | 1,300,000 | 1,457,820 |
-| Marketability cost scenario | 1,068,925 | 1,198,692 |
-| Monetisation cost scenario | 745,875 | 836,424 |
-| Risk-adjusted strategic reference | 643,455 | 721,570 |
-| Weighted economic reference | 913,169 | 1,024,028 |
+| Seller asking reference | 95,500 | 104,744 |
+| Negotiation reference - low | 76,400 | 83,796 |
+| Negotiation reference - high | 119,375 | 130,931 |
+| Recreation cost estimate | 1,353,500 | 1,484,519 |
+| Marketability cost scenario | 1,112,915 | 1,220,645 |
+| Monetisation cost scenario | 776,571 | 851,743 |
+| Risk-adjusted strategic reference | 669,936 | 734,786 |
+| Weighted economic reference | 950,750 | 1,042,783 |
 
-The retained recreation anchor has no explicit per-role work-package budget in the current methodology register. It remains a low-confidence seller estimate requiring reconstruction before reliance.
+Published baseline retained once: recreation EUR 1,325,500, seller ask EUR 87,500. Additional identified work adds recreation EUR 28,000 and ask EUR 8,000. Written development is separately included with acceptance unresolved. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
+- Cross-domain retrospective evaluation and source-qualified model adapter — 260 assumed hours; WRITTEN_CANDIDATE_DELTA
 
 ## Individual source review
 
-Source reports 25/25 local targeted tests for v1.52 with deterministic finite candidate arbitration and controlled experiment selection.
+Reviewed first-party work: Current adaptive-reasoning models and bounded inference; Evidence groups, scheduling, revision and retrospection; Model adapters, experiment tooling and research review. Written development: Cross-domain retrospective evaluation and source-qualified model adapter. Existing written work only; acceptance and future completion remain separate. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
-Remaining limits: No general intelligence, language-model superiority, open-world self-improvement, independent human-level reasoning or scientific truth claim.
+Remaining limits: Finite synthetic research tasks do not demonstrate open-world reasoning, general intelligence or broad customer performance. The next cross-domain retrospective evaluation is still an open candidate.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -96,6 +101,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/adaptive-general-reasoning-research-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/adaptive-general-reasoning-research-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

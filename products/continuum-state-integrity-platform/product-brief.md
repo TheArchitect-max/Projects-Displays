@@ -2,7 +2,7 @@
 
 TA-IP-004 | Reference name: Elena
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -42,7 +42,7 @@ Typed provenance and deterministic replay, bounded checkpoint ingestion and reco
 - Technical scope: V — Typed provenance and deterministic replay, bounded checkpoint ingestion and recovery. The offered edition and material boundaries govern review.
 - Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Specifically agreed first-party 2.5.1 source, documentation and retained evidence: Typed provenance and deterministic replay, bounded checkpoint ingestion and recovery. Intended-use recovery, security, rights and recipient acceptance remain separate.
@@ -66,28 +66,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 176,500 | 197,927 |
-| Negotiation reference - low | 141,200 | 158,342 |
-| Negotiation reference - high | 220,625 | 247,409 |
-| Recreation cost estimate | 806,500 | 904,409 |
-| Marketability cost scenario | 762,143 | 854,667 |
-| Monetisation cost scenario | 616,973 | 691,874 |
-| Risk-adjusted strategic reference | 454,734 | 509,939 |
-| Weighted economic reference | 636,605 | 713,889 |
+| Seller asking reference | 176,500 | 193,585 |
+| Negotiation reference - low | 141,200 | 154,868 |
+| Negotiation reference - high | 220,625 | 241,982 |
+| Recreation cost estimate | 806,500 | 884,569 |
+| Marketability cost scenario | 762,143 | 835,918 |
+| Monetisation cost scenario | 616,973 | 676,696 |
+| Risk-adjusted strategic reference | 454,734 | 498,752 |
+| Weighted economic reference | 636,605 | 698,228 |
 
-Earlier recreation anchor retained once; its prior coverage and uncertainty remain. Added only the individually described implementation work. 64 assumed hours at EUR 94/hour, 15% coordination allowance; EUR 6,500 adopted recreation increment and EUR 1,500 asking-reference increment. No premium for version labels, test counts, scientific claims, future work or unrelated assets.
+Published baseline retained once: recreation EUR 806,500, seller ask EUR 176,500. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-Source reports 86 regression tests for the committed recovery/provenance edition.
+Reviewed first-party work: Coherence, checkpoints and state migration engine; Crash recovery, replay and manifest anchoring; Boundary adapters, GPU contracts and command interfaces. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Intended-use recovery, security, rights and recipient acceptance remain separate.
 
-Price decision: Earlier recreation anchor retained once; its prior coverage and uncertainty remain. Added only the individually described implementation work. 64 assumed hours at EUR 94/hour, 15% coordination allowance; EUR 6,500 adopted recreation increment and EUR 1,500 asking-reference increment. No premium for version labels, test counts, scientific claims, future work or unrelated assets.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -95,6 +100,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/continuum-state-integrity-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/continuum-state-integrity-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

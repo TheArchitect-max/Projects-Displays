@@ -2,7 +2,7 @@
 
 TA-IP-114 | Reference name: Caroline
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -43,7 +43,7 @@ Computational cosmology software for bounded catalogue integrity, full-row FITS 
 - Technical scope: R — Computational cosmology software for bounded catalogue integrity, full-row FITS checks, fiducial sky geometry and weighted isotropic or anisotropic correlation references. The offered edition and material boundaries govern review.
 - Evidence and validation: E2 — Tests plus validation/qualification evidence identified. Source-specific diligence and recipient acceptance remain separate.
 - Rights and component obligations: R1 — Repository licence file identified. Source-specific diligence and recipient acceptance remain separate.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Source-specific diligence and recipient acceptance remain separate.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T2 — Source, documentation, tests and licence evidence support bounded handover. Source-specific diligence and recipient acceptance remain separate.
 
 Offered first-party scope: Specifically agreed first-party implementation and documentation. Previously priced correlation, covariance and sampled-FITS foundations are retained once. Only the added full-row scanner, fiducial geometry, selected sky pipeline and anisotropic reference software are included. Survey-data rights, accepted observations, physical discoveries, full-survey deployment and future research are excluded.
@@ -65,28 +65,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 27,000 | 30,278 |
-| Negotiation reference - low | 22,000 | 24,671 |
-| Negotiation reference - high | 34,000 | 38,128 |
-| Recreation cost estimate | 90,500 | 101,487 |
-| Marketability cost scenario | 35,001 | 39,250 |
-| Monetisation cost scenario | 23,078 | 25,880 |
-| Risk-adjusted strategic reference | 7,152 | 8,020 |
-| Weighted economic reference | 36,744 | 41,205 |
+| Seller asking reference | 27,000 | 29,614 |
+| Negotiation reference - low | 22,000 | 24,130 |
+| Negotiation reference - high | 34,000 | 37,291 |
+| Recreation cost estimate | 90,500 | 99,260 |
+| Marketability cost scenario | 35,001 | 38,389 |
+| Monetisation cost scenario | 23,078 | 25,312 |
+| Risk-adjusted strategic reference | 7,152 | 7,844 |
+| Weighted economic reference | 36,744 | 40,301 |
 
-The retained priced scope and successive non-overlapping budgets reconcile below. Equivalent effort and historical anchors are seller assumptions, not actual expenditure, independent quotations or market value. Previously priced correlation, covariance and sampled-FITS foundations are retained once. Only the added full-row scanner, fiducial geometry, selected sky pipeline and anisotropic reference software are included. Survey-data rights, accepted observations, physical discoveries, full-survey deployment and future research are excluded.
+Published baseline retained once: recreation EUR 90,500, seller ask EUR 27,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. All recreation amounts have an explicit scoped budget; effort remains an assumption.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-S10 local component document: GCC native build, 1/1 CTest, 80/80 independent synthetic oracle comparisons; earlier S9 source reports integrated CPU acceptance.
+Reviewed first-party work: Cosmological simulation and separation-statistics models; C++ analysis, covariance calculations and numerical contracts; Offline jobs, data admission and research interfaces. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: S10 full checkout/integration NOT_RUN; no accepted full real DESI source/likelihood analysis or empirical cosmological discovery.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -94,6 +99,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/cosmological-structure-and-expansion-research-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/cosmological-structure-and-expansion-research-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

@@ -2,7 +2,7 @@
 
 TA-IP-009 | Reference name: Justine
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -44,7 +44,7 @@ A custody-assurance candidate with deterministic reference processing, multi-org
 - Technical scope: P — A custody-assurance candidate with deterministic reference processing, multi-organisation pilot simulation, executable recovery scenarios and reproducible evidence packaging. The offered edition and material boundaries govern review.
 - Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T2 — Source, documentation, tests and licence evidence support bounded handover. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Seller-owned first-party rights plus specifically agreed transferable software/delivery artifacts; website displays and third-party ownership rights excluded from standalone software asset value.
@@ -70,28 +70,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 140,000 | 156,996 |
-| Negotiation reference - low | 110,000 | 123,354 |
-| Negotiation reference - high | 175,000 | 196,245 |
-| Recreation cost estimate | 750,000 | 841,050 |
-| Marketability cost scenario | 769,781 | 863,232 |
-| Monetisation cost scenario | 835,313 | 936,720 |
-| Risk-adjusted strategic reference | 645,424 | 723,778 |
-| Weighted economic reference | 734,417 | 823,575 |
+| Seller asking reference | 140,000 | 153,552 |
+| Negotiation reference - low | 110,000 | 120,648 |
+| Negotiation reference - high | 175,000 | 191,940 |
+| Recreation cost estimate | 750,000 | 822,600 |
+| Marketability cost scenario | 769,781 | 844,296 |
+| Monetisation cost scenario | 835,313 | 916,171 |
+| Risk-adjusted strategic reference | 645,424 | 707,901 |
+| Weighted economic reference | 734,417 | 805,509 |
 
-The retained recreation anchor has no explicit per-role work-package budget in the current methodology register. It remains a low-confidence seller estimate requiring reconstruction before reliance. Current candidate 0.6.0 adds synthetic pilot and recovery software; the retained anchor and asking reference are unchanged. No price premium is assigned to modeled RTO/RPO or unapproved deployment capabilities.
+Published baseline retained once: recreation EUR 750,000, seller ask EUR 140,000. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-Repository implements deterministic transfer/custody checks and evidence pack generation; GATE-REF-001 internally passed per open-gates register.
+Reviewed first-party work: Custody reference processor and evidence-package lifecycle; Recovery, failure injection and integrity controls; Package ingestion, pilot interfaces and evidence export. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: Governance, independent review, security, legal/privacy, operations and real measured recovery approvals remain OPEN.
 
-Price decision: CIAP main 0.6.0 has bounded synthetic recovery evidence: 8/8 exercises and 34/34 recovery-specific checks, not a complete independent current-tree five-validator PASS. Pilot, real failover/RTO/RPO, governance, security and legal approvals remain open. EUR 140,000 dated seller ask and EUR 750,000 legacy reproduction estimate have no complete work-package budget.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -99,6 +104,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/custody-integrity-assurance-platform/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/custody-integrity-assurance-platform/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

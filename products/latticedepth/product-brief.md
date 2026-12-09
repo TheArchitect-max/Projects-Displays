@@ -2,7 +2,7 @@
 
 TA-IP-043 | Reference name: Gaia
 
-Assessment date: 2026-11-10
+Assessment date: 2026-11-19
 
 ## Product overview
 
@@ -41,7 +41,7 @@ Subsurface-materials research software for evidence qualification, trust continu
 - Technical scope: V — A research platform for assessing materials evidence and preparing reviewable qualification and transfer records. The offered edition and material boundaries govern review.
 - Evidence and validation: E4 — E3 plus repository-retained independent/external validation evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
 - Rights and component obligations: R3 — R2 plus SBOM/lockfile and provenance/rights-supporting evidence identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
 Offered first-party scope: Specifically agreed first-party 0.0.23 implementation, documentation and retained developer evidence, subject to delivery-specific verification.
@@ -66,28 +66,33 @@ Development: No separate open candidate at the reviewed snapshot.
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 256,500 | 287,639 |
-| Negotiation reference - low | 206,000 | 231,008 |
-| Negotiation reference - high | 322,000 | 361,091 |
-| Recreation cost estimate | 855,000 | 958,797 |
-| Marketability cost scenario | 835,762 | 937,224 |
-| Monetisation cost scenario | 1,327,388 | 1,488,533 |
-| Risk-adjusted strategic reference | 843,231 | 945,599 |
-| Weighted economic reference | 941,511 | 1,055,810 |
+| Seller asking reference | 256,500 | 281,329 |
+| Negotiation reference - low | 206,000 | 225,941 |
+| Negotiation reference - high | 322,000 | 353,170 |
+| Recreation cost estimate | 855,000 | 937,764 |
+| Marketability cost scenario | 835,762 | 916,664 |
+| Monetisation cost scenario | 1,327,388 | 1,455,879 |
+| Risk-adjusted strategic reference | 843,231 | 924,856 |
+| Weighted economic reference | 941,511 | 1,032,649 |
 
-The recreation estimate comprises the retained expressly priced scope and the separately disclosed non-overlapping implementation budgets. Historical anchors and each successive scoped increment reconcile in the calculation below. Equivalent effort is a seller estimate; market value, actual expenditure and independent quotations are not established. Reuses the previously priced materials-evidence platform. Physical experiments, hardware authority and scientific qualification are excluded.
+Published baseline retained once: recreation EUR 855,000, seller ask EUR 256,500. No monetary addition at this snapshot. Historical budget confidence remains unchanged; these are seller cost assumptions and asking choices.
 
-Coverage describes stated seller estimates only. The retained earlier anchor lacks a complete work breakdown; added scope does not validate it.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Previously published asking and recreation references retained. No separately priced new work established in this review.
+
 
 ## Individual source review
 
-Source describes trust-root transition and governance checks; full source Colab rerun and scientific G1–G9 gates remain open.
+Reviewed first-party work: Subsurface response models and material-analysis simulation; Calibration, benchmark and measurement qualification; Data transport, trust and multi-party evidence workflows. Source-native validation records remain reported evidence; no fresh product execution or independent scientific acceptance is claimed.
 
 Remaining limits: No beam control, exposure recipe, facility authorization, scientific experiment acceptance or legal IP title clearance.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Previously published asking and recreation references retained. No separately priced new work established in this review.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -95,6 +100,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/latticedepth/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/latticedepth/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.

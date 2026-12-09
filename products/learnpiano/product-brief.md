@@ -2,15 +2,15 @@
 
 TA-IP-094 | Reference name: Elise
 
-Assessment date: 2026-11-10
+Assessment date: 2026-12-09
 
 ## Product overview
 
-A distinct piano learning, performance and production application asset.
+Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. Loss-aware private library backup and conservative recovery; Context-bound saved-progress comparison and adaptive practice curriculum; V17 metadata/source qualification and separately scoped acoustic research.
 
-Identified edition: v13 established product
+Identified edition: Separate written V17 development candidate
 
-The established v13 product is the active product baseline. The v16 development work includes corpus staging and an evidence-aware model-selection candidate. A 32/8 campaign recorded a model-selection failure. Candidate validation, a qualified campaign and confirmation/promotion gates remain prerequisites for a v16 product claim.
+Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.
 
 ## Potential acquirers
 
@@ -20,11 +20,15 @@ The established v13 product is the active product baseline. The v16 development 
 
 ## Documented functions
 
-- Import lawful private music
-- Follow visual piano guidance
-- Use adaptive practice loops
 - Review timing and note feedback
 - Back up private practice projects
+- Browser practice evidence and bounded coaching integration
+- Synthetic V17 reference/parity and readiness tooling
+- Source-hold enforcement and release-boundary regression
+- Loss-aware private library backup and conservative recovery
+- Context-bound saved-progress comparison and adaptive practice curriculum
+- V17 metadata/source qualification and separately scoped acoustic research
+- Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Main has not advanced.
 
 ## Output types
 
@@ -34,31 +38,33 @@ The established v13 product is the active product baseline. The v16 development 
 
 ## Material scope boundaries
 
-- Piano learning and production software. The delivery edition, supported devices and acceptance conditions are agreed before transfer.
+- V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.
+- First-party rights, exact delivery and recipient acceptance require project-specific agreement.
+- Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope.
 
 ## Acquisition evidence profile
 
-- Technical scope: V — A distinct piano learning, performance and production application asset. The offered edition and material boundaries govern review.
-- Evidence and validation: E3 — Tests, validation and provenance/release evidence identified. Detailed source-specific records are reviewed under agreed confidentiality; independent intended-use acceptance remains separate.
+- Technical scope: V — Proprietary piano-learning software with V13 transcription, strengthened private-library recovery, saved-progress practice and a separate V17 research line. V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.
+- Evidence and validation: E3 — Source-reported R21/R22 targeted validation and S1I original format qualification; V17 S1J R66 reports 33/33 targeted local checks, with integrated waveform execution pending. No fresh source execution in this website review.
 - Rights and component obligations: R2 — R1 plus dependency/third-party disclosure basis identified. Review the agreed first-party rights, third-party obligations and delivery perimeter.
-- Commercial basis: C2 — Seller ask and reproducible economic reference established. Market value is not established.
+- Commercial basis: C2 — Dated seller reference with disclosed baseline and additional-work arithmetic. No attributable income or observed IP transaction establishes market value.
 - Delivery and handover: T3 — T2 plus validation, build/release and dependency-disclosure evidence. The listed conditions and written delivery agreement govern acceptance.
 
-Offered first-party scope: Present first-party piano practice, performance and local production software, its proprietary transcription work, retained research and validation, and documentation. User music, external scores, recordings, datasets, plugins and future model qualification are excluded.
+Offered first-party scope: Previously offered first-party baseline plus distinct additional work: Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Main has not advanced. Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope.
 
-Development: Open, unmerged development: v16 evidence-aware recovery model selection. Not a released product or an automatic expansion of priced scope.
+Development: Separately scoped written development, acceptance unresolved.
 
 ## Conditions before handover
 
-- Dependency manifest exists without an identified lockfile; reproducibility should be reviewed.
-- A detailed component inventory and licensing report are required for the agreed delivery scope.
-- A security assessment or an explicit statement of its absence is required before acceptance.
-- An explicit delivery manifest and handover scope remain to be agreed.
-- Validate the draft training checkpoint/resume implementation and required v16 promotion gates before product acceptance.
+- Agree exact first-party source edition, any separately included candidate, rights, component obligations and delivery manifest.
+- Verify intended-use technical and recipient acceptance; V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.
+- Review component obligations, transferable rights and independent security requirements.
+- Confirm the precise newly identified first-party delivery scope and outstanding acceptance conditions.
 
 ## Qualification objectives
 
-- Validate the exact the development candidate candidate, rerun development and calibration, and satisfy the confirmation/promotion gates before changing the active product.
+- V16 confirmation remains terminal FAIL; V13 is active. V17 source/training/confirmation and commercial multi-user SaaS acceptance remain HOLD. No real-world accuracy improvement, independent learning benefit or crash-atomic browser recovery claimed.
+- Agree an edition-specific evidence and recipient acceptance review.
 - Independent legal ownership/title opinion not performed by this internal audit.
 - Freedom-to-operate legal opinion not performed unless separately evidenced.
 - Independent penetration test not assumed unless separately evidenced.
@@ -67,28 +73,37 @@ Development: Open, unmerged development: v16 evidence-aware recovery model selec
 
 | Reference | EUR | Indicative USD |
 |---|---:|---:|
-| Seller asking reference | 180,000 | 201,852 |
-| Negotiation reference - low | 145,000 | 162,603 |
-| Negotiation reference - high | 225,000 | 252,315 |
-| Recreation cost estimate | 800,000 | 897,120 |
-| Marketability cost scenario | 920,000 | 1,031,688 |
-| Monetisation cost scenario | 1,188,000 | 1,332,223 |
-| Risk-adjusted strategic reference | 928,221 | 1,040,907 |
-| Weighted economic reference | 946,477 | 1,061,379 |
+| Seller asking reference | 249,000 | 273,103 |
+| Negotiation reference - low | 199,200 | 218,483 |
+| Negotiation reference - high | 311,250 | 341,379 |
+| Recreation cost estimate | 1,033,000 | 1,132,994 |
+| Marketability cost scenario | 1,187,950 | 1,302,944 |
+| Monetisation cost scenario | 1,534,005 | 1,682,497 |
+| Risk-adjusted strategic reference | 1,198,566 | 1,314,587 |
+| Weighted economic reference | 1,222,139 | 1,340,442 |
 
-Disclosed base/increment assumptions reconcile to the retained recreation anchor. Effort remains an analyst estimate for its original scope.
+Preserved seller baseline EUR 244,000 and recreation EUR 1,016,000. Distinct new work adds EUR 17,000 recreation and EUR 5,000 asking reference under the existing incremental rule. Historical budget confidence retained.
 
-Coverage describes stated seller estimates only. All recreation amounts have an explicit scoped budget; effort remains an assumption.
+Budget coverage concerns the declared recreation estimate. Historical base uncertainty is retained; additional effort is assumed, not logged time, expenditure, an independent quotation or candidate acceptance.
 
-EUR 1 = USD 1.1214; ECB 2026-11-10. EUR is authoritative; market value is not established.
+EUR 1 = USD 1.0968; ECB 2026-11-18. EUR is authoritative; market value is not established.
+
+### Baseline and additional-work reconciliation
+
+Preserved seller baseline EUR 244,000 and recreation EUR 1,016,000. Distinct new work adds EUR 17,000 recreation and EUR 5,000 asking reference under the existing incremental rule. Historical budget confidence retained.
+
+- V17 temporal-alignment integrity and synthetic drift diagnostics — 240 assumed hours; WRITTEN_CANDIDATE_DELTA
+- Private library identity, backup and compensating recovery; Comparable saved practice attempts, curriculum and history integration; Bounded member broker, original-source normalization and qualification — 392 assumed hours; NEW_MAIN_DELTA_20261129
+- Distinct S1J source screening and rights-intake research tooling; Empirical timing and alignment diagnostics; Spectral feature and allocation research implementations; Independent-source qualification controls; Transfer and causal-streaming diagnostics; Instrument and acoustic representation studies; Generated event-learning and bounded correction experiments; Reproducible research adapters and qualification fixtures — 1220 assumed hours; WRITTEN_CANDIDATE_DELTA_20261129
+- Library and practice refinements; Inactive integration and replay interfaces; Additional diagnostic tooling; Compatibility and regression qualification — 160 assumed hours; WRITTEN_CANDIDATE_DELTA_20261209
 
 ## Individual source review
 
-README documents frozen v13 internal 192-song/128-song synthetic holdout and browser integration; PR #32 records degenerate early recovery checkpoint selection and Wilson-bound repair pending exact-head acceptance.
+Source-reported R21/R22 targeted validation and S1I original format qualification; V17 S1J R66 reports 33/33 targeted local checks, with integrated waveform execution pending. Additional work: Additional private library recovery, inactive research integration, offline audio diagnostics and compatibility research beyond the previously priced candidate. Main has not advanced.
 
-Remaining limits: No independent real-recording SOTA, live hardware/vocal performance, pedagogical superiority or acceptance of v16 recovery. PR #32 unmerged and not promoted.
+Remaining limits: Written candidate only; validation and release acceptance remain unresolved. No new active transcription model or certified pitch/alignment accuracy. Proposed price addition is conditional on the expressly agreed candidate scope.
 
-Price decision: No additional non-overlapping implemented scope was established for a new budget in this review. Existing low-confidence reference and project-specific qualification conditions retained.
+Price decision: Preserved seller baseline EUR 244,000 and recreation EUR 1,016,000. Distinct new work adds EUR 17,000 recreation and EUR 5,000 asking reference under the existing incremental rule. Historical budget confidence retained.
 
 Documentary review only; private product tests were not re-executed in this website update.
 
@@ -96,6 +111,6 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 
 [Full dossier](https://thearchitect-max.github.io/MyProjects/projects/learnpiano/) · [Project display](https://thearchitect-max.github.io/MyProjects/displays/products/learnpiano/)
 
-- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): Method selection and the cost-versus-value boundary; no asset amount or discount is supplied by WIPO.
+- [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
