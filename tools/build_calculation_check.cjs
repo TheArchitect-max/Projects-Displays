@@ -13,9 +13,9 @@ const output = path.join(root, 'assets/calculation-validation.json');
 if (process.argv.slice(2).some(x => x !== '--write')) throw Error('Only --write is accepted');
 const report = math.verifyCatalogue(JSON.parse(fs.readFileSync(pricePath, 'utf8')));
 assert.equal(report.status, 'PASS', 'Calculation verifier rejected the catalogue');
-assert.equal(report.summary.projects, 123);
-assert.equal(report.summary.modelOutputs, 492);
-assert.equal(report.summary.usdConversions, 984);
+assert.equal(report.summary.projects, 141);
+assert.equal(report.summary.modelOutputs, 564);
+assert.equal(report.summary.usdConversions, 1128);
 report.publicFiles = {
   pricingCatalogue: {path: 'assets/pricing-catalogue.json',
     sha256: crypto.createHash('sha256').update(fs.readFileSync(pricePath)).digest('hex')},

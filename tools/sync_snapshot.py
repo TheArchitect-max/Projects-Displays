@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pinned public hub -> Projects-Displays mirror. Never writes to MyProjects.
 
-Default mode is read-only; --write explicitly copies the whole 123-asset
+Default mode is read-only; --write explicitly copies the whole 141-asset
 canonical publication. Partial regeneration is forbidden.
 """
 from pathlib import Path
@@ -12,11 +12,11 @@ import shutil
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-HUB_SHA = "32af5dbb4bb7c9c261bd1d7e022341aaaa7bc916"
+HUB_SHA = "cd0b5109e835c6e9473906e4c0a8fdce57a4db39"
 ROOT_FILES = (
     "index.html", "acquisition.html", "methodology.html", "sources.html",
     "404.html", "robots.txt", "sitemap.xml", "catalogue.csv",
-    "identity-register.csv", "project-map.json", "PRESENTATION_NOTICE.txt",
+    "identity-register.csv", "project-map.json", "price-reconciliation.csv", "PRESENTATION_NOTICE.txt",
     ".nojekyll"
 )
 
@@ -46,19 +46,19 @@ def sync(hub, write=False):
             "Canonical catalogue mismatch")
     projects = data["projects"]
     require([a["ref"] for a in projects] ==
-            ["TA-IP-%03d" % n for n in range(1, 124)], "123 project IDs required")
-    require(len({a["slug"] for a in projects}) == 123, "Duplicate project slugs")
-    require(len({a["referenceName"].casefold() for a in projects}) == 123,
+            ["TA-IP-%03d" % n for n in range(1, 143) if n != 128], "141 project IDs required")
+    require(len({a["slug"] for a in projects}) == 141, "Duplicate project slugs")
+    require(len({a["referenceName"].casefold() for a in projects}) == 141,
             "Duplicate identity aliases")
-    require(sum(int(a["askingReferenceEUR"]) for a in projects) == 25153000,
+    require(sum(int(a["askingReferenceEUR"]) for a in projects) == 26202500,
             "Unexpected dated seller reference total")
     price = json.loads((source / "assets/pricing-catalogue.json").read_text())
-    require(len(price["projects"]) == 123 and
-            price["portfolio"]["sellerAskEUR"] == 25153000,
-            "123-asset pricing contract missing")
+    require(len(price["projects"]) == 141 and
+            price["portfolio"]["sellerAskEUR"] == 26202500,
+            "141-asset pricing contract missing")
     mapping = json.loads((source / "project-map.json").read_text())
-    require(mapping["projectCount"] == len(mapping["projects"]) == 123,
-            "123-asset map contract missing")
+    require(mapping["projectCount"] == len(mapping["projects"]) == 141,
+            "141-asset map contract missing")
     for a in projects:
         directory = source / "products" / a["slug"]
         for name in ("index.html", "product-brief.md", "factsheet.pdf"):
@@ -67,10 +67,10 @@ def sync(hub, write=False):
                     "Missing buyer document: " + str(file))
         require((directory / "factsheet.pdf").read_bytes().startswith(b"%PDF-"),
                 "Invalid factsheet PDF header")
-    require((source / "index.html").read_text().count('class="asset-card"') == 123,
+    require((source / "index.html").read_text().count('class="asset-card"') == 141,
             "Collection count drift")
     origin = {p.relative_to(source).as_posix() for p in paths(source)}
-    require(len(origin) == 430, "Pinned source file set count drift")
+    require(len(origin) == 485, "Pinned source file set count drift")
 
     if write:
         for folder in ("assets", "products"):
@@ -93,26 +93,26 @@ def sync(hub, write=False):
 
     if write:
         report = (
-            "# Public display snapshot verification — 13 November 2026\n\n"
+            "# Public display snapshot verification — 10 December 2026\n\n"
             f"- Canonical public source: [MyProjects](https://github.com/TheArchitect-max/MyProjects/tree/{HUB_SHA}/displays)\n"
             f"- Pinned source commit: \x60{HUB_SHA}\x60\n"
-            "- Assets: **123 distinct TA-IP identifiers**, each with unique slug and alias.\n"
-            "- Public display documents: **123 HTML pages, 123 product briefs and 123 PDF files** checked.\n"
-            "- Seller asking reference total: **EUR 25,153,000** (10 November 2026 seller inputs; not independently appraised).\n"
+            "- Assets: **141 distinct TA-IP identifiers**, each with unique slug and alias.\n"
+            "- Public display documents: **141 HTML pages, 141 product briefs and 141 PDF files** checked.\n"
+            "- Seller asking reference total: **EUR 26,202,500** (9 December 2026 seller inputs; not independently appraised).\n"
             f"- Source-mirrored files verified by SHA-256: **{len(origin)}**.\n"
             "- This receipt verifies publication consistency, not source-code ownership, release readiness, market value, production operation or rights clearance.\n"
             "- This repository is a static catalogue; no SaaS backend, sessions, database or payment processing is hosted on GitHub Pages or Actions.\n"
         )
-        (ROOT / "PUBLICATION_AUDIT_2026-11-13.md").write_text(report)
+        (ROOT / "PUBLICATION_AUDIT_2026-12-10.md").write_text(report)
     return {"result": "PASS", "mode": "WRITE" if write else "CHECK_ONLY",
-            "sourceHead": HUB_SHA, "assetCount": 123,
-            "mirroredSHA256Files": len(origin), "sellerAsksEUR": 25153000}
+            "sourceHead": HUB_SHA, "assetCount": 141,
+            "mirroredSHA256Files": len(origin), "sellerAsksEUR": 26202500}
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("hub", type=Path, help="Pinned local MyProjects checkout")
     parser.add_argument("--write", action="store_true",
-                        help="Explicitly mirror all 123 files (never hub-side writes)")
+                        help="Explicitly mirror all 141 files (never hub-side writes)")
     args = parser.parse_args()
     print(json.dumps(sync(args.hub, write=args.write), indent=2))

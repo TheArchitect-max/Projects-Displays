@@ -19,14 +19,14 @@ import subprocess
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
-PIN = "32af5dbb4bb7c9c261bd1d7e022341aaaa7bc916"
-EXPECTED_COUNT = 123
-EXPECTED_SELLER_TOTAL = 25153000
-EXPECTED_MIRROR_FILES = 430
+PIN = "cd0b5109e835c6e9473906e4c0a8fdce57a4db39"
+EXPECTED_COUNT = 141
+EXPECTED_SELLER_TOTAL = 26202500
+EXPECTED_MIRROR_FILES = 485
 ROOT_PUBLIC_FILES = (
     "index.html", "acquisition.html", "methodology.html", "sources.html",
     "404.html", "robots.txt", "sitemap.xml", "catalogue.csv",
-    "identity-register.csv", "project-map.json", "PRESENTATION_NOTICE.txt",
+    "identity-register.csv", "project-map.json", "price-reconciliation.csv", "PRESENTATION_NOTICE.txt",
     ".nojekyll"
 )
 
@@ -119,7 +119,7 @@ def validate(hub):
     dossier = data(ROOT / "assets/buyer-dossiers.json")
     listing = data(ROOT / "project-map.json")
     projects = buyer["projects"]
-    refs = ["TA-IP-%03d" % i for i in range(1, EXPECTED_COUNT + 1)]
+    refs = ["TA-IP-%03d" % i for i in range(1, 143) if i != 128]
     check([p["ref"] for p in projects] == refs, "Non-canonical buyer ID sequence")
     check({p["ref"] for p in prices["projects"]} == set(refs), "Pricing ID drift")
     check({p["ref"] for p in dossier["projects"]} == set(refs), "Dossier ID drift")
@@ -134,8 +134,8 @@ def validate(hub):
           "Buyer seller total drift")
     check(prices["portfolio"]["sellerAskEUR"] == EXPECTED_SELLER_TOTAL,
           "Pricing total drift")
-    check(prices["basisDate"] == "2026-11-10", "Financial assessment date drift")
-    check(prices["displayCurrency"]["date"] == "2026-11-10",
+    check(prices["basisDate"] == "2026-12-09", "Financial assessment date drift")
+    check(prices["displayCurrency"]["date"] == "2026-11-18",
           "Currency rate date drift")
 
     identity = records(ROOT / "identity-register.csv")
@@ -224,7 +224,7 @@ def validate(hub):
               "Alias route must redirect: " + alias["legacySlug"])
         check(alias["ref"] in by_price, "Unknown alias ID")
 
-    check((ROOT / "PUBLICATION_AUDIT_2026-11-13.md").is_file(),
+    check((ROOT / "PUBLICATION_AUDIT_2026-12-10.md").is_file(),
           "Missing pinned publication audit")
     return {
         "result": "PASS",
