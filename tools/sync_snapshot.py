@@ -12,7 +12,7 @@ import shutil
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-HUB_SHA = "4391fb4ad84b237efba2bc5b3c724e9f8aecfdbd"
+HUB_SHA = "b21f132ea6a888f0db4958106ecd57179274995f"
 ROOT_FILES = (
     "index.html", "acquisition.html", "methodology.html", "sources.html",
     "404.html", "robots.txt", "sitemap.xml", "catalogue.csv",
@@ -100,6 +100,7 @@ def sync(hub, write=False):
             "- Public display documents: **141 HTML pages, 141 product briefs and 141 PDF files** checked.\n"
             "- Seller asking reference total: **EUR 26,202,500** (9 December 2026 seller inputs; not independently appraised).\n"
             f"- Source-mirrored files verified by SHA-256: **{len(origin)}**.\n"
+            "- Commercial brand independence: all canonical buyer documents preserve original asset identity while explaining buyer-selected branding and conditional rights.\n"
             "- This receipt verifies publication consistency, not source-code ownership, release readiness, market value, production operation or rights clearance.\n"
             "- This repository is a static catalogue; no SaaS backend, sessions, database or payment processing is hosted on GitHub Pages or Actions.\n"
         )

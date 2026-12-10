@@ -31,8 +31,8 @@ jobs:
         shell: bash
         run: |
           git clone --filter=blob:none https://github.com/TheArchitect-max/MyProjects.git /tmp/myprojects-source
-          git -C /tmp/myprojects-source checkout --detach 4391fb4ad84b237efba2bc5b3c724e9f8aecfdbd
-          test "$(git -C /tmp/myprojects-source rev-parse HEAD)" = "4391fb4ad84b237efba2bc5b3c724e9f8aecfdbd"
+          git -C /tmp/myprojects-source checkout --detach b21f132ea6a888f0db4958106ecd57179274995f
+          test "$(git -C /tmp/myprojects-source rev-parse HEAD)" = "b21f132ea6a888f0db4958106ecd57179274995f"
       - name: Validate 141-asset snapshot without writing
         run: |
           python3 tools/sync_snapshot.py /tmp/myprojects-source
