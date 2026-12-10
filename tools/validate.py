@@ -19,7 +19,7 @@ import subprocess
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
-PIN = "169025f874c5560023bae793f57d4c53ca7dc179"
+PIN = "7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93"
 EXPECTED_COUNT = 141
 EXPECTED_SELLER_TOTAL = 26202500
 EXPECTED_MIRROR_FILES = 485

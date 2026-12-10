@@ -4,7 +4,7 @@ Static publication library mirroring the canonical [MyProjects portfolio](https:
 
 ## Approved source and scope
 
-- Canonical hub commit: `169025f874c5560023bae793f57d4c53ca7dc179` (merged and verified on main).
+- Canonical hub commit: `7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93` (merged and verified on main).
 - Dated portfolio review: 9 December 2026; 141 private project identities, TA-IP-001–142 excluding retired TA-IP-128. All source-side identities were confirmed in the hub review.
 - Individual seller asking references total EUR 26,202,500; reproduction estimates EUR 109,954,500. These are seller assumptions, not independent market value, expenditure or revenue.
 - The display snapshot comprises 485 public files, including 141 product presentations, briefs and factsheets and historical compatibility routes. Verification is required at the exact candidate head.
@@ -21,3 +21,7 @@ The publication is date-scoped: source-reported evidence is not fresh private pr
 ## Current source observation
 
 [141-project source status register](https://thearchitect-max.github.io/MyProjects/source-review-20261210.html): 119 unchanged main heads, 19 identity-only changes and three source-scope updates. All product displays carry the dated status; three current project dossiers, briefs and PDFs were refreshed. Pricing remains anchored to the approved 9 December assessment; no fresh private product testing or exhaustive open-candidate review is represented.
+
+## Full publication audit
+
+The approved hub revision passed the expanded static audit (345 HTML pages, 20,392 local links, 6,084 fragments, 141 canonical factsheets / 564 pages) and Chromium interaction acceptance (41 visits, no uncaught or local resource errors). See [hub PR #40](https://github.com/TheArchitect-max/MyProjects/pull/40) and [CI run 48432285999](https://github.com/TheArchitect-max/MyProjects/actions/runs/48432285999). Mirror acceptance verifies exact pinned repository bytes, not live-site deployment or private software execution.
