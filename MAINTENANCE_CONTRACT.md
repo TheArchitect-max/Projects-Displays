@@ -1,6 +1,6 @@
 # Publication and maintenance contract — 10 December 2026
 
-Canonical public publication: TheArchitect-max/MyProjects, approved main commit `7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93`.
+Canonical public publication: TheArchitect-max/MyProjects, approved main commit `4391fb4ad84b237efba2bc5b3c724e9f8aecfdbd`.
 Mirror: TheArchitect-max/Projects-Displays. Copy only the approved public files under MyProjects/displays/. No private code, confidential evidence, credentials, personal data or unlicensed third-party content.
 
 141 identified assets, TA-IP-001–142 excluding retired TA-IP-128. 12 historical redirect aliases. EUR 26,202,500 aggregate dated seller asking references (9 December 2026), not independent market appraisal. Do not adjust prices solely because a repository commit changed.
@@ -13,3 +13,7 @@ Mirror: TheArchitect-max/Projects-Displays. Copy only the approved public files 
 6. GitHub Pages serves static buyer information only. Actions is restricted to build/test/validation, never application runtime, accounts, databases, sessions or payments.
 
 Source review does not certify fresh product execution, security, independent title, regulatory qualification or commercial demand. Maintain the historical November audit separately from the current December snapshot.
+
+## Editorial acceptance
+
+A new source pin must follow the hub's section-content gate as well as technical validation. Verify factual claims against dated evidence; reconcile financial figures, identities, offered editions, disclosure boundaries and document parity. Do not invent missing interviews, new qualifications, market value or ownership clearance. Live deployment is not an acceptance prerequisite.

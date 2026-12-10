@@ -12,7 +12,7 @@ import shutil
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-HUB_SHA = "7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93"
+HUB_SHA = "4391fb4ad84b237efba2bc5b3c724e9f8aecfdbd"
 ROOT_FILES = (
     "index.html", "acquisition.html", "methodology.html", "sources.html",
     "404.html", "robots.txt", "sitemap.xml", "catalogue.csv",
