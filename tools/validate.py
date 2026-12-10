@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fail-closed audit of all published 123 public IP displays and pinned hub mirror.
+"""Fail-closed audit of all published 141 public IP displays and pinned hub mirror.
 
 Read-only; validates the actual published files, not a legacy 119-asset template.
 Usage: python3 tools/validate.py /path/to/pinned/MyProjects
@@ -19,7 +19,7 @@ import subprocess
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
-PIN = "7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93"
+PIN = "4391fb4ad84b237efba2bc5b3c724e9f8aecfdbd"
 EXPECTED_COUNT = 141
 EXPECTED_SELLER_TOTAL = 26202500
 EXPECTED_MIRROR_FILES = 485
