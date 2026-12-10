@@ -1,6 +1,6 @@
 # Publication and maintenance contract — 10 December 2026
 
-Canonical public publication: TheArchitect-max/MyProjects, approved main commit `169025f874c5560023bae793f57d4c53ca7dc179`.
+Canonical public publication: TheArchitect-max/MyProjects, approved main commit `7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93`.
 Mirror: TheArchitect-max/Projects-Displays. Copy only the approved public files under MyProjects/displays/. No private code, confidential evidence, credentials, personal data or unlicensed third-party content.
 
 141 identified assets, TA-IP-001–142 excluding retired TA-IP-128. 12 historical redirect aliases. EUR 26,202,500 aggregate dated seller asking references (9 December 2026), not independent market appraisal. Do not adjust prices solely because a repository commit changed.

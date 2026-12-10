@@ -1,0 +1,37 @@
+name: Build audited static mirror once
+on:
+  push:
+    branches:
+      - audit/mirror-publication-20261210
+    paths:
+      - '.github/workflows/build-pinned-mirror-once.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: audit/mirror-publication-20261210
+          fetch-depth: 1
+      - name: Fetch exact approved public source
+        run: |
+          git clone --filter=blob:none https://github.com/TheArchitect-max/MyProjects.git /tmp/myprojects-source
+          git -C /tmp/myprojects-source checkout --detach 7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93
+          test "$(git -C /tmp/myprojects-source rev-parse HEAD)" = "7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93"
+      - name: Build and verify static mirror
+        run: |
+          python3 -m pip install --disable-pip-version-check pypdf==5.9.0
+          python3 tools/sync_snapshot.py /tmp/myprojects-source --write
+          python3 tools/sync_snapshot.py /tmp/myprojects-source
+          node tools/build_calculation_check.cjs
+          python3 tools/validate.py /tmp/myprojects-source
+      - name: Commit only approved public snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets products index.html acquisition.html methodology.html sources.html 404.html robots.txt sitemap.xml catalogue.csv identity-register.csv project-map.json price-reconciliation.csv PRESENTATION_NOTICE.txt .nojekyll PUBLICATION_AUDIT_2026-12-10.md
+          git commit -m "Mirror audited public publication"
+          git push origin HEAD:refs/heads/audit/mirror-publication-20261210
