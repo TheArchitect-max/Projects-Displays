@@ -19,7 +19,7 @@ import subprocess
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
-PIN = "4391fb4ad84b237efba2bc5b3c724e9f8aecfdbd"
+PIN = "b21f132ea6a888f0db4958106ecd57179274995f"
 EXPECTED_COUNT = 141
 EXPECTED_SELLER_TOTAL = 26202500
 EXPECTED_MIRROR_FILES = 485
@@ -161,6 +161,8 @@ def validate(hub):
     check("119 INDEPENDENT ASSETS" not in page and
           not re.search(r"\b119 assets\b", page, re.I), "Legacy count on home page")
 
+    check(page.count('data-commercial-brand-independence="1"') == 1, "Missing collection branding policy")
+    brand = data(hub / "assets/brand-independence.json")
     internal_links = check_links(
         page, "https://thearchitect-max.github.io/MyProjects/displays/", hub)
     pdf_pages = 0
@@ -172,6 +174,9 @@ def validate(hub):
         pdf = PdfReader(folder / "factsheet.pdf", strict=True)
         check(len(pdf.pages) == 4, "Factsheet must have 4 pages: " + ref)
         pdf_pages += len(pdf.pages)
+        check(html.count('data-commercial-brand-independence="1"') == 1 and brand["summary"] in brief, "Missing brand independence policy: " + ref)
+        for line in brand["pdfLines"]:
+            check(line in " ".join(pdf.pages[1].extract_text().split()), "Missing PDF branding policy: " + ref)
         pdf_text = "\n".join(p.extract_text() or "" for p in pdf.pages)
         check(html.count('data-main-review-20261210="'+ref+'"') == 1, "Missing current source observation: " + ref)
         check(ref in html and ref in brief and ref in pdf_text,
