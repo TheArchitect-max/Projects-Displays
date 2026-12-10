@@ -109,3 +109,9 @@ The seller offers only the expressly agreed first-party rights it owns or contro
 - [WIPO](https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/4-the-cost-method.html): WIPO informs the distinction between cost, market and income methods. It supplies no project amount, endorsement, independent appraisal or guaranteed price floor.
 - [Knab](https://bieb.knab.nl/ondernemen/wat-verdient-een-software-developer-zzp-bekijk-uurtarief-en-winst): EUR 94/hour contextualises the new scoped seller estimates. Effort, 15% coordination allowance and 30% asking increment are seller assumptions. Older specialist-rate budgets remain separate.
 - [Upwork](https://www.upwork.com/hire/software-developers/): Broad contractor-rate context only. No asset valuation, Dutch quote or expert-tier premium is inferred.
+
+## Product Naming & Commercial Brand Independence
+
+The published project name and portfolio alias identify the offered technology; they are not mandatory commercial brand names. Subject to agreed rights and technical assessment, the buyer may commercialize the acquired technology under a different brand. Domain and trademark clearance, registration, rebranding and deployment are the buyer's responsibility unless expressly agreed. Existing technical identifiers and interfaces may be retained to preserve compatibility and provenance.
+
+[Commercial brand independence framework](https://thearchitect-max.github.io/MyProjects/brand-independence.html)
