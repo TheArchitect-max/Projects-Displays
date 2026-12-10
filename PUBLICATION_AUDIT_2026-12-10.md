@@ -1,7 +1,7 @@
 # Public display snapshot verification — 10 December 2026
 
-- Canonical public source: [MyProjects](https://github.com/TheArchitect-max/MyProjects/tree/169025f874c5560023bae793f57d4c53ca7dc179/displays)
-- Pinned source commit: `169025f874c5560023bae793f57d4c53ca7dc179`
+- Canonical public source: [MyProjects](https://github.com/TheArchitect-max/MyProjects/tree/7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93/displays)
+- Pinned source commit: `7c00edfd2d1ab9c41babe8b9ea4114d1ebfb6e93`
 - Assets: **141 distinct TA-IP identifiers**, each with unique slug and alias.
 - Public display documents: **141 HTML pages, 141 product briefs and 141 PDF files** checked.
 - Seller asking reference total: **EUR 26,202,500** (9 December 2026 seller inputs; not independently appraised).
